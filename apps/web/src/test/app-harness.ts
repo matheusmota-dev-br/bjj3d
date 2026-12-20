@@ -47,6 +47,8 @@ export async function boot(options: BootOptions = {}) {
   document.body.innerHTML = body;
   localStorage.clear();
   sessionStorage.removeItem("bjj3d.editor");
+  // A language switch in an earlier test file leaves its restore note behind (the page never reloaded).
+  sessionStorage.removeItem("bjjatlas.restore.v1");
   if (typeof options.settings === "string") localStorage.setItem(SETTINGS_KEY, options.settings);
   else if (options.settings) localStorage.setItem(SETTINGS_KEY, JSON.stringify(options.settings));
 

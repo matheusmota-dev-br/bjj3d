@@ -147,8 +147,9 @@ const strip = filmstrip({
     if (viewer.time >= viewer.last) viewer.time = 0;
     viewer.playing = !viewer.playing;
   },
-  onPick: (i) => { if (!viewer) return; cancelOss(); viewer.playing = false; viewer.time = stops[i]; },
-  onScrub: (time) => { if (viewer) viewer.time = time; },
+  // Thumbnails are only drawn with a viewer, so picking and scrubbing always have one.
+  onPick: (i) => { cancelOss(); viewer!.playing = false; viewer!.time = stops[i]; },
+  onScrub: (time) => { viewer!.time = time; },
 });
 const ossUi = oss();
 const ring = attention();
@@ -159,7 +160,7 @@ const help = helpDialog({
   steps: (["help1", "help2", "help3", "help4"] as const).map((k) => t(k)),
   video: { label: `▶ ${t("demoVideo")}`, href: "https://youtu.be/yeQPuzHseZg" },
   ok: t("helpOk"),
-  onOk: () => { help.hidden = true; settings.helpSeen = true; save(); if (viewer && viewer.last > 0 && settings.oss) startOss(); },
+  onOk: () => { help.hidden = true; settings.helpSeen = true; save(); if (viewer && viewer.last > 0 && settings.oss) startOss(viewer); },
   // Never block a direct technique link (#t/94, #p/...) with the full onboarding modal.
   hidden: settings.helpSeen || hasDirectHash,
 });
@@ -232,8 +233,8 @@ const pfOverlay = createPathfinderOverlay({
   getLang: () => currentLang(),
   getKindLabel: (k) => kindName(k),
   onJump: (ref) => { pathQueue = []; landingUi.hideHero(); location.hash = `#${refKey(ref)}`; syncPanelLayout(); },
+  // Called with the steps of a found path: at least one.
   onPlayPath: (refs) => {
-    if (!refs.length) return;
     landingUi.hideHero();
     pathQueue = refs.slice(1);
     chainNext = true;
@@ -769,7 +770,7 @@ if (!forceNoWebGL) {
     viewer.onGrab = () => { settings.camera = "free"; changed(); };
     viewer.onAthletesReady = () => {
       snaps.clear();
-      renderStrip();
+      renderStrip(viewer!);
       renderPanel();
     };
   } catch (err) {
@@ -788,8 +789,6 @@ if (!viewer) {
   fightersBtn.disabled = true;
   fightersBtn.title = "3D nicht verfügbar (WebGL fehlt)";
   strip.element.style.display = "none";
-  const camChip = document.getElementById("camchip");
-  if (camChip) camChip.style.display = "none";
 }
 
 let shownPlace = "", shownLook = "";
@@ -811,7 +810,7 @@ function applySettings() {
     const mode: CameraMode = settings.camera === "eyes" ? (settings.eyesOf === "0" ? "eyes0" : "eyes1") : settings.camera;
     if (viewer.cameraMode !== mode) viewer.setCamera(mode);
     // The filmstrip shows the fighters as they look now.
-    if (shownLook && shownLook !== settings.look + settings.place + settings.theme + settings.mirror) renderStrip();
+    if (shownLook && shownLook !== settings.look + settings.place + settings.theme + settings.mirror) renderStrip(viewer);
   }
   shownLook = settings.look + settings.place + settings.theme + settings.mirror;
 }
@@ -909,11 +908,10 @@ let stops: number[] = [];
 
 // Oss!: the greeting, held for a second before a new fight starts (not when chaining).
 const cancelOss = () => ossUi.cancel();
-function startOss() {
-  if (!viewer) return;
-  if (prefersReducedMotion) { viewer.playing = true; return; }
-  viewer.playing = false;
-  ossUi.start(1050, () => { if (viewer) viewer.playing = true; });
+function startOss(v: Viewer) {
+  if (prefersReducedMotion) { v.playing = true; return; }
+  v.playing = false;
+  ossUi.start(1050, () => { v.playing = true; });
 }
 
 const prevStop = () => { if (!viewer) return; viewer.playing = false; viewer.time = [...stops].reverse().find((f) => f < viewer.time - 1e-3) ?? 0; };
@@ -937,10 +935,9 @@ addEventListener("keydown", (e) => {
 
 /** Draws the filmstrip: one real frame per step (or per keyframe), plus the next move. */
 let stripImages: string[] = [];
-function renderStrip() {
-  if (!viewer) return;
-  stripImages = viewer.thumbnails(stops);
-  strip.setSteps(stops, stripImages, viewer.last);
+function renderStrip(v: Viewer) {
+  stripImages = v.thumbnails(stops);
+  strip.setSteps(stops, stripImages, v.last);
   const end = current.type === "p" ? current.i : db.ends(current).to;
   const moves = (end === null ? [] : db.outgoing[end]).filter((m) => includeWip || !isWipName(db.name(m)));
   // Prioritize curated White-Belt techniques in "next" chip as well.
@@ -989,12 +986,11 @@ function title(r: Ref) {
   return readableTransitionName(r);
 }
 
-/** One line saying what a ref is: "Move · from A to B" or "Position". */
+/** One line saying what a transition is: "Move · from A to B". */
 function what(r: Ref) {
-  if (r.type === "p") return t("position");
   const e = db.ends(r);
   const line = `${t("transition")} · ${t("fromTo", { a: positionName(e.from), b: positionName(e.to) })}`;
-  return r.reversed ? `${line} (${t("reversed")})` : line;
+  return (r as Extract<Ref, { type: "t" }>).reversed ? `${line} (${t("reversed")})` : line;
 }
 
 function show(r: Ref) {
@@ -1014,8 +1010,8 @@ function show(r: Ref) {
     cancelOss();
     const keyframes = Array.from({ length: viewer.last + 1 }, (_, i) => i);
     stops = tech ? tech.steps.map((s) => s.frame) : keyframes;
-    renderStrip();
-    if (!chain && viewer.last > 0 && settings.oss && help.hidden && !prefersReducedMotion) startOss();
+    renderStrip(viewer);
+    if (!chain && viewer.last > 0 && settings.oss && help.hidden && !prefersReducedMotion) startOss(viewer);
     else if (chain && viewer.last > 0) viewer.playing = true;
   } else {
     stops = tech ? tech.steps.map((s) => s.frame) : [];
@@ -1035,17 +1031,16 @@ function show(r: Ref) {
   }
 }
 
-if (viewer) viewer.onFrame = (f) => {
-  if (!viewer) return;
+if (viewer) { const v = viewer; v.onFrame = (f) => {
   // Progress: the current thumbnail is marked and fills up to the next stop.
-  strip.setTime(f.time, viewer.playing, { play: t("play"), pause: t("pause") });
+  strip.setTime(f.time, v.playing, { play: t("play"), pause: t("pause") });
   const i = Math.max(0, stops.findLastIndex((s) => s <= f.time + 1e-3));
   visitedStops.add(i);
-  if (current.type === "t" && stops.length > 0 && (visitedStops.size >= stops.length || f.time >= viewer.last - 0.05)) {
+  if (current.type === "t" && stops.length > 0 && (visitedStops.size >= stops.length || f.time >= v.last - 0.05)) {
     fundOverlay.markSeen(current.i);
   }
   // Auto-advance when playing a multi-step Pathfinder sequence.
-  if (pathQueue.length > 0 && viewer.playing && f.time >= viewer.last - 0.02) {
+  if (pathQueue.length > 0 && v.playing && f.time >= v.last - 0.02) {
     const nextRef = pathQueue.shift()!;
     chainNext = true;
     location.hash = `#${refKey(nextRef)}`;
@@ -1072,19 +1067,19 @@ if (viewer) viewer.onFrame = (f) => {
   ring.set(shown ? f.joint : null, f.impact > 0.2, shown && settings.degrees ? measureLabel(kind!, f.reading!.measure) : null);
   screen.stage.style.setProperty("--impact", f.impact.toFixed(3));
   if (f.impactStart && f.joint) ring.pulse(screen.stage, f.joint);
-};
+}; }
 
 // --- panel
 
 /** A small image of where a ref ends (a position, or a transition's last frame), cached. */
 const snaps = new Map<string, string>();
-function snapFor(r: Ref): string {
-  if (!viewer) return "";
+// Only for the pictures snapImage asks for, which it does only with a viewer.
+function snapFor(v: Viewer, r: Ref): string {
   const key = refKey(r);
   let img = snaps.get(key);
   if (!img) {
     const poses = db.poses(r);
-    img = viewer.snapshot(poses[poses.length - 1], kindOf(r));
+    img = v.snapshot(poses[poses.length - 1], kindOf(r));
     snaps.set(key, img);
   }
   return img;
@@ -1094,7 +1089,7 @@ const lazySnaps = new IntersectionObserver((entries) => {
     if (!e.isIntersecting) continue;
     const img = e.target as HTMLImageElement;
     const r = parseRef(img.dataset.snap!);
-    if (r) img.src = snapFor(r);
+    if (r) img.src = snapFor(viewer!, r);
     lazySnaps.unobserve(img);
   }
 }, { root: panelUi.body, rootMargin: "200px" });
@@ -1119,7 +1114,7 @@ function row(r: Ref, opts: { chain?: boolean; sub?: string }) {
   const orig = r.type === "t" && isPlaceholderName(origRaw) ? "" : origRaw;
   const localized = title(r);
   const subText = tech && orig && orig.toLowerCase() !== localized.toLowerCase()
-    ? (opts.sub ? `${orig} · ${opts.sub}` : orig)
+    ? [orig, opts.sub].filter(Boolean).join(" · ")
     : opts.sub;
   const badge = kind ? kindName(kind) : tech?.defensive ? t("kind.defense") : null;
   return refRow({
@@ -1314,22 +1309,20 @@ function coachCard(): HTMLElement | null {
     wrap.append(rAcc);
   }
 
-  // "Next technique in course" button (P3.7)
-  if (current.type === "t") {
-    const nextItem = fundOverlay.getNextTechnique(current.i);
-    if (nextItem) {
-      const lk = copyLang(currentLang());
-      const nextBtn = el("button", {
-        type: "button",
-        className: "atlas-btn-primary",
-        style: "width:100%;min-height:42px;margin-top:4px;font-size:12.5px;",
-      }, t("course.nextWith", { title: nextItem.title[lk] }));
-      nextBtn.onclick = () => {
-        pathQueue = [];
-        location.hash = `#${refKey(nextItem.ref)}`;
-      };
-      wrap.append(nextBtn);
-    }
+  // "Next technique in course" button (P3.7); only transitions have techniques.
+  const nextItem = fundOverlay.getNextTechnique(current.i);
+  if (nextItem) {
+    const lk = copyLang(currentLang());
+    const nextBtn = el("button", {
+      type: "button",
+      className: "atlas-btn-primary",
+      style: "width:100%;min-height:42px;margin-top:4px;font-size:12.5px;",
+    }, t("course.nextWith", { title: nextItem.title[lk] }));
+    nextBtn.onclick = () => {
+      pathQueue = [];
+      location.hash = `#${refKey(nextItem.ref)}`;
+    };
+    wrap.append(nextBtn);
   }
 
   return wrap;
@@ -1385,10 +1378,10 @@ function route() {
   if (!rawHash) {
     if (restoreState?.ref) {
       const refStr = restoreState.ref;
-      const shouldOpenPanel = Boolean(restoreState.panelOpen);
-      restoreState = null;
+      // The new address is shown on the next hashchange; keep "panel open" until then, or
+      // show() closes the panel again.
+      restoreState = { panelOpen: restoreState.panelOpen };
       location.hash = `#${refStr}`;
-      if (shouldOpenPanel) { document.body.classList.add("open"); syncPanelLayout(); }
       return;
     }
     if (query.get("landing") === "1" || !returningUser) landingUi.showHero();
