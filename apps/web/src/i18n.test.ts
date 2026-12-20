@@ -1,4 +1,4 @@
-import { beforeEach, test } from "vitest";
+import { beforeEach, test, vi } from "vitest";
 import assert from "node:assert/strict";
 import { currentLang, kindName, langName, LANGS, measureLabel, pick, risk, setLang, t } from "./i18n.ts";
 import en from "./locales/en.json";
@@ -56,6 +56,22 @@ test("a key missing from a language falls back to English", () => {
     table.moreMoves = saved;
   }
   assert.notEqual(t("moreMoves", { n: "2" }), "2 more");
+});
+
+test("a missing key is reported once per language in development, and a key nobody has is shown as itself", () => {
+  const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
+  vi.stubEnv("DEV", true);
+  try {
+    setLang("en");
+    const unknown = "no.such.key" as Parameters<typeof t>[0];
+    assert.equal(t(unknown), "no.such.key");
+    assert.equal(t(unknown), "no.such.key");
+    assert.equal(warn.mock.calls.length, 1);
+    assert.match(String(warn.mock.calls[0][0]), /Missing key "no\.such\.key" for locale "en"/);
+  } finally {
+    vi.unstubAllEnvs();
+    warn.mockRestore();
+  }
 });
 
 test("technique texts pick the current language, else English", () => {

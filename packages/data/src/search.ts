@@ -76,9 +76,8 @@ const KIND_TERMS: Record<string, string[]> = {
   neckCrank: ["neck crank", "nackenhebel"],
 };
 
-/** Bounded Levenshtein distance for lightweight typo tolerance. */
+/** Bounded Levenshtein distance for lightweight typo tolerance (the caller skips words whose length differs by more). */
 function levenshtein(a: string, b: string, maxDist: number): number {
-  if (Math.abs(a.length - b.length) > maxDist) return maxDist + 1;
   const prev = Array.from({ length: b.length + 1 }, (_, i) => i);
   const curr = new Array<number>(b.length + 1);
   for (let i = 1; i <= a.length; i++) {
@@ -113,7 +112,6 @@ function tokenMatchesHaystack(token: string, hayNorm: string, hayFold: string, w
   const tokNorm = normalizeText(token);
   const variants = expandToken(token);
   for (const v of variants) {
-    if (!v) continue;
     if (hayNorm.includes(v) || hayFold.includes(v)) return v === tokNorm ? 10 : 8;
   }
   // Allow lightweight typo tolerance only for the user's original token (>= 4 chars).

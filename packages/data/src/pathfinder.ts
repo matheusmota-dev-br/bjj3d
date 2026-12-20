@@ -135,8 +135,8 @@ export function findShortestPath(
   while (queue.length) {
     const { pos, depth } = queue.shift()!;
     if (depth >= maxSteps) continue;
+    // Outgoing refs are always transitions (Db builds them that way).
     for (const ref of db.outgoing[pos] ?? []) {
-      if (ref.type !== "t") continue;
       const tr = db.file.transitions[ref.i];
       if (!includeWip && isWipName(tr.name)) continue;
 
@@ -163,13 +163,13 @@ export function findShortestPath(
         while (cur !== startPos) {
           const edge = prev.get(cur)!;
           if (edge.isRestart) usedRestarts = true;
-          const trEdge = edge.ref.type === "t" ? db.file.transitions[edge.ref.i] : null;
+          const trEdge = db.file.transitions[edge.ref.i];
           steps.unshift({
             from: edge.from,
             to: cur,
             ref: edge.ref,
             name: db.name(edge.ref),
-            kind: trEdge?.kind ?? null,
+            kind: trEdge.kind ?? null,
             mover: db.mover(edge.ref),
             isRestart: edge.isRestart,
           });
