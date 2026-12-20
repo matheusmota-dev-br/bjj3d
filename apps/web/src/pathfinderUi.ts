@@ -266,8 +266,9 @@ export function createPathfinderOverlay(opts: {
       return;
     }
 
-    const fromName = db.file.positions[fromIdx]?.name ?? "";
-    const toName = db.file.positions[toIdx]?.name ?? "";
+    // Both were picked from this database's positions.
+    const fromName = db.file.positions[fromIdx].name;
+    const toName = db.file.positions[toIdx].name;
     const endpoints = document.createElement("div");
     endpoints.style.cssText = "display:flex;flex-wrap:wrap;gap:6px;font-size:11px;";
     const mkPosLink = (idx: number, label: string, prefix: string) => {
@@ -338,11 +339,11 @@ export function createPathfinderOverlay(opts: {
     const arrow = document.documentElement.dir === "rtl" ? "←" : "→";
     path.steps.forEach((step, idx) => {
       const key = refKey(step.ref);
-      const stepToName = db.file.positions[step.to]?.name ?? "";
-      const stepFromName = db.file.positions[step.from]?.name ?? "";
+      const stepToName = db.file.positions[step.to].name;
+      const stepFromName = db.file.positions[step.from].name;
       const tech = db.technique(step.ref);
       const localizedTitle = tech ? (tech.names[lang] ?? tech.names.en) : null;
-      const rawStepName = (step.name ?? "").trim();
+      const rawStepName = step.name.trim();
       const isPlaceholder = !rawStepName || /^(\.{2,}|…)$/.test(rawStepName);
       const origName = isPlaceholder
         ? (stepFromName && stepToName ? `${stepFromName} ${arrow} ${stepToName}` : stepToName || stepFromName || l.transitionFallback)
@@ -419,7 +420,7 @@ export function createPathfinderOverlay(opts: {
   toInput.addEventListener("input", () => { toIdx = null; refresh(); compute(); });
   syncText(); // label the buttons now: the closed panel is still in the DOM
 
-  function close(notify = false) {
+  function close(notify: boolean) {
     const wasOpen = modal.style.display !== "none";
     modal.style.display = "none";
     if (wasOpen && notify) opts.onClose?.();
