@@ -4,6 +4,7 @@ import { expect, test, vi } from "vitest";
 import { button } from "./atoms/button.ts";
 import { el } from "./dom.ts";
 import { slider } from "./molecules/slider.ts";
+import { filmstrip } from "./organisms/filmstrip.ts";
 import { helpDialog } from "./organisms/help.ts";
 import { nowCard } from "./organisms/now-card.ts";
 
@@ -37,4 +38,18 @@ test("the help card is shown unless told otherwise", () => {
 test("the now card without notes has none", () => {
   const card = nowCard({ title: "Armbar", what: "Move" });
   expect(card.querySelectorAll(".note")).toHaveLength(0);
+});
+
+test("the next chip points the way the page reads", () => {
+  const strip = filmstrip({ onPlay: () => {}, onPick: () => {}, onScrub: () => {} });
+  const next = { href: "#t/1", label: "next", title: "armbar", onClick: () => {}, onMore: () => {} };
+  strip.setNext(next);
+  expect(strip.element.querySelector("#next-chip span")!.textContent).toBe("next →");
+  document.documentElement.dir = "rtl";
+  try {
+    strip.setNext(next);
+    expect(strip.element.querySelector("#next-chip span")!.textContent).toBe("next ←");
+  } finally {
+    document.documentElement.dir = "ltr";
+  }
 });

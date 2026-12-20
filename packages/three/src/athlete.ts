@@ -27,24 +27,26 @@ interface BoneRest {
   restWorldDir: THREE.Vector3; // unit direction toward primary child in rest world space
 }
 
-let cachedScenePromise: Promise<THREE.Group> | null = null;
+/** One load per model file; a failed load is forgotten so the next athlete tries again. */
+const templateCache = new Map<string, Promise<THREE.Group>>();
 
 function loadTemplate(url: string): Promise<THREE.Group> {
-  if (!cachedScenePromise) {
-    cachedScenePromise = new Promise((resolve, reject) => {
-      const loader = new GLTFLoader();
-      loader.load(
+  let p = templateCache.get(url);
+  if (!p) {
+    p = new Promise((resolve, reject) => {
+      new GLTFLoader().load(
         url,
         (gltf) => resolve(gltf.scene),
         undefined,
         (err) => {
-          cachedScenePromise = null;
+          templateCache.delete(url);
           reject(err);
         },
       );
     });
+    templateCache.set(url, p);
   }
-  return cachedScenePromise;
+  return p;
 }
 
 /** Normalize glTF bone lookups whether dots are preserved ("pelvis.L") or stripped ("pelvisL"). */
@@ -67,7 +69,11 @@ function loadPaletteTexture(url: string): Promise<THREE.Texture> {
           resolve(tex);
         },
         undefined,
-        reject,
+        (err) => {
+          // Forget a failed texture so a later outfit change tries it again.
+          paletteTexCache.delete(url);
+          reject(err);
+        },
       );
     });
     paletteTexCache.set(url, p);
@@ -175,12 +181,10 @@ export class Athlete {
     if (this.outfit !== "nogi") {
       loadPaletteTexture(this.textureUrlFor(this.outfit))
         .then((t) => {
-          if (this.mainMat) {
-            this.mainMat.map = t;
-            this.mainMat.needsUpdate = true;
-          }
+          mat.map = t;
+          mat.needsUpdate = true;
         })
-        .catch(() => { /* ignore */ });
+        .catch(() => { /* keep the no-gi texture */ });
     }
 
     clone.traverse((obj) => {
@@ -284,10 +288,10 @@ export class Athlete {
 
   private liftClavicle(bName: string, amount: number) {
     const rest = this.rests.get(bName);
-    const parent = rest?.bone.parent;
-    if (!rest || !parent) return;
+    if (!rest) return;
     const b = rest.bone;
-    parent.getWorldQuaternion(this.qParent);
+    // Every bone of the clone hangs under the clone's group, so it always has a parent.
+    b.parent!.getWorldQuaternion(this.qParent);
     this.qBoneWorld.multiplyQuaternions(this.qParent, rest.restLocalQuat);
     this.vCur.copy(rest.restWorldDir).applyQuaternion(this.qDelta.copy(rest.restWorldQuat).invert()).applyQuaternion(this.qBoneWorld).normalize();
     this.vC.copy(this.vCur).lerp(this.vUp, THREE.MathUtils.clamp(amount, 0, 0.28)).normalize();
@@ -301,11 +305,9 @@ export class Athlete {
     const rest = this.rests.get(bName);
     if (!rest || targetDir.lengthSq() < 1e-8) return;
     const b = rest.bone;
-    const parent = b.parent;
-    if (!parent) return;
 
-    // Update parent world matrix only when necessary
-    parent.getWorldQuaternion(this.qParent);
+    // Every bone of the clone hangs under the clone's group, so it always has a parent.
+    b.parent!.getWorldQuaternion(this.qParent);
     // Current world orientation if bone kept its rest local rotation relative to rotated parent
     this.qBoneWorld.multiplyQuaternions(this.qParent, rest.restLocalQuat);
     // Transform restWorldDir from bone's rest world frame into its current world frame
@@ -320,7 +322,7 @@ export class Athlete {
 
   pose(l: Landmarks) {
     this.lastLandmarks = l;
-    if (!this.ready || !this.model) return;
+    if (!this.model) return;
 
     // Reset bone local rotations cleanly before top-down pass
     for (const r of this.rests.values()) r.bone.quaternion.copy(r.restLocalQuat);
