@@ -218,7 +218,8 @@ export function createFundamentalsOverlay(opts: {
 
   function initQuizState(subsetIds?: string[]): SavedQuizState {
     const all = getQuestions();
-    const ids = subsetIds && subsetIds.length ? subsetIds : all.map((q) => q.id);
+    // A subset is only ever the missed questions, of which there is at least one.
+    const ids = subsetIds ?? all.map((q) => q.id);
     const orders: Record<string, number[]> = {};
     for (const q of all) {
       if (ids.includes(q.id)) orders[q.id] = shuffleIndices(q.options.length);
@@ -344,9 +345,11 @@ export function createFundamentalsOverlay(opts: {
     // Quiz Mode
     const allQuestions = getQuestions();
     const qMap = new Map(allQuestions.map((q) => [q.id, q]));
-    const activeQuestions = quizState.questionIds.map((id) => qMap.get(id)).filter((x): x is QuizQuestion => Boolean(x));
+    let activeQuestions = quizState.questionIds.map((id) => qMap.get(id)).filter((x): x is QuizQuestion => Boolean(x));
     if (!activeQuestions.length) {
+      // Saved from questions that no longer exist (an older quiz): start afresh with all of them.
       quizState = initQuizState();
+      activeQuestions = allQuestions;
     }
 
     if (quizState.finished) {
@@ -491,7 +494,7 @@ export function createFundamentalsOverlay(opts: {
   tabQuiz.addEventListener("click", () => { mode = "quiz"; render(); });
   render();
 
-  function close(notify = false) {
+  function close(notify: boolean) {
     const wasOpen = modal.style.display !== "none";
     modal.style.display = "none";
     if (wasOpen && notify) opts.onClose?.();
