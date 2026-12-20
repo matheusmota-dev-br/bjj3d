@@ -2,7 +2,7 @@ import { copyLang } from "./i18n.ts";
 // Honest, WebGL-independent stage fallback & status overlay.
 // Distinguishes clearly between: "loading", "invalid", and "no-webgl".
 
-export const STUDIO_MEDIA_BY_TRANSITION: Record<number, { image: string; video?: string; label?: string }> = {
+export const STUDIO_MEDIA_BY_TRANSITION: Record<number, { image: string; video?: string; label: string }> = {
   22: { image: "studio/upa.webp", label: "Upa Escape (Mount)" },
   74: { image: "studio/triangle.webp", label: "Triangle Choke" },
   89: { image: "studio/pendulum.webp", label: "Pendulum / Flower Sweep" },
@@ -188,13 +188,13 @@ export function createStageFallback(opts: {
 
     const slot = card.querySelector("#fb-media-slot") as HTMLDivElement;
 
-    function renderImage() {
-      if (!media?.image) return;
+    /** Only called when the move has a studio image. */
+    function renderImage(media: { image: string; label: string }) {
       slot.innerHTML = `
         <div style="border-radius:12px;overflow:hidden;border:1px solid var(--atlas-border);background:#020617;">
           <img src="${media.image}" alt="${info.title}" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;" />
           <div style="padding:6px 10px;font-size:11px;color:#cbd5e1;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-            <span>${media.label ?? info.title}</span>
+            <span>${media.label}</span>
             <button id="fb-show-demo-video" type="button" style="border:none;background:transparent;color:#7dd3fc;font-size:11px;font-weight:700;cursor:pointer;padding:0;">${hasOwnVideo ? "▶ Video starten" : `▶ ${l.watchGeneralDemo}`}</button>
           </div>
         </div>
@@ -213,13 +213,13 @@ export function createStageFallback(opts: {
       `;
     }
 
-    if (media?.image) renderImage();
+    if (media) renderImage(media);
     else {
       slot.innerHTML = `<div style="font-size:11.5px;color:var(--atlas-muted);">${l.noMediaNote}</div>`;
     }
 
     card.querySelector("#fb-watch-btn")?.addEventListener("click", () => {
-      if (hasOwnVideo || !media?.image) renderVideo();
+      if (hasOwnVideo || !media) renderVideo();
       else slot.scrollIntoView({ behavior: "smooth", block: "nearest" });
     });
     card.querySelector("#fb-details-btn")?.addEventListener("click", opts.onOpenDetails);

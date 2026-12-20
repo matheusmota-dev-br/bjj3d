@@ -71,11 +71,12 @@ export function createStudioGalleryOverlay(opts: {
       <span style="color:var(--atlas-accent-info);font-weight:700;">24 fps · H.264</span>
     </div>
   `;
-  const vidEl = videoWrap.querySelector<HTMLVideoElement>("#studio-demo-video");
-  const vidFb = videoWrap.querySelector<HTMLDivElement>("#studio-video-fallback");
-  vidEl?.addEventListener("error", () => {
+  // Both are in the markup just above.
+  const vidEl = videoWrap.querySelector<HTMLVideoElement>("#studio-demo-video")!;
+  const vidFb = videoWrap.querySelector<HTMLDivElement>("#studio-video-fallback")!;
+  vidEl.addEventListener("error", () => {
     vidEl.hidden = true;
-    if (vidFb) vidFb.hidden = false;
+    vidFb.hidden = false;
   });
   modal.append(videoWrap);
 
@@ -123,7 +124,7 @@ export function createStudioGalleryOverlay(opts: {
   }
   syncText();
 
-  function close(notify = false) {
+  function close(notify: boolean) {
     const wasOpen = modal.style.display !== "none";
     modal.style.display = "none";
     if (wasOpen && notify) opts.onClose?.();
