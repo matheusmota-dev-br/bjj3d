@@ -3,6 +3,7 @@
 
 import { describe, expect, test, vi } from "vitest";
 import { $, $$, boot, frame, go, ManualObserver, realGraph, SETTINGS_KEY } from "./test/app-harness.ts";
+import { APP_NAME } from "./brand.ts";
 
 // Booting the page and drawing it in software WebGL is slow on a busy machine.
 vi.setConfig({ testTimeout: 120_000 });
@@ -14,21 +15,28 @@ const thumbs = () => $$(".thumb");
 const press = (target: EventTarget, key: string) => target.dispatchEvent(new KeyboardEvent("keydown", { key, bubbles: true, cancelable: true }));
 const pointer = (target: Element, type: string, clientX = 0) => target.dispatchEvent(new PointerEvent(type, { clientX, clientY: 0, pointerId: 1, bubbles: true }));
 /** A transition whose end has more than one way out. */
+const firstTech = () => graph.techniques[Number(Object.keys(graph.techniques)[0])];
+/** What a first visit shows: German is the default language, technique texts fall back to English. */
+const de = (x: Partial<Record<string, string>>) => x.de ?? x.en!;
 const branching = graph.transitions.findIndex((t) => t.to !== null && graph.transitions.filter((u) => u.from === t.to).length > 1);
 
 describe("first visit", () => {
-  test("opens the first reviewed technique, with the how-to-use card and no Oss! over it", () => {
+  test("opens the first technique behind the landing page; the how-to-use card waits, no Oss! over it", () => {
     const first = Number(Object.keys(graph.techniques)[0]);
-    expect($("#title").textContent).toBe(graph.techniques[first].names["pt-BR"]);
-    expect(document.title).toContain("bjj3d");
-    expect($("#kind").textContent).not.toBe("");
+    expect($("#title").textContent).toBe(de(graph.techniques[first].names));
+    expect(document.title).toBe(`${de(graph.techniques[first].names)} · ${APP_NAME}`);
+    // The badge names the lock; the first technique is an escape, which has none.
+    expect($("#kind").textContent === "").toBe(graph.transitions[first].kind == null);
     expect($("#ends").textContent).toContain("·");
     expect(thumbs()).toHaveLength(graph.techniques[first].steps.length);
-    expect($("#help").hidden).toBe(false);
+    // A first visit starts on the landing page; the card is there for later, from ⚙.
+    expect($("#landing-hero").hidden).toBe(false);
+    expect(document.body.classList.contains("landing-visible")).toBe(true);
+    expect($("#help").hidden).toBe(true);
     expect($("#help-steps").children).toHaveLength(4);
     expect(($("#help-video") as HTMLAnchorElement).href).toBe("https://youtu.be/yeQPuzHseZg");
     expect(($("#help-video") as HTMLAnchorElement).target).toBe("_blank");
-    expect($("#help-video").textContent).toBe("▶ Assista à demonstração de 60 segundos");
+    expect($("#help-video").textContent).toBe("▶ Die 60-Sekunden-Demo ansehen");
     expect($("#oss").hidden).toBe(true);
     expect(document.documentElement.dataset.theme).toBe("light");
     expect($("#theme").textContent).toBe("☀");
@@ -87,12 +95,12 @@ describe("first visit", () => {
     viewer.time = viewer.last;
     press(document.body, "ArrowRight");
     expect(viewer.time).toBe(viewer.last);
-    // Typing in the search box is not a shortcut; other inputs (a checkbox) still are.
+    // Keys pressed in a form field (the search box, a checkbox) are not shortcuts.
     viewer.time = 0;
     press($("#search"), "ArrowRight");
     expect(viewer.time).toBe(0);
     press($("#options input"), "ArrowRight");
-    expect(viewer.time).toBe(stops[1]);
+    expect(viewer.time).toBe(0);
     press(document.body, "x");
   });
 
@@ -129,9 +137,9 @@ describe("what each frame shows", () => {
     expect(items[1].classList.contains("now")).toBe(true);
     expect(items[0].querySelector<HTMLElement>(".fill")!.style.width).toBe("100%");
     expect(items[1].querySelector<HTMLElement>(".fill")!.style.width).not.toBe("0px");
-    expect(items[3].querySelector<HTMLElement>(".fill")!.style.width).toBe("0px");
+    expect(items[2].querySelector<HTMLElement>(".fill")!.style.width).toBe("0px");
     expect($("#play").textContent).toBe("❚❚");
-    expect($("#caption").textContent).toBe(`2. ${tech.steps[1].text["pt-BR"]}`);
+    expect($("#caption").textContent).toBe(`2. ${de(tech.steps[1].text)}`);
     expect($$("ol.steps li")[1].classList.contains("now-step")).toBe(true);
     const pic = $<HTMLImageElement>("#now-pic").src;
     expect(pic).toMatch(/^data:image\/jpeg/);
@@ -247,13 +255,15 @@ describe("moving between moves", () => {
     $$<HTMLButtonElement>(".tabs button")[0].click();
   });
 
-  test("an invalid or unknown address opens the first technique", async () => {
-    await go("t/999999");
-    expect($("#title").textContent).toBe(graph.techniques[Number(Object.keys(graph.techniques)[0])].names["pt-BR"]);
-    await go("nonsense");
-    expect($("#title").textContent).toBe(graph.techniques[Number(Object.keys(graph.techniques)[0])].names["pt-BR"]);
-    await go("p/999999");
-    expect($("#title").textContent).toBe(graph.techniques[Number(Object.keys(graph.techniques)[0])].names["pt-BR"]);
+  test("an invalid or unknown address says so instead of opening something else", async () => {
+    for (const hash of ["t/999999", "nonsense", "p/999999"]) {
+      await go(hash);
+      expect($("#title").textContent).toBe("Ungültiger Techniklink");
+      expect($("#play").hidden).toBe(true);
+    }
+    await go(`t/${Object.keys(graph.techniques)[0]}`);
+    expect($("#title").textContent).toBe(de(firstTech().names));
+    expect($("#play").hidden).toBe(false);
   });
 });
 
@@ -382,16 +392,16 @@ describe("settings", () => {
     expect(viewer.cameraMode).toBe("eyes1");
     $$<HTMLButtonElement>("#options .seg")[1].querySelector<HTMLElement>('[data-value="0"]')!.click();
     expect(viewer.cameraMode).toBe("eyes0");
-    $("#camchip [data-value=\"directed\"]").click();
+    $(`#camera [data-value="directed"]`).click();
     expect(viewer.cameraMode).toBe("directed");
-    expect($("#camchip [data-value=\"free\"]").getAttribute("aria-pressed")).toBe("false");
+    expect($(`#camera [data-value="free"]`).getAttribute("aria-pressed")).toBe("false");
   });
 
   test("grabbing the view hands the directed camera over", () => {
     $("#view").dispatchEvent(new PointerEvent("pointerdown", { bubbles: true }));
     expect(viewer.cameraMode).toBe("free");
-    expect($("#camchip [data-value=\"free\"]").getAttribute("aria-pressed")).toBe("true");
-    $("#camchip [data-value=\"directed\"]").click();
+    expect($(`#camera [data-value="free"]`).getAttribute("aria-pressed")).toBe("true");
+    $(`#camera [data-value="directed"]`).click();
   });
 
   test("options: repeat, mirror, who is shown, Oss!, finishing moment", () => {

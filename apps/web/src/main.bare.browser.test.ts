@@ -12,7 +12,8 @@ const graph = await realGraph();
 vi.stubEnv("DEV", false);
 await boot({
   search: "",
-  hash: "t/999999",
+  // No address and no techniques: the page falls back to the first position.
+  // (An invalid address gets its own page, tested in main.first-visit.)
   settings: "{not json",
   graph: (g) => {
     g.techniques = {};

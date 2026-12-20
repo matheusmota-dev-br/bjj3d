@@ -3,7 +3,7 @@ import { test } from "vitest";
 import assert from "node:assert/strict";
 import { ContactSolver } from "@bjj3d/core/contact";
 import { buildGraph, parse } from "@bjj3d/grapplemap";
-import { builtinMetrics, chokeGap, createMetrics, flexion, glowPoint, kneeTwist, read, shoulderRotation, SIDED, submissionKind, throat, type Kind, type Side } from "./metrics.ts";
+import { builtinMetrics, chokeGap, createMetrics, flexion, glowPoint, kneeTwist, read, shoulderRotation, SIDED, submissionKind, submissionKindForTransition, throat, type Kind, type Side } from "./metrics.ts";
 import { standing, withJoints } from "@bjj3d/core/testing";
 import { landmarksFromPlayer } from "./landmarks.ts";
 
@@ -152,4 +152,21 @@ test("kindOfTransition: a move named after a lock is that lock, even into an unl
   const m = createMetrics();
   assert.equal(m.kindOfTransition("kimura", [], ["reverse_triangle"], []), "shoulder");
   assert.equal(m.kindOfTransition("triangle", [], ["full_guard"], ["kimura"]), "choke");
+});
+
+test("kindOfTransition: an escape carries no kind, even out of a submission or named after one", () => {
+  const m = createMetrics();
+  assert.equal(m.kindOfTransition("armbar escape", [], ["armbar"], ["full_guard"]), null);
+  assert.equal(m.kindOfTransition("hitchhiker", ["escape"], ["armbar"], ["armbar"]), null);
+});
+
+test("kindOfTransition: a lock named only by its position counts only if the registry has that kind", () => {
+  const noChoke = createMetrics(builtinMetrics.filter((d) => d.id !== "choke"));
+  assert.equal(noChoke.kindOfTransition("tap", [], [], [], "north/south choke"), null);
+  assert.equal(noChoke.kindOfTransition("tap", [], [], [], "toe hold"), "kneeTwist");
+});
+
+test("submissionKindForTransition: the default registry, with the start position's name", () => {
+  assert.equal(submissionKindForTransition("tap", [], [], [], "north/south choke"), "choke");
+  assert.equal(submissionKindForTransition("the county", ["sweep"], ["full_guard"], ["armbar"]), null);
 });

@@ -13,12 +13,13 @@ describe("buildEnvironment", () => {
     expect(PLACES).toEqual(["mat", "gym", "studio", "night"]);
   });
 
-  test.each(THEMES)("mat (%s): a floor in the theme's tone and a 10 × 10 m tiled mat, fogged", (theme) => {
+  test.each(THEMES)("mat (%s): a floor in the theme's tone and a 10 × 10 m tiled mat with a ring, fogged", (theme) => {
     const env = buildEnvironment("mat", theme);
     const ground = theme === "dark" ? "#1b2029" : "#d7dce3";
-    const [floor, mat] = env.group.children as THREE.Mesh[];
-    expect(standard(floor).color.equals(new THREE.Color(ground))).toBe(true);
-    expect((floor.geometry as THREE.PlaneGeometry).parameters.width).toBe(60);
+    const [floor, matGroup] = env.group.children;
+    const [mat, ring] = matGroup.children as THREE.Mesh[];
+    expect(standard(floor as THREE.Mesh).color.equals(new THREE.Color(ground))).toBe(true);
+    expect(((floor as THREE.Mesh).geometry as THREE.PlaneGeometry).parameters.width).toBe(60);
     expect((mat.geometry as THREE.PlaneGeometry).parameters.width).toBe(10);
     expect(mat.position.y).toBeGreaterThan(floor.position.y);
     const tex = standard(mat).map!;
@@ -26,10 +27,14 @@ describe("buildEnvironment", () => {
     expect((tex.image as HTMLCanvasElement).width).toBe(10 * 96);
     expect(tex.colorSpace).toBe(THREE.SRGBColorSpace);
     // Both lie flat and take shadows.
-    for (const m of [floor, mat]) {
+    for (const m of [floor as THREE.Mesh, mat]) {
       expect(m.rotation.x).toBeCloseTo(-Math.PI / 2, 9);
       expect(m.receiveShadow).toBe(true);
     }
+    // A thin competition circle just above the mat, around both fighters.
+    expect((ring.geometry as THREE.RingGeometry).parameters.innerRadius).toBe(1.92);
+    expect(ring.position.y).toBeGreaterThan(mat.position.y);
+    expect(ring.material).toBeInstanceOf(THREE.MeshBasicMaterial);
     expect(env.background.equals(new THREE.Color(ground))).toBe(true);
     expect(env.fog).toBeInstanceOf(THREE.Fog);
     expect([env.fog!.near, env.fog!.far]).toEqual([9, 28]);
@@ -39,14 +44,14 @@ describe("buildEnvironment", () => {
     expect(env.hemi).toBe(1.3);
   });
 
-  test.each(THEMES)("gym (%s): the mat inside a 12 m room with four walls, a ceiling and four light panels", (theme) => {
+  test.each(THEMES)("gym (%s): the mat inside a 12 m room with four walls, a ceiling, four light panels and four logos", (theme) => {
     const env = buildEnvironment("gym", theme);
     const [floor, mat, room] = env.group.children;
     expect(((floor as THREE.Mesh).geometry as THREE.PlaneGeometry).parameters.width).toBe(12);
-    expect((mat as THREE.Mesh).isMesh).toBe(true);
+    expect((mat.children[0] as THREE.Mesh).isMesh).toBe(true);
     expect(room).toBeInstanceOf(THREE.Group);
     const parts = room.children as THREE.Mesh[];
-    expect(parts).toHaveLength(9);
+    expect(parts).toHaveLength(13);
     const walls = parts.slice(0, 4);
     // One wall on each side, 6 m from the centre, all sharing the padded wall texture.
     const sides = walls.map((w) => [Math.round(w.position.x), Math.round(w.position.z)].join(","));
@@ -57,16 +62,25 @@ describe("buildEnvironment", () => {
     }
     expect((standard(walls[0]).map!.image as HTMLCanvasElement).width).toBe(1024);
     expect(parts[4].position.y).toBe(3.6);
-    for (const p of parts.slice(5)) {
+    for (const p of parts.slice(5, 9)) {
       expect(p.material).toBeInstanceOf(THREE.MeshBasicMaterial);
       expect(p.position.y).toBeCloseTo(3.59, 9);
     }
-    // A room looks the same in both themes: bright, no fog, the camera kept inside.
-    expect(env.fog).toBeNull();
-    expect(env.light).toBe(true);
+    // The logo hangs on each wall, just in front of it, all sharing one texture.
+    const logos = parts.slice(9);
+    const logoSides = logos.map((l) => [Math.round(l.position.x), Math.round(l.position.z)].join(","));
+    expect(new Set(logoSides)).toEqual(new Set(["0,-6", "-6,0", "0,6", "6,0"]));
+    for (const l of logos) {
+      expect(l.position.y).toBeCloseTo(2.02, 9);
+      expect(l.material).toBe(logos[0].material);
+      expect((l.material as THREE.MeshBasicMaterial).map!.colorSpace).toBe(THREE.SRGBColorSpace);
+    }
+    // A room looks the same in both themes: a dark hall, fogged, the camera kept inside.
+    expect([env.fog!.near, env.fog!.far]).toEqual([8.5, 16]);
+    expect(env.light).toBe(false);
     expect(env.maxDistance).toBe(5.2);
-    expect(env.hemi).toBe(1.5);
-    expect(env.background.equals(new THREE.Color("#2a2a2a"))).toBe(true);
+    expect(env.hemi).toBe(1.35);
+    expect(env.background.equals(new THREE.Color("#141923"))).toBe(true);
   });
 
   test.each(THEMES)("studio (%s): one tone for floor, fog and sky, only shadows show depth", (theme) => {
