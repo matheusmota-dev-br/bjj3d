@@ -52,3 +52,16 @@ Stand: 20.12.2026.
 
 - **P-03** `<video>` ohne `preload`: Mit `preload="none"` sähe man nur ein schwarzes Feld. Der Abbruch im Log stört Nutzer nicht.
 - **V-05, V-06, V-09, V-10, K-01**: Gestaltungsfragen oder toter Code ohne Auswirkung; nicht ohne Rückfrage.
+
+## Testabdeckung auf 100 % (CI-Regel des Repos)
+
+Der CI-Job `unit` verlangt 100 % Abdeckung. Stand jetzt (`npx vitest run --coverage`): 39 Testdateien, 375 Tests grün; Anweisungen 4629/4629, Zweige 1867/1867, Funktionen 807/807, Zeilen 3700/3700. `tsc -b` ohne Fehler. E2E (`npm run test:e2e`): 76 bestanden, 26 übersprungen, 0 fehlgeschlagen (wie vorher).
+
+Beim Testen gefundene und behobene Fehler, jeweils erst mit fehlschlagendem Test belegt:
+
+1. **Modell-Cache** (`packages/three/src/athlete.ts`): merkte sich nur das erste geladene Modell, egal welche URL danach kam. Jetzt ein Eintrag pro URL.
+2. **Textur-Cache** (ebenda): Eine Textur, die nicht lud, blieb als Fehler gespeichert und wurde nie neu versucht. Jetzt wird sie vergessen.
+3. **Quiz-Absturz** (`apps/web/src/fundamentalsUi.ts`): Enthielt der gespeicherte Quiz-Stand nur Fragen, die es nicht mehr gibt (z. B. nach einem Daten-Update), warf der Quiz-Tab „Cannot read properties of undefined (reading 'id')“. Jetzt beginnt das Quiz neu.
+4. **Panel nach Sprachwechsel** (`apps/web/src/main.ts`): Auf der Startseite ohne #-Adresse ging das offene Panel nach dem Neuladen wieder zu. Jetzt bleibt es offen.
+
+Außerdem: unerreichbaren Code vereinfacht (z. B. Prüfungen auf fehlenden 3D-Viewer, wo es immer einen gibt; die tote `#camchip`-Abfrage) und die Testumgebung isoliert (ein Merker aus einer früheren Testdatei verfälschte spätere).
