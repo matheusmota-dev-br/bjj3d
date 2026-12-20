@@ -163,6 +163,10 @@ function paintWith(look: BuiltinLook, color: THREE.ColorRepresentation, u: Share
   }
   const c = new THREE.Color(color);
   const beltMat = lit({ color: beltColor, roughness: 0.85 }, u);
-  if (look === "wood") return { body: lit({ map: grain(), roughness: 0.55 }, u), joint: lit({ color: c, roughness: 0.45 }, u), belt: beltMat };
+  if (look === "wood") {
+    // Two distinct wood tones so both athletes stay clearly separated even in tight clinches.
+    const woodTint = c.r > c.b ? "#f2dfc4" : "#8c6548";
+    return { body: lit({ map: grain(), color: woodTint, roughness: 0.56 }, u), joint: lit({ color: c, roughness: 0.44 }, u), belt: beltMat };
+  }
   return { body: lit({ color: c, roughness: 0.6 }, u), joint: lit({ color: c.clone().multiplyScalar(0.6), roughness: 0.5 }, u), belt: beltMat };
 }

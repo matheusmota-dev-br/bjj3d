@@ -9,7 +9,7 @@ import type { Kind } from "@bjj3d/metrics";
 const root = { lang: "", dir: "" };
 beforeEach(() => {
   (globalThis as { document?: unknown }).document = { documentElement: root };
-  setLang("pt-BR");
+  setLang("en");
 });
 
 test("every language has every English key", () => {
@@ -19,11 +19,11 @@ test("every language has every English key", () => {
   }
 });
 
-test("pt-BR is the default, and an unknown language falls back to it", () => {
-  assert.equal(currentLang(), "pt-BR");
+test("en is the fallback for an unknown language", () => {
+  assert.equal(currentLang(), "en");
   setLang("xx");
-  assert.equal(currentLang(), "pt-BR");
-  assert.deepEqual(root, { lang: "pt-BR", dir: "ltr" });
+  assert.equal(currentLang(), "en");
+  assert.deepEqual(root, { lang: "en", dir: "ltr" });
 });
 
 test("Arabic is written right to left", () => {
@@ -74,4 +74,12 @@ test("kinds have a name, a risk sentence and a measure label", () => {
   // Choke gaps are metres, shown in centimetres.
   assert.match(measureLabel("choke", 0.114), /11/);
   assert.doesNotMatch(measureLabel("choke", 0.114), /0\.1/);
+});
+
+test("copyLang: the overlays have German, English and Arabic copy; every other language reads English", async () => {
+  const { copyLang } = await import("./i18n.ts");
+  assert.equal(copyLang("de"), "de");
+  assert.equal(copyLang("ar"), "ar");
+  assert.equal(copyLang("en"), "en");
+  for (const l of ["fr", "es", "pt-BR", "ja", "tr", ""]) assert.equal(copyLang(l), "en", l);
 });

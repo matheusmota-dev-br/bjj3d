@@ -1,0 +1,13 @@
+{
+  "role": "dialog",
+  "ariaModal": null,
+  "focusInsideAfterOpen": false,
+  "closeEsc": true,
+  "focusAfterEsc": "settings-btn",
+  "outsidePoint": {
+    "x": 4,
+    "y": 422,
+    "el": "view"
+  },
+  "closeOutside": true
+}

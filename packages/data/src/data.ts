@@ -35,11 +35,37 @@ export interface TransitionEntry {
 export interface TechniqueFile {
   id: string;
   reviewed: boolean;
+  /** Editorial review status (always "entwurf" until verified by a coach). */
+  status?: "entwurf" | "geprüft";
+  geprueftVon?: string;
+  datum?: string;
+  /** Optional honest note when the linked GrappleMap animation shows a variant / partial endpoint. */
+  variantNote?: Text;
   names: Text;
   source: { grapplemap_line: number; from: string; to: string };
   steps: { frame: number; text: Text }[];
   risk?: Text;
   note?: Text;
+  /** Optional perspective-specific names (bottom vs top). */
+  perspective?: { top?: Text; bottom?: Text };
+  /** Optional prerequisites (grips, inside position, posture break) needed before finishing. */
+  prerequisites?: Text[];
+  /** True when the active fighter is escaping/defending a disadvantageous position. */
+  defensive?: boolean;
+  /** Optional recommended belt level and uniform tags. */
+  belt?: "white" | "blue" | "purple" | "brown" | "black";
+  giMode?: ("gi" | "nogi")[];
+  /** Optional grip, timing, and pressure/breathing coaching cues (inspired by gi-plan). */
+  grip?: Text;
+  timing?: Text;
+  pressure?: Text;
+  /** Optional competition legality note with explicit version/date (orientation only). */
+  rules?: {
+    whiteBeltGi: boolean;
+    whiteBeltNoGi: boolean;
+    note: Text;
+    asOf: string;
+  };
 }
 
 export interface GraphFile {

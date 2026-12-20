@@ -1,0 +1,18 @@
+{
+  "mobile-de": {
+    "fps": 60.2,
+    "pixelRatio": 2,
+    "canvas": [
+      780,
+      1688
+    ]
+  },
+  "mobile-ar": {
+    "fps": 60.2,
+    "pixelRatio": 2,
+    "canvas": [
+      780,
+      1688
+    ]
+  }
+}

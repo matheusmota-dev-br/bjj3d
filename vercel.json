@@ -1,0 +1,20 @@
+{
+  "buildCommand": "cd apps/web && ../../node_modules/.bin/vite build",
+  "outputDirectory": "apps/web/dist",
+  "framework": "vite",
+  "installCommand": "npx -y pnpm@10 install --ignore-scripts",
+  "headers": [
+    {
+      "source": "/studio/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/graph.json",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    }
+  ]
+}

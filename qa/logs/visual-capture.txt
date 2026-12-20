@@ -1,0 +1,44 @@
+t 22 Upa Escape (Mount)
+t 387 Side Control Shrimp Escape
+t 389 Guard Recovery → Closed Guard
+t 314 Back Escape (Seatbelt → Safe)
+t 94 Hip Bump Sweep
+t 89 Pendulum / Flower Sweep
+t 92 Armbar-Setup aus der Closed Guard
+t 101 Kimura (Konter gegen Stützhand)
+t 74 Wechsel zum Triangle Choke
+t 419 Knee Cut / Slice Pass
+t 458 Armbar aus Knee on Belly
+t 115 Rear Naked Choke (Arm isoliert)
+t 102 full guard kimura threat: finish
+t 412 arm-in guillotine: finish
+t 428 basic omoplata finish: tap
+t 431 tap-through triangle
+t 1189 seated rnc w/ trapped arm: tap
+t 1190 rear naked choke w/ arm trapped: tap
+t 1191 side control darce: tap
+t 1192 perfect kimura: tap
+t 1197 side control arm triangle: tap
+t 1203 full guard kimura: tap
+t 1204 knee bar: tap
+t 1206 perpendicular triangle: tap
+t 1207 arm bar w/ single leg over: tap
+t 1211 spider web w/ near arm extended but far arm free: tap
+t 1216 honey hole heel hook: tap
+t 1244 rnc on side: tap
+t 1303 standing rnc: tap
+t 1316 monoplata w/ leg trapped: tap
+t 1324 prone rnc: tap
+t 1333 rnc with one hook and hip control: tap
+t 866 reverse butter to single x
+t 867 sweep
+t 483 blocked by de la riva
+t 484 stand up
+t 110 escape start
+t 111 honey hole escape route → standing up from footsies
+t 44 the county
+t 10 truck → leg pushed down from truck
+settings done
+cog done
+mobile done
+sheets: 50

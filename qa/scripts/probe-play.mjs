@@ -1,0 +1,15 @@
+import { chromium } from "playwright";
+import { launchOptions } from "./browser.mjs";
+const b = await chromium.launch(launchOptions());
+const p = await b.newPage({ viewport: { width: 1280, height: 800 } });
+await p.addInitScript(() => { localStorage.setItem("bjj3d.settings.v2", JSON.stringify({ helpSeen: true, oss: false, lang: "de" })); localStorage.setItem("bjjatlas.started.v1", "1"); });
+await p.goto("http://localhost:5173/?debug=1#t/458");
+await p.waitForFunction(() => document.querySelectorAll("#thumbs .thumb").length > 0);
+const st = () => p.evaluate(() => { const v = window.viewer; return { playing: v.playing, time: +v.time.toFixed(2), last: v.last, label: document.querySelector("#play").getAttribute("aria-label"), txt: document.querySelector("#play").textContent }; });
+console.log("start", await st());
+await p.waitForTimeout(1500); console.log("1.5s", await st());
+await p.locator("#play").click(); console.log("after click", await st());
+await p.waitForTimeout(300); console.log("+300ms", await st());
+const hit = await p.evaluate(() => { const r = document.querySelector("#play").getBoundingClientRect(); const e = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return e?.id || e?.className; });
+console.log("element at play center:", hit);
+await b.close();

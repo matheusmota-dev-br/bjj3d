@@ -1,0 +1,15 @@
+{
+  "role": "dialog",
+  "ariaModal": null,
+  "focusInsideAfterOpen": true,
+  "closeX": true,
+  "focusAfterX": "pf-quick-btn",
+  "closeEsc": true,
+  "focusAfterEsc": "pf-quick-btn",
+  "outsidePoint": {
+    "x": 640,
+    "y": 360,
+    "el": "view"
+  },
+  "closeOutside": false
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "heapMB": 18.2,
+    "geometries": 45,
+    "textures": 10,
+    "calls": 24,
+    "triangles": 55106,
+    "programs": 21
+  },
+  {
+    "heapMB": 18.9,
+    "geometries": 45,
+    "textures": 10,
+    "calls": 22,
+    "triangles": 55104,
+    "programs": 21
+  },
+  {
+    "heapMB": 19.1,
+    "geometries": 45,
+    "textures": 10,
+    "calls": 23,
+    "triangles": 55106,
+    "programs": 21
+  },
+  {
+    "heapMB": 19.2,
+    "geometries": 45,
+    "textures": 10,
+    "calls": 22,
+    "triangles": 55104,
+    "programs": 21
+  },
+  {
+    "heapMB": 19.2,
+    "geometries": 45,
+    "textures": 10,
+    "calls": 23,
+    "triangles": 55106,
+    "programs": 21
+  },
+  {
+    "heapMB": 19.3,
+    "geometries": 45,
+    "textures": 10,
+    "calls": 22,
+    "triangles": 55104,
+    "programs": 21
+  },
+  {
+    "heapMB": 19.3,
+    "geometries": 45,
+    "textures": 10,
+    "calls": 23,
+    "triangles": 55106,
+    "programs": 21
+  },
+  {
+    "heapMB": 19.5,
+    "geometries": 45,
+    "textures": 10,
+    "calls": 23,
+    "triangles": 55106,
+    "programs": 21
+  }
+]

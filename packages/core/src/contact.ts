@@ -193,10 +193,12 @@ function keepLengths(a: P, acc: Acc, lengths: Float64Array, bones: [number, numb
 
 const BONE_IDX = [0, 1].flatMap((pl) => BONES.map(([j, k]) => [idx(pl, j), idx(pl, k), invMass(j), invMass(k)] as [number, number, number, number]));
 
-function solveFrame(input: P, m: Model, iterations = ITERATIONS, anchor = ANCHOR): P {
+const boneLengths = (f: P) => new Float64Array(BONE_IDX.map(([p, q]) => Math.hypot(f[q] - f[p], f[q + 1] - f[p + 1], f[q + 2] - f[p + 2])));
+
+/** Solves one frame. `lengths`: the bones' lengths to keep; by default the frame's own (right for a keyframe). */
+function solveFrame(input: P, m: Model, iterations = ITERATIONS, anchor = ANCHOR, lengths = boneLengths(input)): P {
   const a = new Float64Array(input);
   const acc: Acc = { d: new Float64Array(a.length), n: new Float64Array(a.length / 3) };
-  const lengths = new Float64Array(BONE_IDX.map(([p, q]) => Math.hypot(input[q] - input[p], input[q + 1] - input[p + 1], input[q + 2] - input[p + 2])));
   for (let it = 0; it < iterations; it++) {
     for (const [i, k] of m.cross) separate(a, acc, m, i, k, 1);
     for (const [i, k] of m.self) separate(a, acc, m, i, k, 0.5);
@@ -241,7 +243,15 @@ export class ContactSolver {
     for (let i = 0; i < k.length - 1; i++)
       for (let s = 0; s < SUBSTEPS; s++) input.push(s === 0 ? k[i] : catmull(k[Math.max(0, i - 1)], k[i], k[i + 1], k[Math.min(k.length - 1, i + 2)], s / SUBSTEPS));
     input.push(k[k.length - 1]);
-    const solved = input.map((f) => solveFrame(f, this.m));
+    // Interpolating point by point shortens a bone that turns: a frame between two keyframes keeps their lengths,
+    // blended by where it lies between them (GrappleMap's spine really bends), not its own. Keyframes keep their own,
+    // so a transition still ends exactly as its position solves.
+    const keyLengths = k.map(boneLengths);
+    const lengths = input.map((_, i) => {
+      const g = Math.floor(i / SUBSTEPS), u = (i % SUBSTEPS) / SUBSTEPS;
+      return u === 0 ? keyLengths[g] : keyLengths[g].map((l, b) => l + (keyLengths[g + 1][b] - l) * u);
+    });
+    const solved = input.map((f, i) => solveFrame(f, this.m, ITERATIONS, ANCHOR, lengths[i]));
     const n = solved.length;
     const corr = solved.map((f, i) => f.map((v, c) => v - input[i][c]));
     for (let pass = 0; pass < 2; pass++) {
@@ -251,7 +261,7 @@ export class ContactSolver {
     return input.map((f, i) => {
       if (i === 0 || i === n - 1) return toPose(solved[i]);
       const smoothed = f.map((v, c) => v + corr[i][c]);
-      return toPose(solveFrame(smoothed, this.m, 6, 0));
+      return toPose(solveFrame(smoothed, this.m, 6, 0, lengths[i]));
     });
   }
 }

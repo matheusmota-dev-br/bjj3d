@@ -19,6 +19,8 @@ export function settingsMenu(p: SettingsProps): Settings {
     ...p.rows.map((r) => el("div", { className: "row" }, el("span", { className: "label", id: `${r.id}-label` }, r.label), r.control)),
     el("div", { id: "options" }, ...p.options),
     actions);
+  panel.setAttribute("role", "dialog");
+  panel.setAttribute("aria-label", p.title);
   const btn = button({ label: "⚙", kind: "float", id: "settings-btn", title: p.title });
   btn.setAttribute("aria-expanded", "false");
   const close = () => { panel.hidden = true; btn.setAttribute("aria-expanded", "false"); };

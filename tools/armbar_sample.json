@@ -1,0 +1,305 @@
+{
+  "technique": {
+    "id": "armlock-from-closed-guard",
+    "reviewed": false,
+    "names": {
+      "en": "Armbar setup from closed guard",
+      "pt-BR": "Montagem da chave de braço da guarda fechada",
+      "de": "Armbar-Setup aus der Closed Guard"
+    },
+    "source": {
+      "grapplemap_line": 5658,
+      "from": "distance closed guard",
+      "to": "arm lock"
+    },
+    "steps": [
+      {
+        "frame": 0,
+        "text": {
+          "en": "Closed guard, opponent at a distance.",
+          "pt-BR": "Guarda fechada, adversário afastado.",
+          "de": "Closed Guard, Gegner auf Distanz."
+        }
+      },
+      {
+        "frame": 2,
+        "text": {
+          "en": "Control the arm and turn the hips to that side.",
+          "pt-BR": "Controle o braço e gire o quadril para o lado dele.",
+          "de": "Arm kontrollieren und die Hüfte zu dieser Seite eindrehen."
+        }
+      },
+      {
+        "frame": 4,
+        "text": {
+          "en": "Leg over the head, knees together.",
+          "pt-BR": "Perna por cima da cabeça, joelhos fechados.",
+          "de": "Bein über den Kopf legen, Knie eng schließen."
+        }
+      },
+      {
+        "frame": 6,
+        "text": {
+          "en": "Leg over, hips turned: the lock is set, not finished.",
+          "pt-BR": "Perna por cima, quadril girado: a chave está montada, não finalizada.",
+          "de": "Bein über dem Kopf, Hüfte eingedreht: Der Hebel ist angesetzt, noch nicht beendet."
+        }
+      }
+    ],
+    "note": {
+      "en": "GrappleMap's transition stops at the setup (elbow still bent about 50°); the finish is not in the data.",
+      "pt-BR": "A transição do GrappleMap para na montagem (cotovelo ainda dobrado, cerca de 50°); a finalização não está nos dados.",
+      "de": "Dieser Übergang aus GrappleMap endet beim Setup (Ellbogen noch ca. 50° gebeugt); der Finish ist nicht in den Daten enthalten."
+    }
+  },
+  "transitionIndex": 92,
+  "poseIndex": 11,
+  "pose": [
+    {
+      "LeftToe": [
+        -0.3759999999999999,
+        0.027,
+        -0.5229999999999999
+      ],
+      "RightToe": [
+        -0.6559999999999999,
+        0.026,
+        0.0030000000000001137
+      ],
+      "LeftHeel": [
+        -0.2629999999999999,
+        0.066,
+        -0.34099999999999997
+      ],
+      "RightHeel": [
+        -0.42799999999999994,
+        0.03,
+        -0.03400000000000003
+      ],
+      "LeftAnkle": [
+        -0.24,
+        0.041,
+        -0.4119999999999999
+      ],
+      "RightAnkle": [
+        -0.48,
+        0.04,
+        0.03600000000000003
+      ],
+      "LeftKnee": [
+        0.16800000000000015,
+        0.062,
+        -0.29499999999999993
+      ],
+      "RightKnee": [
+        -0.19300000000000006,
+        0.062,
+        0.34799999999999986
+      ],
+      "LeftHip": [
+        -0.248,
+        0.177,
+        -0.2549999999999999
+      ],
+      "RightHip": [
+        -0.347,
+        0.136,
+        -0.052000000000000046
+      ],
+      "LeftShoulder": [
+        0.09699999999999998,
+        0.448,
+        -0.1479999999999999
+      ],
+      "RightShoulder": [
+        -0.014000000000000012,
+        0.459,
+        0.17099999999999982
+      ],
+      "LeftElbow": [
+        0.1509999999999998,
+        0.239,
+        0.041999999999999815
+      ],
+      "RightElbow": [
+        0.20000000000000018,
+        0.285,
+        0.08999999999999986
+      ],
+      "LeftWrist": [
+        0.4079999999999999,
+        0.254,
+        0.07100000000000017
+      ],
+      "RightWrist": [
+        0.4620000000000002,
+        0.262,
+        0.1280000000000001
+      ],
+      "LeftHand": [
+        0.4740000000000002,
+        0.256,
+        0.03399999999999981
+      ],
+      "RightHand": [
+        0.5339999999999998,
+        0.282,
+        0.14100000000000001
+      ],
+      "LeftFingers": [
+        0.548,
+        0.259,
+        0.05500000000000016
+      ],
+      "RightFingers": [
+        0.5979999999999999,
+        0.267,
+        0.1030000000000002
+      ],
+      "Core": [
+        -0.264,
+        0.39,
+        -0.09099999999999997
+      ],
+      "Neck": [
+        0.05799999999999983,
+        0.5,
+        0.016000000000000014
+      ],
+      "Head": [
+        0.1280000000000001,
+        0.589,
+        0.13099999999999978
+      ]
+    },
+    {
+      "LeftToe": [
+        0.2469999999999999,
+        0.946,
+        0.13099999999999978
+      ],
+      "RightToe": [
+        0.04700000000000015,
+        0.878,
+        -0.17300000000000004
+      ],
+      "LeftHeel": [
+        0.05799999999999983,
+        0.836,
+        0.08300000000000018
+      ],
+      "RightHeel": [
+        -0.04600000000000004,
+        0.703,
+        -0.05499999999999994
+      ],
+      "LeftAnkle": [
+        0.1339999999999999,
+        0.81,
+        0.12199999999999989
+      ],
+      "RightAnkle": [
+        0.027000000000000135,
+        0.712,
+        -0.10299999999999998
+      ],
+      "LeftKnee": [
+        0.2749999999999999,
+        0.456,
+        0.29300000000000015
+      ],
+      "RightKnee": [
+        0.32200000000000006,
+        0.42,
+        -0.17700000000000005
+      ],
+      "LeftHip": [
+        0.052000000000000046,
+        0.108,
+        0.19099999999999984
+      ],
+      "RightHip": [
+        0.052000000000000046,
+        0.109,
+        -0.038000000000000034
+      ],
+      "LeftShoulder": [
+        0.6560000000000001,
+        0.139,
+        0.1629999999999998
+      ],
+      "RightShoulder": [
+        0.5750000000000002,
+        0.11,
+        -0.16700000000000004
+      ],
+      "LeftElbow": [
+        0.43800000000000017,
+        0.124,
+        0.35599999999999987
+      ],
+      "RightElbow": [
+        0.30799999999999983,
+        0.183,
+        -0.26
+      ],
+      "LeftWrist": [
+        0.48099999999999987,
+        0.314,
+        0.18699999999999983
+      ],
+      "RightWrist": [
+        0.3849999999999998,
+        0.263,
+        -0.016000000000000014
+      ],
+      "LeftHand": [
+        0.4620000000000002,
+        0.322,
+        0.1120000000000001
+      ],
+      "RightHand": [
+        0.34799999999999986,
+        0.315,
+        0.0259999999999998
+      ],
+      "LeftFingers": [
+        0.5070000000000001,
+        0.301,
+        0.051000000000000156
+      ],
+      "RightFingers": [
+        0.33599999999999985,
+        0.322,
+        0.1030000000000002
+      ],
+      "Core": [
+        0.29700000000000015,
+        0.1,
+        0.07500000000000018
+      ],
+      "Neck": [
+        0.6499999999999999,
+        0.144,
+        -0.010999999999999899
+      ],
+      "Head": [
+        0.7839999999999998,
+        0.236,
+        -0.04699999999999993
+      ]
+    }
+  ],
+  "capsules": {
+    "upperArm": 0.048,
+    "foreArm": 0.03,
+    "thigh": 0.069,
+    "shin": 0.044,
+    "chest": 0.124,
+    "abdomen": 0.147,
+    "pelvis": 0.085,
+    "hand": 0.054,
+    "head": 0.075,
+    "foot": 0.029
+  }
+}

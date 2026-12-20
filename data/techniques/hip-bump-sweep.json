@@ -1,0 +1,110 @@
+{
+  "id": "hip-bump-sweep",
+  "reviewed": false,
+  "names": {
+    "en": "Hip Bump Sweep",
+    "pt-BR": "Raspagem de quadril (Hip Bump)",
+    "de": "Hip Bump Sweep",
+    "ar": "إسقاط دفع الورك (Hip Bump)"
+  },
+  "source": {
+    "grapplemap_line": 5708,
+    "from": "distance closed guard",
+    "to": "hip bump sweep w/ hand post"
+  },
+  "steps": [
+    {
+      "frame": 0,
+      "text": {
+        "en": "Wait until the opponent sits back upright from closed guard.",
+        "pt-BR": "Aguarde o adversário erguer demais a postura.",
+        "de": "Nutzen, sobald der Gegner sich zu aufrecht nach hinten setzt.",
+        "ar": "انتظر اعتدال الخصم للخلف داخل الحرس المغلق."
+      }
+    },
+    {
+      "frame": 1,
+      "text": {
+        "en": "Sit up explosively and post one hand behind you.",
+        "pt-BR": "Sente explosivamente apoiando uma mão atrás.",
+        "de": "Sofort aufsetzen und eine Hand stabil hinter dir abstützen.",
+        "ar": "اجلس بسرعة واستند بيدك خلفك."
+      }
+    },
+    {
+      "frame": 3,
+      "text": {
+        "en": "Trap the opponent's posting arm and drive your hips diagonally up into Mount.",
+        "pt-BR": "Prenda o braço de apoio e impulsione o quadril para a montada.",
+        "de": "Stützarm eng blockieren und Hüfte explosiv diagonal hoch in Mount schieben.",
+        "ar": "حبس ذراع الاستناد ودفع الورك قطرياً نحو الماونت."
+      }
+    }
+  ],
+  "note": {
+    "en": "Biomechanics: hips must rise above the opponent's belt line. Common mistake: pushing sideways while hips stay low.",
+    "de": "Biomechanik: Deine Hüfte muss über Ukes Gürtellinie steigen. Häufiger Fehler: tief bleiben und nur seitlich schieben.",
+    "ar": "الميكانيكا الحيوية: يجب أن يرتفع وركك فوق خط حزام الخصم."
+  },
+  "belt": "white",
+  "giMode": [
+    "gi",
+    "nogi"
+  ],
+  "defensive": false,
+  "perspective": {
+    "bottom": {
+      "de": "Explosiver Sweep + Kimura-/Guillotine-Falle",
+      "en": "Sweep threat chaining to kimura or guillotine",
+      "ar": "إسقاط سريع يتصل بالكيمورا والمقصلة"
+    },
+    "top": {
+      "de": "Gewicht tief halten & Stützhand schützen",
+      "en": "Keep weight low and avoid wide posts",
+      "ar": "خفض الوزن وتجنب الاستناد الواسع"
+    }
+  },
+  "prerequisites": [
+    {
+      "de": "Gegner sitzt aufrecht nach hinten",
+      "en": "Opponent postures straight back",
+      "ar": "اعتدال الخصم للخلف"
+    },
+    {
+      "de": "Stützhand auf der Kippseite blockiert",
+      "en": "Posting arm trapped on sweep side",
+      "ar": "حبس ذراع الاستناد"
+    }
+  ],
+  "grip": {
+    "de": "Overwrap am Ellbogen/Oberarm (oder Ärmel im Gi)",
+    "en": "Overwrap on elbow/triceps (or sleeve in Gi)",
+    "ar": "لف الذراع فوق مرفق الخصم"
+  },
+  "timing": {
+    "de": "Genau in dem Moment aufsetzen, wenn Uke die Hände löst",
+    "en": "Sit up as soon as Uke pulls hands back",
+    "ar": "اجلس لحظة سحب الخصم ليديه"
+  },
+  "pressure": {
+    "de": "Hüfte hoch & diagonal drehen — nicht nach hinten fallen",
+    "en": "Drive hips high and diagonal into the top position",
+    "ar": "دفع الورك عالياً وقطرياً للأمام"
+  },
+  "rules": {
+    "whiteBeltGi": true,
+    "whiteBeltNoGi": true,
+    "asOf": "IBJJF 2024 (Orientierung)",
+    "note": {
+      "de": "Erlaubt für White Belts im Gi & No-Gi.",
+      "en": "Legal for white belts in Gi & No-Gi.",
+      "ar": "مسموح للحزام الأبيض في البدلة وبدون بدلة."
+    }
+  },
+  "status": "entwurf",
+  "variantNote": {
+    "de": "Animation endet beim Abstützen der Hand („hip bump sweep w/ hand post“) – dem idealen Eingang für die Kimura (#101). Das komplette Durchrollen bis Mount folgt in #135.",
+    "en": "Animation stops at the hand post (“hip bump sweep w/ hand post”) — the ideal setup for the kimura (#101). The full roll to mount continues in #135.",
+    "ar": "تنتهي الحركة عند سند اليد على البساط — وهو المدخل المثالي لـ Kimura (#101). يكتمل الإسقاط إلى Mount في #135."
+  }
+}

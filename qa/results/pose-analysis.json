@@ -1,0 +1,2064 @@
+{
+  "summary": {
+    "transitions": 1485,
+    "overlapOver5cm": 9,
+    "overlapOver10cm": 1,
+    "underFloor": 0,
+    "bothFloating": 4,
+    "kneeBackward": 23,
+    "elbowOverflex": 121,
+    "jumps": 1068,
+    "footSlide": 441,
+    "boneDrift": 1210
+  },
+  "driftCompare": [
+    {
+      "i": 22,
+      "name": "upa escape",
+      "solvedMax": 0.086,
+      "rawMax": 0.085,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 387,
+      "name": "shrimp escape",
+      "solvedMax": 0.108,
+      "rawMax": 0.106,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 389,
+      "name": "to full guard",
+      "solvedMax": 0.149,
+      "rawMax": 0.15,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 314,
+      "name": "escape",
+      "solvedMax": 0.321,
+      "rawMax": 0.32,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 94,
+      "name": "hip bump",
+      "solvedMax": 0.096,
+      "rawMax": 0.097,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 89,
+      "name": "pendulum sweep start",
+      "solvedMax": 0,
+      "rawMax": 0.055,
+      "worstBone": null
+    },
+    {
+      "i": 92,
+      "name": "...",
+      "solvedMax": 0,
+      "rawMax": 0.067,
+      "worstBone": null
+    },
+    {
+      "i": 101,
+      "name": "top posts, bottom kimuras",
+      "solvedMax": 0,
+      "rawMax": 0.076,
+      "worstBone": null
+    },
+    {
+      "i": 74,
+      "name": "switch to triangle",
+      "solvedMax": 0.25,
+      "rawMax": 0.219,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 419,
+      "name": "start knee slice pass",
+      "solvedMax": 0,
+      "rawMax": 0.069,
+      "worstBone": null
+    },
+    {
+      "i": 458,
+      "name": "arm bar",
+      "solvedMax": 0.119,
+      "rawMax": 0.119,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 115,
+      "name": "rear naked choke",
+      "solvedMax": 0,
+      "rawMax": 0.056,
+      "worstBone": null
+    },
+    {
+      "i": 102,
+      "name": "finish",
+      "solvedMax": 0.237,
+      "rawMax": 0.236,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 412,
+      "name": "finish",
+      "solvedMax": 0,
+      "rawMax": 0.038,
+      "worstBone": null
+    },
+    {
+      "i": 428,
+      "name": "tap",
+      "solvedMax": 0.243,
+      "rawMax": 0.244,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 431,
+      "name": "tap-through triangle",
+      "solvedMax": 0.218,
+      "rawMax": 0.216,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 1189,
+      "name": "tap",
+      "solvedMax": 0.241,
+      "rawMax": 0.24,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 1190,
+      "name": "tap",
+      "solvedMax": 0.145,
+      "rawMax": 0.144,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 1191,
+      "name": "tap",
+      "solvedMax": 0.148,
+      "rawMax": 0.148,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 1192,
+      "name": "tap",
+      "solvedMax": 0.302,
+      "rawMax": 0.303,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 1197,
+      "name": "tap",
+      "solvedMax": 0.2,
+      "rawMax": 0.198,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 1203,
+      "name": "tap",
+      "solvedMax": 0.146,
+      "rawMax": 0.156,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 1204,
+      "name": "tap",
+      "solvedMax": 0.223,
+      "rawMax": 0.223,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 1206,
+      "name": "tap",
+      "solvedMax": 0.225,
+      "rawMax": 0.185,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 1207,
+      "name": "tap",
+      "solvedMax": 0.089,
+      "rawMax": 0.084,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 1211,
+      "name": "tap",
+      "solvedMax": 0.182,
+      "rawMax": 0.179,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 1216,
+      "name": "tap",
+      "solvedMax": 0.152,
+      "rawMax": 0.15,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 1244,
+      "name": "tap",
+      "solvedMax": 0.182,
+      "rawMax": 0.182,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 1303,
+      "name": "tap",
+      "solvedMax": 0.118,
+      "rawMax": 0.121,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 1316,
+      "name": "tap",
+      "solvedMax": 0.175,
+      "rawMax": 0.175,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 1324,
+      "name": "tap",
+      "solvedMax": 0.302,
+      "rawMax": 0.301,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 1333,
+      "name": "tap",
+      "solvedMax": 0.195,
+      "rawMax": 0.193,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 866,
+      "name": "reverse butter to single x",
+      "solvedMax": 0.143,
+      "rawMax": 0.142,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 867,
+      "name": "sweep",
+      "solvedMax": 0.143,
+      "rawMax": 0.142,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 483,
+      "name": "blocked by de la riva",
+      "solvedMax": 0.084,
+      "rawMax": 0.084,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 484,
+      "name": "stand up",
+      "solvedMax": 0.117,
+      "rawMax": 0.117,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 110,
+      "name": "escape start",
+      "solvedMax": 0.135,
+      "rawMax": 0.135,
+      "worstBone": "p1:spine"
+    },
+    {
+      "i": 111,
+      "name": "...",
+      "solvedMax": 0,
+      "rawMax": 0.053,
+      "worstBone": null
+    },
+    {
+      "i": 44,
+      "name": "the county",
+      "solvedMax": 0.082,
+      "rawMax": 0.075,
+      "worstBone": "p0:spine"
+    },
+    {
+      "i": 10,
+      "name": "...",
+      "solvedMax": 0.12,
+      "rawMax": 0.12,
+      "worstBone": "p0:spine"
+    }
+  ],
+  "sample": [
+    {
+      "i": 10,
+      "name": "...",
+      "frames": 5,
+      "maxOverlapCm": 1.2,
+      "minYcm": 2.7,
+      "maxJumpCm": 37.9,
+      "boneDrift": {
+        "p0:spine": 0.12,
+        "p1:spine": 0.084
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 6,
+          "worst": 0.379,
+          "frames": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "i": 22,
+      "name": "upa escape",
+      "frames": 9,
+      "maxOverlapCm": 1.3,
+      "minYcm": 2.4,
+      "maxJumpCm": 29.4,
+      "boneDrift": {
+        "p0:spine": 0.086
+      },
+      "issues": {
+        "p0:kneeLeftFlex>160": {
+          "n": 1,
+          "worst": 161.618,
+          "frames": [
+            8
+          ]
+        }
+      }
+    },
+    {
+      "i": 44,
+      "name": "the county",
+      "frames": 13,
+      "maxOverlapCm": 2.3,
+      "minYcm": 2.4,
+      "maxJumpCm": 35.5,
+      "boneDrift": {
+        "p0:spine": 0.082
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 2,
+          "worst": 0.355,
+          "frames": [
+            7,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "i": 74,
+      "name": "switch to triangle",
+      "frames": 13,
+      "maxOverlapCm": 3.9,
+      "minYcm": 2.6,
+      "maxJumpCm": 32.5,
+      "boneDrift": {
+        "p1:spine": 0.25
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 3,
+          "worst": 0.325,
+          "frames": [
+            1,
+            4,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "i": 89,
+      "name": "pendulum sweep start",
+      "frames": 9,
+      "maxOverlapCm": 1.7,
+      "minYcm": 2.6,
+      "maxJumpCm": 53.6,
+      "boneDrift": {},
+      "issues": {
+        "p1:jump>30cm": {
+          "n": 12,
+          "worst": 0.536,
+          "frames": [
+            5,
+            5,
+            5,
+            6,
+            6,
+            6,
+            7,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "i": 92,
+      "name": "...",
+      "frames": 13,
+      "maxOverlapCm": 1.5,
+      "minYcm": 2.6,
+      "maxJumpCm": 29.8,
+      "boneDrift": {},
+      "issues": {}
+    },
+    {
+      "i": 94,
+      "name": "hip bump",
+      "frames": 7,
+      "maxOverlapCm": 2.2,
+      "minYcm": 2.4,
+      "maxJumpCm": 35.4,
+      "boneDrift": {
+        "p0:spine": 0.096
+      },
+      "issues": {
+        "p1:jump>30cm": {
+          "n": 3,
+          "worst": 0.354,
+          "frames": [
+            3,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "i": 101,
+      "name": "top posts, bottom kimuras",
+      "frames": 7,
+      "maxOverlapCm": 2.2,
+      "minYcm": 2.4,
+      "maxJumpCm": 50.5,
+      "boneDrift": {},
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 6,
+          "worst": 0.505,
+          "frames": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 4,
+          "worst": 0.393,
+          "frames": [
+            1,
+            1,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "i": 102,
+      "name": "finish",
+      "frames": 5,
+      "maxOverlapCm": 2.7,
+      "minYcm": 2.4,
+      "maxJumpCm": 38.4,
+      "boneDrift": {
+        "p0:spine": 0.237
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 4,
+          "worst": 0.384,
+          "frames": [
+            1,
+            1,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "i": 110,
+      "name": "escape start",
+      "frames": 9,
+      "maxOverlapCm": 1.6,
+      "minYcm": 2.4,
+      "maxJumpCm": 48.3,
+      "boneDrift": {
+        "p0:spine": 0.133,
+        "p1:spine": 0.135
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 4,
+          "worst": 0.325,
+          "frames": [
+            5,
+            6,
+            6,
+            6
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 6,
+          "worst": 0.483,
+          "frames": [
+            7,
+            7,
+            7,
+            8,
+            8,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "i": 111,
+      "name": "...",
+      "frames": 3,
+      "maxOverlapCm": 2.7,
+      "minYcm": 2.4,
+      "maxJumpCm": 37.9,
+      "boneDrift": {},
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 6,
+          "worst": 0.379,
+          "frames": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "i": 115,
+      "name": "rear naked choke",
+      "frames": 9,
+      "maxOverlapCm": 3.1,
+      "minYcm": 2.3,
+      "maxJumpCm": 25.7,
+      "boneDrift": {},
+      "issues": {
+        "p1:elbowRightFlex>155": {
+          "n": 2,
+          "worst": 156.91,
+          "frames": [
+            6,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "i": 314,
+      "name": "escape",
+      "frames": 11,
+      "maxOverlapCm": 2.4,
+      "minYcm": 1.7,
+      "maxJumpCm": 24.1,
+      "boneDrift": {
+        "p1:spine": 0.321
+      },
+      "issues": {
+        "p1:footLeftSlide>12cm": {
+          "n": 1,
+          "worst": 0.144,
+          "frames": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "i": 387,
+      "name": "shrimp escape",
+      "frames": 7,
+      "maxOverlapCm": 1.7,
+      "minYcm": 2.4,
+      "maxJumpCm": 28.7,
+      "boneDrift": {
+        "p0:spine": 0.108,
+        "p1:spine": 0.1
+      },
+      "issues": {
+        "p1:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.165,
+          "frames": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "i": 389,
+      "name": "to full guard",
+      "frames": 7,
+      "maxOverlapCm": 1.3,
+      "minYcm": 2.6,
+      "maxJumpCm": 30.6,
+      "boneDrift": {
+        "p0:spine": 0.149
+      },
+      "issues": {
+        "p1:kneeRightFlex>160": {
+          "n": 1,
+          "worst": 160.558,
+          "frames": [
+            1
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 1,
+          "worst": 0.306,
+          "frames": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "i": 412,
+      "name": "finish",
+      "frames": 5,
+      "maxOverlapCm": 1.7,
+      "minYcm": 2.6,
+      "maxJumpCm": 34.6,
+      "boneDrift": {},
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 2,
+          "worst": 0.346,
+          "frames": [
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "i": 419,
+      "name": "start knee slice pass",
+      "frames": 5,
+      "maxOverlapCm": 1.4,
+      "minYcm": 2.6,
+      "maxJumpCm": 12.2,
+      "boneDrift": {},
+      "issues": {}
+    },
+    {
+      "i": 428,
+      "name": "tap",
+      "frames": 23,
+      "maxOverlapCm": 2.1,
+      "minYcm": 0.7,
+      "maxJumpCm": 50.7,
+      "boneDrift": {
+        "p0:spine": 0.146,
+        "p1:spine": 0.243
+      },
+      "issues": {
+        "p1:footLeftSlide>12cm": {
+          "n": 3,
+          "worst": 0.17,
+          "frames": [
+            9,
+            10,
+            20
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 18,
+          "worst": 0.507,
+          "frames": [
+            12,
+            13,
+            13,
+            13,
+            13,
+            13,
+            14,
+            14
+          ]
+        },
+        "p0:jump>30cm": {
+          "n": 9,
+          "worst": 0.465,
+          "frames": [
+            13,
+            14,
+            19,
+            19,
+            19,
+            20,
+            20,
+            20
+          ]
+        },
+        "p0:footRightSlide>12cm": {
+          "n": 2,
+          "worst": 0.143,
+          "frames": [
+            20,
+            21
+          ]
+        }
+      }
+    },
+    {
+      "i": 431,
+      "name": "tap-through triangle",
+      "frames": 11,
+      "maxOverlapCm": 1.5,
+      "minYcm": 2.4,
+      "maxJumpCm": 27.1,
+      "boneDrift": {
+        "p0:spine": 0.218,
+        "p1:spine": 0.141
+      },
+      "issues": {}
+    },
+    {
+      "i": 458,
+      "name": "arm bar",
+      "frames": 17,
+      "maxOverlapCm": 2.2,
+      "minYcm": 2.4,
+      "maxJumpCm": 46.9,
+      "boneDrift": {
+        "p0:spine": 0.097,
+        "p1:spine": 0.119
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 16,
+          "worst": 0.469,
+          "frames": [
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "i": 483,
+      "name": "blocked by de la riva",
+      "frames": 5,
+      "maxOverlapCm": 1.8,
+      "minYcm": 2.6,
+      "maxJumpCm": 55.9,
+      "boneDrift": {
+        "p0:spine": 0.084
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 6,
+          "worst": 0.559,
+          "frames": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 1,
+          "worst": 0.321,
+          "frames": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "i": 484,
+      "name": "stand up",
+      "frames": 5,
+      "maxOverlapCm": 1.5,
+      "minYcm": 2.6,
+      "maxJumpCm": 33.6,
+      "boneDrift": {
+        "p0:spine": 0.117
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 2,
+          "worst": 0.336,
+          "frames": [
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "i": 866,
+      "name": "reverse butter to single x",
+      "frames": 13,
+      "maxOverlapCm": 1.9,
+      "minYcm": 2.4,
+      "maxJumpCm": 39.2,
+      "boneDrift": {
+        "p0:spine": 0.143,
+        "p1:spine": 0.139
+      },
+      "issues": {
+        "p1:jump>30cm": {
+          "n": 2,
+          "worst": 0.309,
+          "frames": [
+            3,
+            11
+          ]
+        },
+        "p0:jump>30cm": {
+          "n": 15,
+          "worst": 0.392,
+          "frames": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            10,
+            10,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "i": 867,
+      "name": "sweep",
+      "frames": 15,
+      "maxOverlapCm": 1.5,
+      "minYcm": 2.4,
+      "maxJumpCm": 42.7,
+      "boneDrift": {
+        "p0:spine": 0.143,
+        "p1:spine": 0.11
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 13,
+          "worst": 0.427,
+          "frames": [
+            7,
+            7,
+            7,
+            8,
+            8,
+            8,
+            9,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "i": 1189,
+      "name": "tap",
+      "frames": 23,
+      "maxOverlapCm": 2,
+      "minYcm": 2.3,
+      "maxJumpCm": 46.3,
+      "boneDrift": {
+        "p0:spine": 0.15,
+        "p1:spine": 0.241
+      },
+      "issues": {
+        "p1:jump>30cm": {
+          "n": 25,
+          "worst": 0.387,
+          "frames": [
+            9,
+            12,
+            12,
+            19,
+            19,
+            19,
+            20,
+            20
+          ]
+        },
+        "p0:jump>30cm": {
+          "n": 39,
+          "worst": 0.463,
+          "frames": [
+            11,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.171,
+          "frames": [
+            13,
+            14
+          ]
+        },
+        "p0:footRightSlide>12cm": {
+          "n": 1,
+          "worst": 0.216,
+          "frames": [
+            13
+          ]
+        },
+        "p1:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.285,
+          "frames": [
+            17,
+            18
+          ]
+        },
+        "p1:footRightSlide>12cm": {
+          "n": 3,
+          "worst": 0.37,
+          "frames": [
+            17,
+            18,
+            21
+          ]
+        }
+      }
+    },
+    {
+      "i": 1190,
+      "name": "tap",
+      "frames": 21,
+      "maxOverlapCm": 3.1,
+      "minYcm": 2.4,
+      "maxJumpCm": 51.4,
+      "boneDrift": {
+        "p0:spine": 0.145,
+        "p1:spine": 0.127
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 60,
+          "worst": 0.514,
+          "frames": [
+            9,
+            10,
+            10,
+            13,
+            15,
+            15,
+            15,
+            16
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 12,
+          "worst": 0.39,
+          "frames": [
+            9,
+            9,
+            10,
+            10,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        "p0:footRightSlide>12cm": {
+          "n": 4,
+          "worst": 0.212,
+          "frames": [
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        "p1:footRightSlide>12cm": {
+          "n": 4,
+          "worst": 0.304,
+          "frames": [
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        "p1:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.243,
+          "frames": [
+            14,
+            15
+          ]
+        },
+        "p0:kneeRightFlex>160": {
+          "n": 1,
+          "worst": 163.808,
+          "frames": [
+            16
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 1,
+          "worst": 0.194,
+          "frames": [
+            16
+          ]
+        }
+      }
+    },
+    {
+      "i": 1191,
+      "name": "tap",
+      "frames": 19,
+      "maxOverlapCm": 2.4,
+      "minYcm": 2.3,
+      "maxJumpCm": 52.1,
+      "boneDrift": {
+        "p0:spine": 0.148,
+        "p1:spine": 0.13
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 21,
+          "worst": 0.521,
+          "frames": [
+            9,
+            9,
+            10,
+            10,
+            13,
+            13,
+            13,
+            13
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 25,
+          "worst": 0.482,
+          "frames": [
+            12,
+            13,
+            13,
+            13,
+            13,
+            13,
+            14,
+            14
+          ]
+        },
+        "p1:footRightSlide>12cm": {
+          "n": 1,
+          "worst": 0.161,
+          "frames": [
+            17
+          ]
+        }
+      }
+    },
+    {
+      "i": 1192,
+      "name": "tap",
+      "frames": 19,
+      "maxOverlapCm": 1.3,
+      "minYcm": 2.4,
+      "maxJumpCm": 48.8,
+      "boneDrift": {
+        "p0:spine": 0.15,
+        "p1:spine": 0.302
+      },
+      "issues": {
+        "p1:jump>30cm": {
+          "n": 51,
+          "worst": 0.488,
+          "frames": [
+            9,
+            9,
+            10,
+            11,
+            11,
+            12,
+            12,
+            12
+          ]
+        },
+        "p1:footRightSlide>12cm": {
+          "n": 2,
+          "worst": 0.335,
+          "frames": [
+            10,
+            17
+          ]
+        },
+        "p0:jump>30cm": {
+          "n": 13,
+          "worst": 0.412,
+          "frames": [
+            11,
+            11,
+            11,
+            11,
+            11,
+            12,
+            12,
+            12
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.192,
+          "frames": [
+            15,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "i": 1197,
+      "name": "tap",
+      "frames": 21,
+      "maxOverlapCm": 3.2,
+      "minYcm": 2.4,
+      "maxJumpCm": 44,
+      "boneDrift": {
+        "p0:spine": 0.2,
+        "p1:spine": 0.107
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 47,
+          "worst": 0.44,
+          "frames": [
+            10,
+            11,
+            11,
+            11,
+            11,
+            12,
+            12,
+            12
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 33,
+          "worst": 0.386,
+          "frames": [
+            12,
+            12,
+            13,
+            13,
+            13,
+            14,
+            14,
+            15
+          ]
+        },
+        "p1:footRightSlide>12cm": {
+          "n": 1,
+          "worst": 0.318,
+          "frames": [
+            15
+          ]
+        },
+        "p1:footLeftSlide>12cm": {
+          "n": 3,
+          "worst": 0.33,
+          "frames": [
+            16,
+            19,
+            20
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 1,
+          "worst": 0.328,
+          "frames": [
+            20
+          ]
+        }
+      }
+    },
+    {
+      "i": 1203,
+      "name": "tap",
+      "frames": 19,
+      "maxOverlapCm": 2.7,
+      "minYcm": 1.5,
+      "maxJumpCm": 46.2,
+      "boneDrift": {
+        "p0:spine": 0.146,
+        "p1:spine": 0.132
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 15,
+          "worst": 0.462,
+          "frames": [
+            11,
+            16,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.276,
+          "frames": [
+            12,
+            15
+          ]
+        },
+        "p1:footLeftSlide>12cm": {
+          "n": 4,
+          "worst": 0.313,
+          "frames": [
+            13,
+            14,
+            17,
+            18
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 11,
+          "worst": 0.458,
+          "frames": [
+            15,
+            15,
+            15,
+            16,
+            16,
+            16,
+            17,
+            17
+          ]
+        },
+        "p0:footRightSlide>12cm": {
+          "n": 2,
+          "worst": 0.462,
+          "frames": [
+            17,
+            18
+          ]
+        }
+      }
+    },
+    {
+      "i": 1204,
+      "name": "tap",
+      "frames": 23,
+      "maxOverlapCm": 1.9,
+      "minYcm": 2.4,
+      "maxJumpCm": 48.6,
+      "boneDrift": {
+        "p0:spine": 0.121,
+        "p1:spine": 0.223
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 25,
+          "worst": 0.486,
+          "frames": [
+            9,
+            9,
+            9,
+            10,
+            10,
+            10,
+            11,
+            12
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 19,
+          "worst": 0.353,
+          "frames": [
+            9,
+            10,
+            11,
+            13,
+            14,
+            19,
+            19,
+            19
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.168,
+          "frames": [
+            13,
+            14
+          ]
+        },
+        "p0:footRightSlide>12cm": {
+          "n": 1,
+          "worst": 0.162,
+          "frames": [
+            13
+          ]
+        },
+        "p1:footRightSlide>12cm": {
+          "n": 1,
+          "worst": 0.353,
+          "frames": [
+            19
+          ]
+        },
+        "p1:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.312,
+          "frames": [
+            21,
+            22
+          ]
+        }
+      }
+    },
+    {
+      "i": 1206,
+      "name": "tap",
+      "frames": 21,
+      "maxOverlapCm": 4.6,
+      "minYcm": 2.4,
+      "maxJumpCm": 50,
+      "boneDrift": {
+        "p1:spine": 0.225
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 33,
+          "worst": 0.43,
+          "frames": [
+            9,
+            11,
+            11,
+            11,
+            11,
+            12,
+            12,
+            12
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 18,
+          "worst": 0.5,
+          "frames": [
+            12,
+            16,
+            17,
+            17,
+            17,
+            17,
+            18,
+            18
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.243,
+          "frames": [
+            15,
+            17
+          ]
+        },
+        "p0:footRightSlide>12cm": {
+          "n": 2,
+          "worst": 0.317,
+          "frames": [
+            19,
+            20
+          ]
+        }
+      }
+    },
+    {
+      "i": 1207,
+      "name": "tap",
+      "frames": 25,
+      "maxOverlapCm": 1.6,
+      "minYcm": 0,
+      "maxJumpCm": 52,
+      "boneDrift": {
+        "p1:spine": 0.089
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 45,
+          "worst": 0.506,
+          "frames": [
+            13,
+            13,
+            13,
+            14,
+            14,
+            15,
+            15,
+            16
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 39,
+          "worst": 0.52,
+          "frames": [
+            15,
+            15,
+            16,
+            16,
+            17,
+            17,
+            17,
+            17
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.292,
+          "frames": [
+            17,
+            18
+          ]
+        },
+        "p0:footRightSlide>12cm": {
+          "n": 2,
+          "worst": 0.189,
+          "frames": [
+            17,
+            18
+          ]
+        },
+        "p1:footRightSlide>12cm": {
+          "n": 4,
+          "worst": 0.313,
+          "frames": [
+            17,
+            18,
+            22,
+            23
+          ]
+        }
+      }
+    },
+    {
+      "i": 1211,
+      "name": "tap",
+      "frames": 23,
+      "maxOverlapCm": 1.9,
+      "minYcm": 2.4,
+      "maxJumpCm": 54.7,
+      "boneDrift": {
+        "p0:spine": 0.148,
+        "p1:spine": 0.182
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 48,
+          "worst": 0.547,
+          "frames": [
+            9,
+            9,
+            9,
+            9,
+            10,
+            10,
+            10,
+            10
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 18,
+          "worst": 0.413,
+          "frames": [
+            11,
+            13,
+            13,
+            14,
+            14,
+            14,
+            14,
+            17
+          ]
+        },
+        "p1:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.142,
+          "frames": [
+            13,
+            14
+          ]
+        },
+        "p1:footRightSlide>12cm": {
+          "n": 4,
+          "worst": 0.399,
+          "frames": [
+            13,
+            14,
+            20,
+            21
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.223,
+          "frames": [
+            17,
+            18
+          ]
+        },
+        "p0:footRightSlide>12cm": {
+          "n": 3,
+          "worst": 0.531,
+          "frames": [
+            18,
+            21,
+            22
+          ]
+        }
+      }
+    },
+    {
+      "i": 1216,
+      "name": "tap",
+      "frames": 25,
+      "maxOverlapCm": 1.8,
+      "minYcm": 2.4,
+      "maxJumpCm": 46.4,
+      "boneDrift": {
+        "p0:spine": 0.113,
+        "p1:spine": 0.152
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 21,
+          "worst": 0.464,
+          "frames": [
+            13,
+            15,
+            15,
+            15,
+            16,
+            16,
+            16,
+            17
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 10,
+          "worst": 0.401,
+          "frames": [
+            14,
+            17,
+            17,
+            17,
+            18,
+            18,
+            18,
+            22
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.278,
+          "frames": [
+            17,
+            18
+          ]
+        },
+        "p1:footLeftSlide>12cm": {
+          "n": 4,
+          "worst": 0.212,
+          "frames": [
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        "p1:footRightSlide>12cm": {
+          "n": 3,
+          "worst": 0.238,
+          "frames": [
+            19,
+            20,
+            23
+          ]
+        },
+        "p0:footRightSlide>12cm": {
+          "n": 2,
+          "worst": 0.368,
+          "frames": [
+            23,
+            24
+          ]
+        }
+      }
+    },
+    {
+      "i": 1244,
+      "name": "tap",
+      "frames": 27,
+      "maxOverlapCm": 2.8,
+      "minYcm": 2.4,
+      "maxJumpCm": 42.1,
+      "boneDrift": {
+        "p0:spine": 0.134,
+        "p1:spine": 0.182
+      },
+      "issues": {
+        "p1:elbowRightFlex>155": {
+          "n": 1,
+          "worst": 155.137,
+          "frames": [
+            0
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 26,
+          "worst": 0.421,
+          "frames": [
+            13,
+            14,
+            15,
+            16,
+            19,
+            19,
+            19,
+            19
+          ]
+        },
+        "p1:footLeftSlide>12cm": {
+          "n": 5,
+          "worst": 0.291,
+          "frames": [
+            13,
+            14,
+            24,
+            25,
+            26
+          ]
+        },
+        "p0:jump>30cm": {
+          "n": 26,
+          "worst": 0.413,
+          "frames": [
+            16,
+            17,
+            20,
+            21,
+            22,
+            23,
+            23,
+            23
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 3,
+          "worst": 0.257,
+          "frames": [
+            18,
+            19,
+            20
+          ]
+        },
+        "p0:footRightSlide>12cm": {
+          "n": 1,
+          "worst": 0.409,
+          "frames": [
+            25
+          ]
+        }
+      }
+    },
+    {
+      "i": 1303,
+      "name": "tap",
+      "frames": 23,
+      "maxOverlapCm": 2.8,
+      "minYcm": 2.6,
+      "maxJumpCm": 52,
+      "boneDrift": {
+        "p0:spine": 0.118
+      },
+      "issues": {
+        "p0:jump>30cm": {
+          "n": 23,
+          "worst": 0.441,
+          "frames": [
+            15,
+            15,
+            15,
+            15,
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 22,
+          "worst": 0.52,
+          "frames": [
+            17,
+            17,
+            17,
+            18,
+            18,
+            18,
+            19,
+            21
+          ]
+        },
+        "p1:footRightSlide>12cm": {
+          "n": 1,
+          "worst": 0.446,
+          "frames": [
+            22
+          ]
+        }
+      }
+    },
+    {
+      "i": 1316,
+      "name": "tap",
+      "frames": 29,
+      "maxOverlapCm": 1.4,
+      "minYcm": 2.4,
+      "maxJumpCm": 45.8,
+      "boneDrift": {
+        "p0:spine": 0.154,
+        "p1:spine": 0.175
+      },
+      "issues": {
+        "p1:jump>30cm": {
+          "n": 13,
+          "worst": 0.453,
+          "frames": [
+            15,
+            16,
+            17,
+            17,
+            17,
+            18,
+            18,
+            18
+          ]
+        },
+        "p0:jump>30cm": {
+          "n": 11,
+          "worst": 0.458,
+          "frames": [
+            19,
+            21,
+            21,
+            21,
+            22,
+            23,
+            23,
+            23
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.278,
+          "frames": [
+            27,
+            28
+          ]
+        }
+      }
+    },
+    {
+      "i": 1324,
+      "name": "tap",
+      "frames": 29,
+      "maxOverlapCm": 2.6,
+      "minYcm": 1.6,
+      "maxJumpCm": 58.1,
+      "boneDrift": {
+        "p0:thighR": 0.097,
+        "p0:spine": 0.302,
+        "p1:spine": 0.172
+      },
+      "issues": {
+        "p1:jump>30cm": {
+          "n": 24,
+          "worst": 0.581,
+          "frames": [
+            19,
+            20,
+            21,
+            21,
+            21,
+            22,
+            22,
+            22
+          ]
+        },
+        "p0:jump>30cm": {
+          "n": 11,
+          "worst": 0.355,
+          "frames": [
+            25,
+            26,
+            26,
+            26,
+            26,
+            26,
+            27,
+            27
+          ]
+        },
+        "p0:footLeftSlide>12cm": {
+          "n": 1,
+          "worst": 0.232,
+          "frames": [
+            28
+          ]
+        }
+      }
+    },
+    {
+      "i": 1333,
+      "name": "tap",
+      "frames": 29,
+      "maxOverlapCm": 2.7,
+      "minYcm": 2.4,
+      "maxJumpCm": 42.1,
+      "boneDrift": {
+        "p0:spine": 0.178,
+        "p1:spine": 0.195
+      },
+      "issues": {
+        "p0:footLeftSlide>12cm": {
+          "n": 2,
+          "worst": 0.257,
+          "frames": [
+            21,
+            22
+          ]
+        },
+        "p1:jump>30cm": {
+          "n": 22,
+          "worst": 0.421,
+          "frames": [
+            21,
+            21,
+            21,
+            21,
+            21,
+            22,
+            22,
+            22
+          ]
+        },
+        "p0:jump>30cm": {
+          "n": 24,
+          "worst": 0.413,
+          "frames": [
+            22,
+            23,
+            24,
+            25,
+            25,
+            25,
+            25,
+            25
+          ]
+        },
+        "p1:footLeftSlide>12cm": {
+          "n": 3,
+          "worst": 0.161,
+          "frames": [
+            26,
+            27,
+            28
+          ]
+        },
+        "p0:footRightSlide>12cm": {
+          "n": 1,
+          "worst": 0.409,
+          "frames": [
+            27
+          ]
+        }
+      }
+    }
+  ],
+  "chainGaps": {
+    "checked": 83,
+    "over5cm": 59,
+    "worst": [
+      {
+        "i": 1324,
+        "next": 838,
+        "gapCm": 248.1
+      },
+      {
+        "i": 1303,
+        "next": 838,
+        "gapCm": 240.2
+      },
+      {
+        "i": 428,
+        "next": 838,
+        "gapCm": 225.7
+      },
+      {
+        "i": 1216,
+        "next": 838,
+        "gapCm": 200.6
+      },
+      {
+        "i": 1189,
+        "next": 838,
+        "gapCm": 180.6
+      },
+      {
+        "i": 1190,
+        "next": 838,
+        "gapCm": 180.6
+      },
+      {
+        "i": 389,
+        "next": 76,
+        "gapCm": 178.3
+      },
+      {
+        "i": 389,
+        "next": 89,
+        "gapCm": 178.3
+      },
+      {
+        "i": 389,
+        "next": 92,
+        "gapCm": 178.3
+      },
+      {
+        "i": 389,
+        "next": 94,
+        "gapCm": 178.3
+      }
+    ]
+  },
+  "worstOverlap": [
+    {
+      "i": 635,
+      "name": "to 50/50",
+      "cm": 13.1
+    },
+    {
+      "i": 287,
+      "name": "swim",
+      "cm": 6.1
+    },
+    {
+      "i": 63,
+      "name": "bottom gets to knees",
+      "cm": 5.9
+    },
+    {
+      "i": 685,
+      "name": "tony montana",
+      "cm": 5.7
+    },
+    {
+      "i": 964,
+      "name": "thread the needle",
+      "cm": 5.7
+    },
+    {
+      "i": 1135,
+      "name": "broomstick",
+      "cm": 5.7
+    },
+    {
+      "i": 1340,
+      "name": "...",
+      "cm": 5.7
+    },
+    {
+      "i": 1209,
+      "name": "pull to other side",
+      "cm": 5.3
+    },
+    {
+      "i": 632,
+      "name": "kick leg free",
+      "cm": 5.1
+    },
+    {
+      "i": 83,
+      "name": "reverse",
+      "cm": 4.9
+    },
+    {
+      "i": 330,
+      "name": "to honey",
+      "cm": 4.9
+    },
+    {
+      "i": 432,
+      "name": "kimura",
+      "cm": 4.9
+    },
+    {
+      "i": 901,
+      "name": "back step",
+      "cm": 4.9
+    },
+    {
+      "i": 30,
+      "name": "countered",
+      "cm": 4.6
+    },
+    {
+      "i": 634,
+      "name": "to 50/50",
+      "cm": 4.6
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "role": "dialog",
+  "ariaModal": "true",
+  "focusInsideAfterOpen": true,
+  "closeX": true,
+  "focusAfterX": "atlas-more-btn",
+  "closeEsc": true,
+  "focusAfterEsc": "atlas-more-btn",
+  "outsidePoint": {
+    "x": 4,
+    "y": 422,
+    "el": "view"
+  },
+  "closeOutside": true
+}

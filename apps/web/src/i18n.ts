@@ -1,5 +1,5 @@
 // Interface text. Each language is a JSON file in locales/ with the same keys as en.json;
-// pt-BR is the default. English and Portuguese are reviewed; the other languages still need
+// German is the default (main.ts settings). English and Portuguese are reviewed; the other languages still need
 // a native speaker's review. Technique texts (data/techniques) come in English and
 // Portuguese only and fall back to English.
 
@@ -48,10 +48,11 @@ const TABLES: Record<Lang, Record<string, string>> = {
 /** Languages written right to left. */
 const RTL = new Set<Lang>(["ar"]);
 
-let current: Lang = "pt-BR";
+let current: Lang = "en";
+const warnedMissing = new Set<string>();
 
 export function setLang(l: string) {
-  current = (LANGS as readonly string[]).includes(l) ? (l as Lang) : "pt-BR";
+  current = (LANGS as readonly string[]).includes(l) ? (l as Lang) : "en";
   document.documentElement.lang = current;
   document.documentElement.dir = RTL.has(current) ? "rtl" : "ltr";
 }
@@ -61,7 +62,16 @@ export const currentLang = () => current;
 export const langName = (l: Lang) => TABLES[l].name;
 
 export function t(key: Key, vars: Record<string, string> = {}): string {
-  return (TABLES[current][key] ?? TABLES.en[key]).replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "");
+  const table = TABLES[current];
+  let raw = table[key];
+  if (raw === undefined) {
+    if (import.meta.env?.DEV && !warnedMissing.has(`${current}:${key}`)) {
+      warnedMissing.add(`${current}:${key}`);
+      console.warn(`[i18n] Missing key "${key}" for locale "${current}", falling back to "en".`);
+    }
+    raw = TABLES.en[key] ?? String(key);
+  }
+  return raw.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "");
 }
 
 export const pick = (text: Text) => text[current] ?? text.en;
@@ -71,4 +81,10 @@ export const risk = (k: Kind) => t(`risk.${k}` as Key);
 /** Label next to the joint: the measure behind the glow. */
 export function measureLabel(kind: Kind, m: number): string {
   return t(`measure.${kind}` as Key, { n: String(Math.round(kind === "choke" ? m * 100 : m)) });
+}
+
+/** The language of the copy in the overlays (course, quiz, path finder, studio, landing, fallbacks): they are written
+ *  in German, English and Arabic only, so every other language reads English rather than German. */
+export function copyLang(lang: string): "de" | "en" | "ar" {
+  return lang === "ar" ? "ar" : lang === "de" ? "de" : "en";
 }

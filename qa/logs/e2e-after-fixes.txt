@@ -1,0 +1,108 @@
+
+Running 102 tests using 1 worker
+
+  ✓    1 [desktop] › e2e/01-deeplinks.spec.ts:8:1 › all transitions via hash: real title, scene, no errors (1.3m)
+  ✓    2 [desktop] › e2e/01-deeplinks.spec.ts:28:1 › full page loads: >=100 deep links spread over all ids (6.6s)
+  ✓    3 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/999999 shows the invalid-link card (703ms)
+  ✓    4 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/abc shows the invalid-link card (682ms)
+  ✓    5 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/-1 shows the invalid-link card (697ms)
+  ✓    6 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #p/99999 shows the invalid-link card (698ms)
+  ✓    7 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #x/1 shows the invalid-link card (681ms)
+  ✓    8 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/1485 shows the invalid-link card (685ms)
+  ✓    9 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/1.5 shows the invalid-link card (708ms)
+  ✓   10 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/%3Cscript%3E shows the invalid-link card (695ms)
+  ✓   11 [desktop] › e2e/01-deeplinks.spec.ts:60:1 › switching from a scene to an invalid link leaves nothing of the old scene playable (764ms)
+  ✓   12 [desktop] › e2e/01-deeplinks.spec.ts:73:1 › reversed deep link #t/<i>r of a bidirectional transition loads (706ms)
+  ✓   13 [desktop] › e2e/02-navigation.spec.ts:4:1 › next chip moves to the following transition and plays it (757ms)
+  ✓   14 [desktop] › e2e/02-navigation.spec.ts:15:1 › course button 'Weiter mit: …' jumps to the next course technique (971ms)
+  ✓   15 [desktop] › e2e/02-navigation.spec.ts:25:1 › browser back/forward restores the previous transition and title (784ms)
+  ✓   16 [desktop] › e2e/02-navigation.spec.ts:38:1 › reload on a deep link keeps the transition (1.2s)
+  ✓   17 [desktop] › e2e/03-sidebar.spec.ts:5:1 › menu opens and closes the sidebar (button, ✕, Escape) (1.2s)
+  ✓   18 [desktop] › e2e/03-sidebar.spec.ts:24:1 › search: hits, no hits, special characters, Arabic (5.2s)
+  ✓   19 [desktop] › e2e/03-sidebar.spec.ts:48:1 › tabs Techniken / Aufgabegriffe / Positionen list entries (1.3s)
+  ✓   20 [desktop] › e2e/04-timeline.spec.ts:4:1 › play/pause button and step thumbnails (1.4s)
+  ✓   21 [desktop] › e2e/04-timeline.spec.ts:29:1 › keyboard: space plays, arrows step (687ms)
+  ✓   22 [desktop] › e2e/05-dialogs.spec.ts:29:3 › Grundkurs: close via ×, Escape, outside click; focus returns (851ms)
+  ✓   23 [desktop] › e2e/05-dialogs.spec.ts:29:3 › Pfad: close via ×, Escape, outside click; focus returns (1.1s)
+  ✓   24 [desktop] › e2e/05-dialogs.spec.ts:29:3 › Studio: close via ×, Escape, outside click; focus returns (882ms)
+  ✓   25 [desktop] › e2e/05-dialogs.spec.ts:29:3 › Einstellungen: close via ×, Escape, outside click; focus returns (781ms)
+  ✓   26 [desktop] › e2e/05-dialogs.spec.ts:79:1 › Grundkurs: course list, a course item opens 3D, quiz played once to the end (1.6s)
+  ✓   27 [desktop] › e2e/05-dialogs.spec.ts:117:1 › Pfad: A → B computes a route and can play it (869ms)
+  ✓   28 [desktop] › e2e/05-dialogs.spec.ts:136:1 › Studio: card opens the technique in 3D (783ms)
+  ✓   29 [desktop] › e2e/05-dialogs.spec.ts:158:1 › Einstellungen: every option toggled once without errors (5.7s)
+  ✓   30 [desktop] › e2e/05-dialogs.spec.ts:175:1 › About dialog opens from settings and closes (781ms)
+  ✓   31 [desktop] › e2e/05-dialogs.spec.ts:185:1 › opening help from the settings closes the settings popover (724ms)
+  ✓   32 [desktop] › e2e/05-dialogs.spec.ts:195:1 › jumping from a studio card returns focus to the studio button (744ms)
+  ✓   33 [desktop] › e2e/05-dialogs.spec.ts:204:1 › the outfit switch is only active for the look it changes (solid) (821ms)
+  ✓   34 [desktop] › e2e/05-dialogs.spec.ts:215:1 › quiz: a technique is mastered only after right answers in two runs (2.5s)
+  ✓   35 [desktop] › e2e/06-states.spec.ts:5:1 › CoG on/off during playback: no errors, BufferGeometry warnings counted (5.2s)
+  ✓   36 [desktop] › e2e/06-states.spec.ts:22:1 › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap (1.8s)
+  ✓   37 [desktop] › e2e/06-states.spec.ts:55:1 › all 16 languages: no crash, html lang/dir, RTL mirrored for Arabic (10.8s)
+  ✓   38 [desktop] › e2e/06-states.spec.ts:83:1 › light/dark theme toggle (1.1s)
+  -   39 [desktop] › e2e/06-states.spec.ts:94:1 › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px
+  -   40 [desktop] › e2e/06-states.spec.ts:122:1 › mobile portrait: the directed camera keeps both fighters in the picture
+  ✓   41 [desktop] › e2e/06-states.spec.ts:144:1 › landing page shows the counts of the loaded data (708ms)
+  ✓   42 [desktop] › e2e/07-performance.spec.ts:13:1 › load time until the first visible scene (672ms)
+  ✓   43 [desktop] › e2e/07-performance.spec.ts:28:1 › BufferGeometry warning: rate per second of playback and its origin (21.2s)
+  ✓   44 [desktop] › e2e/07-performance.spec.ts:46:1 › 30 s playback: FPS and heap before/after (30.7s)
+  ✓   45 [desktop] › e2e/07-performance.spec.ts:65:1 › leak test: 30× switching between two transitions (15.5s)
+  ✓   46 [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (de) (11.9s)
+  ✓   47 [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (ar) (12.1s)
+  ✓   48 [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (de, dark) (11.9s)
+  ✓   49 [desktop] › e2e/08-a11y.spec.ts:38:1 › keyboard only: tab order, visible focus, unnamed buttons (822ms)
+  ✓   50 [desktop] › e2e/09-screenshots.spec.ts:26:3 › screenshots de (29.0s)
+  ✓   51 [desktop] › e2e/09-screenshots.spec.ts:26:3 › screenshots ar (29.3s)
+  -   52 [mobile] › e2e/01-deeplinks.spec.ts:8:1 › all transitions via hash: real title, scene, no errors
+  -   53 [mobile] › e2e/01-deeplinks.spec.ts:28:1 › full page loads: >=100 deep links spread over all ids
+  -   54 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/999999 shows the invalid-link card
+  -   55 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/abc shows the invalid-link card
+  -   56 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/-1 shows the invalid-link card
+  -   57 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #p/99999 shows the invalid-link card
+  -   58 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #x/1 shows the invalid-link card
+  -   59 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/1485 shows the invalid-link card
+  -   60 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/1.5 shows the invalid-link card
+  -   61 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/%3Cscript%3E shows the invalid-link card
+  -   62 [mobile] › e2e/01-deeplinks.spec.ts:60:1 › switching from a scene to an invalid link leaves nothing of the old scene playable
+  -   63 [mobile] › e2e/01-deeplinks.spec.ts:73:1 › reversed deep link #t/<i>r of a bidirectional transition loads
+  ✓   64 [mobile] › e2e/02-navigation.spec.ts:4:1 › next chip moves to the following transition and plays it (807ms)
+  ✓   65 [mobile] › e2e/02-navigation.spec.ts:15:1 › course button 'Weiter mit: …' jumps to the next course technique (967ms)
+  ✓   66 [mobile] › e2e/02-navigation.spec.ts:25:1 › browser back/forward restores the previous transition and title (752ms)
+  ✓   67 [mobile] › e2e/02-navigation.spec.ts:38:1 › reload on a deep link keeps the transition (1.1s)
+  ✓   68 [mobile] › e2e/03-sidebar.spec.ts:5:1 › menu opens and closes the sidebar (button, ✕, Escape) (962ms)
+  ✓   69 [mobile] › e2e/03-sidebar.spec.ts:24:1 › search: hits, no hits, special characters, Arabic (5.1s)
+  ✓   70 [mobile] › e2e/03-sidebar.spec.ts:48:1 › tabs Techniken / Aufgabegriffe / Positionen list entries (1.2s)
+  ✓   71 [mobile] › e2e/04-timeline.spec.ts:4:1 › play/pause button and step thumbnails (1.4s)
+  ✓   72 [mobile] › e2e/04-timeline.spec.ts:29:1 › keyboard: space plays, arrows step (694ms)
+  ✓   73 [mobile] › e2e/05-dialogs.spec.ts:29:3 › Grundkurs: close via ×, Escape, outside click; focus returns (846ms)
+  ✓   74 [mobile] › e2e/05-dialogs.spec.ts:29:3 › Pfad: close via ×, Escape, outside click; focus returns (971ms)
+  ✓   75 [mobile] › e2e/05-dialogs.spec.ts:29:3 › Studio: close via ×, Escape, outside click; focus returns (994ms)
+  ✓   76 [mobile] › e2e/05-dialogs.spec.ts:29:3 › Einstellungen: close via ×, Escape, outside click; focus returns (780ms)
+  ✓   77 [mobile] › e2e/05-dialogs.spec.ts:79:1 › Grundkurs: course list, a course item opens 3D, quiz played once to the end (1.7s)
+  ✓   78 [mobile] › e2e/05-dialogs.spec.ts:117:1 › Pfad: A → B computes a route and can play it (874ms)
+  ✓   79 [mobile] › e2e/05-dialogs.spec.ts:136:1 › Studio: card opens the technique in 3D (805ms)
+  ✓   80 [mobile] › e2e/05-dialogs.spec.ts:158:1 › Einstellungen: every option toggled once without errors (5.8s)
+  ✓   81 [mobile] › e2e/05-dialogs.spec.ts:175:1 › About dialog opens from settings and closes (767ms)
+  -   82 [mobile] › e2e/05-dialogs.spec.ts:185:1 › opening help from the settings closes the settings popover
+  -   83 [mobile] › e2e/05-dialogs.spec.ts:195:1 › jumping from a studio card returns focus to the studio button
+  -   84 [mobile] › e2e/05-dialogs.spec.ts:204:1 › the outfit switch is only active for the look it changes (solid)
+  -   85 [mobile] › e2e/05-dialogs.spec.ts:215:1 › quiz: a technique is mastered only after right answers in two runs
+  ✓   86 [mobile] › e2e/06-states.spec.ts:5:1 › CoG on/off during playback: no errors, BufferGeometry warnings counted (5.4s)
+  ✓   87 [mobile] › e2e/06-states.spec.ts:22:1 › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap (1.8s)
+  -   88 [mobile] › e2e/06-states.spec.ts:55:1 › all 16 languages: no crash, html lang/dir, RTL mirrored for Arabic
+  ✓   89 [mobile] › e2e/06-states.spec.ts:83:1 › light/dark theme toggle (1.1s)
+  ✓   90 [mobile] › e2e/06-states.spec.ts:94:1 › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px (3.1s)
+  ✓   91 [mobile] › e2e/06-states.spec.ts:122:1 › mobile portrait: the directed camera keeps both fighters in the picture (15.1s)
+  -   92 [mobile] › e2e/06-states.spec.ts:144:1 › landing page shows the counts of the loaded data
+  ✓   93 [mobile] › e2e/07-performance.spec.ts:13:1 › load time until the first visible scene (668ms)
+  -   94 [mobile] › e2e/07-performance.spec.ts:28:1 › BufferGeometry warning: rate per second of playback and its origin
+  ✓   95 [mobile] › e2e/07-performance.spec.ts:46:1 › 30 s playback: FPS and heap before/after (30.7s)
+  -   96 [mobile] › e2e/07-performance.spec.ts:65:1 › leak test: 30× switching between two transitions
+  -   97 [mobile] › e2e/08-a11y.spec.ts:21:3 › axe: all states (de)
+  -   98 [mobile] › e2e/08-a11y.spec.ts:21:3 › axe: all states (ar)
+  -   99 [mobile] › e2e/08-a11y.spec.ts:21:3 › axe: all states (de, dark)
+  -  100 [mobile] › e2e/08-a11y.spec.ts:38:1 › keyboard only: tab order, visible focus, unnamed buttons
+  ✓  101 [mobile] › e2e/09-screenshots.spec.ts:26:3 › screenshots de (29.9s)
+  ✓  102 [mobile] › e2e/09-screenshots.spec.ts:26:3 › screenshots ar (30.3s)
+
+  26 skipped
+  76 passed (7.6m)

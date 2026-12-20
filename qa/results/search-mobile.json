@@ -1,0 +1,77 @@
+{
+  "411": {
+    "rows": 40,
+    "empty": false,
+    "first": "escape startBewegung · von honey hole zu honey hole escape route"
+  },
+  "armbar": {
+    "rows": 38,
+    "empty": false,
+    "first": "Armbar-Setup aus der Closed GuardEllbogenhebelBewegung · von distance closed gua"
+  },
+  "Würger": {
+    "rows": 84,
+    "empty": false,
+    "first": "Wechsel zum Triangle ChokeWürgerswitch to triangle · Bewegung · von spiderweb w/"
+  },
+  "kimura": {
+    "rows": 122,
+    "empty": false,
+    "first": "Kimura (Konter gegen Stützhand)Schulterhebeltop posts, bottom kimuras · Bewegung"
+  },
+  "RNC": {
+    "rows": 40,
+    "empty": false,
+    "first": "Rear Naked Choke (Arm isoliert)Würgerrear naked choke · Bewegung · von back w/ a"
+  },
+  "SLX": {
+    "rows": 26,
+    "empty": false,
+    "first": "blast to slxBewegung · von butterfly w/ double under elevation start zu single l"
+  },
+  "DLR": {
+    "rows": 34,
+    "empty": false,
+    "first": "stand upBewegung · von knee slice vs de la riva zu standing vs reverse dlr"
+  },
+  "honey hole": {
+    "rows": 40,
+    "empty": false,
+    "first": "escape startBewegung · von honey hole zu honey hole escape route"
+  },
+  "xyzqwv": {
+    "rows": 0,
+    "empty": true,
+    "first": ""
+  },
+  "<script>alert(1)</script>": {
+    "rows": 0,
+    "empty": true,
+    "first": ""
+  },
+  "\"'%&;": {
+    "rows": 0,
+    "empty": true,
+    "first": ""
+  },
+  "(.*[": {
+    "rows": 0,
+    "empty": true,
+    "first": ""
+  },
+  "   ": {
+    "rows": 34,
+    "empty": false,
+    "first": "Kimura (Konter gegen Stützhand)→Schulterhebeltop posts, bottom kimuras · von hip"
+  },
+  "خنق": {
+    "rows": 84,
+    "empty": false,
+    "first": "Wechsel zum Triangle ChokeWürgerswitch to triangle · Bewegung · von spiderweb w/"
+  },
+  "مفتاح": {
+    "rows": 122,
+    "empty": false,
+    "first": "Kimura (Konter gegen Stützhand)Schulterhebeltop posts, bottom kimuras · Bewegung"
+  }
+}

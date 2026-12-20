@@ -1,0 +1,786 @@
+
+Running 86 tests using 1 worker
+
+  ✘   1 [desktop] › e2e/01-deeplinks.spec.ts:8:1 › all transitions via hash: real title, scene, no errors (1.6m)
+  ✘   2 [desktop] › e2e/01-deeplinks.spec.ts:28:1 › full page loads: >=100 deep links spread over all ids (8.5s)
+  ✓   3 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/999999 shows the invalid-link card (815ms)
+  ✓   4 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/abc shows the invalid-link card (714ms)
+  ✓   5 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/-1 shows the invalid-link card (706ms)
+  ✓   6 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #p/99999 shows the invalid-link card (721ms)
+  ✓   7 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #x/1 shows the invalid-link card (694ms)
+  ✓   8 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/1485 shows the invalid-link card (709ms)
+  ✓   9 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/1.5 shows the invalid-link card (728ms)
+  ✓  10 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/%3Cscript%3E shows the invalid-link card (705ms)
+  ✓  11 [desktop] › e2e/01-deeplinks.spec.ts:60:1 › reversed deep link #t/<i>r of a bidirectional transition loads (709ms)
+  ✓  12 [desktop] › e2e/02-navigation.spec.ts:4:1 › next chip moves to the following transition and plays it (736ms)
+  ✓  13 [desktop] › e2e/02-navigation.spec.ts:15:1 › course button 'Weiter mit: …' jumps to the next course technique (1.0s)
+  ✓  14 [desktop] › e2e/02-navigation.spec.ts:25:1 › browser back/forward restores the previous transition and title (763ms)
+  ✓  15 [desktop] › e2e/02-navigation.spec.ts:38:1 › reload on a deep link keeps the transition (1.1s)
+  ✓  16 [desktop] › e2e/03-sidebar.spec.ts:5:1 › menu opens and closes the sidebar (button, ✕, Escape) (976ms)
+  ✘  17 [desktop] › e2e/03-sidebar.spec.ts:24:1 › search: hits, no hits, special characters, Arabic (5.7s)
+  ✓  18 [desktop] › e2e/03-sidebar.spec.ts:48:1 › tabs Techniken / Aufgabegriffe / Positionen list entries (1.4s)
+  ✓  19 [desktop] › e2e/04-timeline.spec.ts:4:1 › play/pause button and step thumbnails (1.4s)
+  ✓  20 [desktop] › e2e/04-timeline.spec.ts:29:1 › keyboard: space plays, arrows step (686ms)
+  ✘  21 [desktop] › e2e/05-dialogs.spec.ts:27:3 › Grundkurs: close via ×, Escape, outside click; focus returns (1.0s)
+  ✘  22 [desktop] › e2e/05-dialogs.spec.ts:27:3 › Pfad: close via ×, Escape, outside click; focus returns (1.4s)
+  ✘  23 [desktop] › e2e/05-dialogs.spec.ts:27:3 › Studio: close via ×, Escape, outside click; focus returns (1.2s)
+  ✓  24 [desktop] › e2e/05-dialogs.spec.ts:27:3 › Einstellungen: close via ×, Escape, outside click; focus returns (929ms)
+  ✓  25 [desktop] › e2e/05-dialogs.spec.ts:74:1 › Grundkurs: course list, a course item opens 3D, quiz played once to the end (1.6s)
+  ✓  26 [desktop] › e2e/05-dialogs.spec.ts:112:1 › Pfad: A → B computes a route and can play it (842ms)
+  ✓  27 [desktop] › e2e/05-dialogs.spec.ts:131:1 › Studio: card opens the technique in 3D (837ms)
+  ✓  28 [desktop] › e2e/05-dialogs.spec.ts:153:1 › Einstellungen: every option toggled once without errors (6.0s)
+  ✓  29 [desktop] › e2e/05-dialogs.spec.ts:169:1 › About dialog opens from settings and closes (770ms)
+  ✓  30 [desktop] › e2e/06-states.spec.ts:5:1 › CoG on/off during playback: no errors, BufferGeometry warnings counted (5.1s)
+  ✘  31 [desktop] › e2e/06-states.spec.ts:22:1 › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap (2.1s)
+  ✓  32 [desktop] › e2e/06-states.spec.ts:55:1 › all 16 languages: no crash, html lang/dir, RTL mirrored for Arabic (9.7s)
+  ✓  33 [desktop] › e2e/06-states.spec.ts:83:1 › light/dark theme toggle (1.1s)
+  -  34 [desktop] › e2e/06-states.spec.ts:94:1 › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px
+  ✓  35 [desktop] › e2e/07-performance.spec.ts:13:1 › load time until the first visible scene (684ms)
+  ✓  36 [desktop] › e2e/07-performance.spec.ts:28:1 › BufferGeometry warning: rate per second of playback and its origin (21.2s)
+  ✓  37 [desktop] › e2e/07-performance.spec.ts:46:1 › 30 s playback: FPS and heap before/after (30.8s)
+  ✓  38 [desktop] › e2e/07-performance.spec.ts:65:1 › leak test: 30× switching between two transitions (15.5s)
+  ✘  39 [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (de) (14.2s)
+  ✘  40 [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (ar) (14.3s)
+  ✘  41 [desktop] › e2e/08-a11y.spec.ts:38:1 › keyboard only: tab order, visible focus, unnamed buttons (1.3s)
+  ✓  42 [desktop] › e2e/09-screenshots.spec.ts:26:3 › screenshots de (29.4s)
+  ✓  43 [desktop] › e2e/09-screenshots.spec.ts:26:3 › screenshots ar (29.7s)
+  -  44 [mobile] › e2e/01-deeplinks.spec.ts:8:1 › all transitions via hash: real title, scene, no errors
+  -  45 [mobile] › e2e/01-deeplinks.spec.ts:28:1 › full page loads: >=100 deep links spread over all ids
+  -  46 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/999999 shows the invalid-link card
+  -  47 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/abc shows the invalid-link card
+  -  48 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/-1 shows the invalid-link card
+  -  49 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #p/99999 shows the invalid-link card
+  -  50 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #x/1 shows the invalid-link card
+  -  51 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/1485 shows the invalid-link card
+  -  52 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/1.5 shows the invalid-link card
+  -  53 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/%3Cscript%3E shows the invalid-link card
+  -  54 [mobile] › e2e/01-deeplinks.spec.ts:60:1 › reversed deep link #t/<i>r of a bidirectional transition loads
+  ✓  55 [mobile] › e2e/02-navigation.spec.ts:4:1 › next chip moves to the following transition and plays it (791ms)
+  ✓  56 [mobile] › e2e/02-navigation.spec.ts:15:1 › course button 'Weiter mit: …' jumps to the next course technique (972ms)
+  ✓  57 [mobile] › e2e/02-navigation.spec.ts:25:1 › browser back/forward restores the previous transition and title (919ms)
+  ✓  58 [mobile] › e2e/02-navigation.spec.ts:38:1 › reload on a deep link keeps the transition (1.2s)
+  ✓  59 [mobile] › e2e/03-sidebar.spec.ts:5:1 › menu opens and closes the sidebar (button, ✕, Escape) (969ms)
+  ✘  60 [mobile] › e2e/03-sidebar.spec.ts:24:1 › search: hits, no hits, special characters, Arabic (5.4s)
+  ✓  61 [mobile] › e2e/03-sidebar.spec.ts:48:1 › tabs Techniken / Aufgabegriffe / Positionen list entries (1.3s)
+  ✓  62 [mobile] › e2e/04-timeline.spec.ts:4:1 › play/pause button and step thumbnails (1.4s)
+  ✓  63 [mobile] › e2e/04-timeline.spec.ts:29:1 › keyboard: space plays, arrows step (704ms)
+  ✘  64 [mobile] › e2e/05-dialogs.spec.ts:27:3 › Grundkurs: close via ×, Escape, outside click; focus returns (1.0s)
+  ✘  65 [mobile] › e2e/05-dialogs.spec.ts:27:3 › Pfad: close via ×, Escape, outside click; focus returns (1.3s)
+  ✘  66 [mobile] › e2e/05-dialogs.spec.ts:27:3 › Studio: close via ×, Escape, outside click; focus returns (1.3s)
+  ✘  67 [mobile] › e2e/05-dialogs.spec.ts:27:3 › Einstellungen: close via ×, Escape, outside click; focus returns (1.1s)
+  ✓  68 [mobile] › e2e/05-dialogs.spec.ts:74:1 › Grundkurs: course list, a course item opens 3D, quiz played once to the end (1.8s)
+  ✓  69 [mobile] › e2e/05-dialogs.spec.ts:112:1 › Pfad: A → B computes a route and can play it (896ms)
+  ✓  70 [mobile] › e2e/05-dialogs.spec.ts:131:1 › Studio: card opens the technique in 3D (902ms)
+  ✓  71 [mobile] › e2e/05-dialogs.spec.ts:153:1 › Einstellungen: every option toggled once without errors (6.1s)
+  ✓  72 [mobile] › e2e/05-dialogs.spec.ts:169:1 › About dialog opens from settings and closes (790ms)
+  ✓  73 [mobile] › e2e/06-states.spec.ts:5:1 › CoG on/off during playback: no errors, BufferGeometry warnings counted (5.4s)
+  ✘  74 [mobile] › e2e/06-states.spec.ts:22:1 › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap (2.0s)
+  -  75 [mobile] › e2e/06-states.spec.ts:55:1 › all 16 languages: no crash, html lang/dir, RTL mirrored for Arabic
+  ✓  76 [mobile] › e2e/06-states.spec.ts:83:1 › light/dark theme toggle (1.2s)
+  ✘  77 [mobile] › e2e/06-states.spec.ts:94:1 › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px (3.4s)
+  ✓  78 [mobile] › e2e/07-performance.spec.ts:13:1 › load time until the first visible scene (786ms)
+  -  79 [mobile] › e2e/07-performance.spec.ts:28:1 › BufferGeometry warning: rate per second of playback and its origin
+  ✓  80 [mobile] › e2e/07-performance.spec.ts:46:1 › 30 s playback: FPS and heap before/after (30.7s)
+  -  81 [mobile] › e2e/07-performance.spec.ts:65:1 › leak test: 30× switching between two transitions
+  -  82 [mobile] › e2e/08-a11y.spec.ts:21:3 › axe: all states (de)
+  -  83 [mobile] › e2e/08-a11y.spec.ts:21:3 › axe: all states (ar)
+  -  84 [mobile] › e2e/08-a11y.spec.ts:38:1 › keyboard only: tab order, visible focus, unnamed buttons
+  ✓  85 [mobile] › e2e/09-screenshots.spec.ts:26:3 › screenshots de (30.2s)
+  ✓  86 [mobile] › e2e/09-screenshots.spec.ts:26:3 › screenshots ar (30.3s)
+
+
+  1) [desktop] › e2e/01-deeplinks.spec.ts:8:1 › all transitions via hash: real title, scene, no errors 
+
+    Error: transitions without a readable title or scene (4)
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 26
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "i": 1318,
+    +     "last": 2,
+    +     "thumbs": 3,
+    +     "title": "broken out of triangle → ...B",
+    +   },
+    +   Object {
+    +     "i": 1321,
+    +     "last": 4,
+    +     "thumbs": 5,
+    +     "title": "standing inside w/ knee and hip pinned → ...B",
+    +   },
+    +   Object {
+    +     "i": 1463,
+    +     "last": 2,
+    +     "thumbs": 3,
+    +     "title": "crouching w/ one leg over shoulder → ...B",
+    +   },
+    +   Object {
+    +     "i": 1464,
+    +     "last": 3,
+    +     "thumbs": 4,
+    +     "title": "...B → knee over pass w/ leg over shoulder",
+    +   },
+    + ]
+
+      23 |   const errs = errorsOnly(logs);
+      24 |   expect.soft(errs, "errors while walking all transitions").toEqual([]);
+    > 25 |   expect(bad, `transitions without a readable title or scene (${bad.length})`).toEqual([]);
+         |                                                                                ^
+      26 | });
+      27 |
+      28 | test("full page loads: >=100 deep links spread over all ids", async ({ page, logs }, info) => {
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/01-deeplinks.spec.ts:25:80
+
+    Error Context: results/test-output/01-deeplinks-all-transitio-f58da--real-title-scene-no-errors-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/01-deeplinks-all-transitio-f58da--real-title-scene-no-errors-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/01-deeplinks-all-transitio-f58da--real-title-scene-no-errors-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [desktop] › e2e/01-deeplinks.spec.ts:28:1 › full page loads: >=100 deep links spread over all ids 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 8
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "errors": 0,
+    +     "i": 1321,
+    +     "ms": 69,
+    +     "title": "standing inside w/ knee and hip pinned → ...B",
+    +   },
+    + ]
+
+      40 |   }
+      41 |   writeFileSync("results/deeplinks-load.json", JSON.stringify(out, null, 2));
+    > 42 |   expect.soft(out.filter((o) => isPlaceholder(o.title))).toEqual([]);
+         |                                                          ^
+      43 |   expect(out.filter((o) => o.errors > 0)).toEqual([]);
+      44 | });
+      45 |
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/01-deeplinks.spec.ts:42:58
+
+    Error Context: results/test-output/01-deeplinks-full-page-loa-47a30-p-links-spread-over-all-ids-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/01-deeplinks-full-page-loa-47a30-p-links-spread-over-all-ids-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/01-deeplinks-full-page-loa-47a30-p-links-spread-over-all-ids-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [desktop] › e2e/03-sidebar.spec.ts:24:1 › search: hits, no hits, special characters, Arabic ───
+
+    Error: search "مفتاح" should find something
+
+    expect(received).toBeGreaterThan(expected)
+
+    Expected: > 0
+    Received:   0
+
+      40 |   for (const [q, want] of queries) {
+      41 |     if (q.trim() === "") continue;
+    > 42 |     if (want === "hits") expect.soft(out[q].rows, `search "${q}" should find something`).toBeGreaterThan(0);
+         |                                                                                          ^
+      43 |     else expect.soft(out[q].rows, `search "${q}" should find nothing`).toBe(0);
+      44 |   }
+      45 |   expect(errorsOnly(logs)).toEqual([]);
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/03-sidebar.spec.ts:42:90
+
+    Error Context: results/test-output/03-sidebar-search-hits-no-hits-special-characters-Arabic-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/03-sidebar-search-hits-no-hits-special-characters-Arabic-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/03-sidebar-search-hits-no-hits-special-characters-Arabic-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [desktop] › e2e/05-dialogs.spec.ts:27:3 › Grundkurs: close via ×, Escape, outside click; focus returns 
+
+    Error: outside click closes
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      66 |     expect.soft(r.closeEsc, "Escape closes").toBe(true);
+      67 |     expect.soft(r.focusAfterEsc, "focus back after Escape").toBe(trig.replace("#", ""));
+    > 68 |     expect.soft(r.closeOutside, "outside click closes").toBe(true);
+         |                                                         ^
+      69 |     expect.soft(r.role, "role=dialog").toBe(d.name === "Einstellungen" ? null : "dialog");
+      70 |     expect(errorsOnly(logs)).toEqual([]);
+      71 |   });
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/05-dialogs.spec.ts:68:57
+
+    Error Context: results/test-output/05-dialogs-Grundkurs-close-c144e-outside-click-focus-returns-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/05-dialogs-Grundkurs-close-c144e-outside-click-focus-returns-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/05-dialogs-Grundkurs-close-c144e-outside-click-focus-returns-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [desktop] › e2e/05-dialogs.spec.ts:27:3 › Pfad: close via ×, Escape, outside click; focus returns 
+
+    Error: outside click closes
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      66 |     expect.soft(r.closeEsc, "Escape closes").toBe(true);
+      67 |     expect.soft(r.focusAfterEsc, "focus back after Escape").toBe(trig.replace("#", ""));
+    > 68 |     expect.soft(r.closeOutside, "outside click closes").toBe(true);
+         |                                                         ^
+      69 |     expect.soft(r.role, "role=dialog").toBe(d.name === "Einstellungen" ? null : "dialog");
+      70 |     expect(errorsOnly(logs)).toEqual([]);
+      71 |   });
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/05-dialogs.spec.ts:68:57
+
+    Error Context: results/test-output/05-dialogs-Pfad-close-via--002ac-outside-click-focus-returns-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/05-dialogs-Pfad-close-via--002ac-outside-click-focus-returns-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/05-dialogs-Pfad-close-via--002ac-outside-click-focus-returns-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [desktop] › e2e/05-dialogs.spec.ts:27:3 › Studio: close via ×, Escape, outside click; focus returns 
+
+    Error: outside click closes
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      66 |     expect.soft(r.closeEsc, "Escape closes").toBe(true);
+      67 |     expect.soft(r.focusAfterEsc, "focus back after Escape").toBe(trig.replace("#", ""));
+    > 68 |     expect.soft(r.closeOutside, "outside click closes").toBe(true);
+         |                                                         ^
+      69 |     expect.soft(r.role, "role=dialog").toBe(d.name === "Einstellungen" ? null : "dialog");
+      70 |     expect(errorsOnly(logs)).toEqual([]);
+      71 |   });
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/05-dialogs.spec.ts:68:57
+
+    Error Context: results/test-output/05-dialogs-Studio-close-vi-c5505-outside-click-focus-returns-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/05-dialogs-Studio-close-vi-c5505-outside-click-focus-returns-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/05-dialogs-Studio-close-vi-c5505-outside-click-focus-returns-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [desktop] › e2e/06-states.spec.ts:22:1 › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap 
+
+    Error: toast must not cover the filmstrip
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+      48 |   expect.soft(r.visibleAfterReload, "toast stays dismissed after reload").toBe(false);
+      49 |   expect.soft(r.visibleAfterLang, "toast stays dismissed after language change").toBe(false);
+    > 50 |   expect.soft(r.overlapsStrip, "toast must not cover the filmstrip").toBeFalsy();
+         |                                                                      ^
+      51 |   expect.soft(r.overlapsCaption, "toast must not cover the caption").toBeFalsy();
+      52 |   expect(errorsOnly(logs)).toEqual([]);
+      53 | });
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/06-states.spec.ts:50:70
+
+    Error: toast must not cover the caption
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+      49 |   expect.soft(r.visibleAfterLang, "toast stays dismissed after language change").toBe(false);
+      50 |   expect.soft(r.overlapsStrip, "toast must not cover the filmstrip").toBeFalsy();
+    > 51 |   expect.soft(r.overlapsCaption, "toast must not cover the caption").toBeFalsy();
+         |                                                                      ^
+      52 |   expect(errorsOnly(logs)).toEqual([]);
+      53 | });
+      54 |
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/06-states.spec.ts:51:70
+
+    Error Context: results/test-output/06-states-direct-link-toas-219c1-guage-change-mobile-overlap-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/06-states-direct-link-toas-219c1-guage-change-mobile-overlap-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/06-states-direct-link-toas-219c1-guage-change-mobile-overlap-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (de) ───────────────────────────────────
+
+    Error: axe violations (nodes)
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 0
+    Received: 16
+
+      32 |     writeFileSync(`results/axe-${lang}.json`, JSON.stringify(out, null, 2));
+      33 |     const total = Object.values(out).reduce((a, s) => a + s.violations.reduce((b, v) => b + v.nodes, 0), 0);
+    > 34 |     expect.soft(total, "axe violations (nodes)").toBe(0);
+         |                                                  ^
+      35 |   });
+      36 | }
+      37 |
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/08-a11y.spec.ts:34:50
+
+    Error Context: results/test-output/08-a11y-axe-all-states-de--desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/08-a11y-axe-all-states-de--desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/08-a11y-axe-all-states-de--desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (ar) ───────────────────────────────────
+
+    Error: axe violations (nodes)
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 0
+    Received: 5
+
+      32 |     writeFileSync(`results/axe-${lang}.json`, JSON.stringify(out, null, 2));
+      33 |     const total = Object.values(out).reduce((a, s) => a + s.violations.reduce((b, v) => b + v.nodes, 0), 0);
+    > 34 |     expect.soft(total, "axe violations (nodes)").toBe(0);
+         |                                                  ^
+      35 |   });
+      36 | }
+      37 |
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/08-a11y.spec.ts:34:50
+
+    Error Context: results/test-output/08-a11y-axe-all-states-ar--desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/08-a11y-axe-all-states-ar--desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/08-a11y-axe-all-states-ar--desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10) [desktop] › e2e/08-a11y.spec.ts:38:1 › keyboard only: tab order, visible focus, unnamed buttons 
+
+    Error: focus on invisible elements
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 38
+
+    - Array []
+    + Array [
+    +   "a#",
+    +   "button#panel-close",
+    +   "input#search",
+    +   "summary#",
+    +   "summary#",
+    +   "summary#",
+    +   "button#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "button#",
+    +   "button#",
+    +   "button#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "a#",
+    +   "summary#",
+    +   "select#lang",
+    +   "button#theme",
+    +   "a#",
+    +   "button#panel-close",
+    +   "input#search",
+    +   "summary#",
+    +   "summary#",
+    +   "summary#",
+    + ]
+
+      53 |   }).map((b) => ({ id: b.id, text: b.textContent?.trim(), title: b.title })));
+      54 |   writeFileSync("results/keyboard.json", JSON.stringify({ seq, unnamed }, null, 2));
+    > 55 |   expect.soft(seq.filter((s) => !s.visible).map((s) => s.el), "focus on invisible elements").toEqual([]);
+         |                                                                                              ^
+      56 |   expect.soft(seq.filter((s) => s.outline.startsWith("none")).map((s) => s.el), "focus without outline").toEqual([]);
+      57 |   expect.soft(unnamed, "symbol-only buttons without aria-label").toEqual([]);
+      58 | });
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/08-a11y.spec.ts:55:94
+
+    Error: focus without outline
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "body#",
+    + ]
+
+      54 |   writeFileSync("results/keyboard.json", JSON.stringify({ seq, unnamed }, null, 2));
+      55 |   expect.soft(seq.filter((s) => !s.visible).map((s) => s.el), "focus on invisible elements").toEqual([]);
+    > 56 |   expect.soft(seq.filter((s) => s.outline.startsWith("none")).map((s) => s.el), "focus without outline").toEqual([]);
+         |                                                                                                          ^
+      57 |   expect.soft(unnamed, "symbol-only buttons without aria-label").toEqual([]);
+      58 | });
+      59 |
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/08-a11y.spec.ts:56:106
+
+    Error: symbol-only buttons without aria-label
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 12
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "id": "",
+    +     "text": "×",
+    +     "title": "",
+    +   },
+    +   Object {
+    +     "id": "",
+    +     "text": "",
+    +     "title": "",
+    +   },
+    + ]
+
+      55 |   expect.soft(seq.filter((s) => !s.visible).map((s) => s.el), "focus on invisible elements").toEqual([]);
+      56 |   expect.soft(seq.filter((s) => s.outline.startsWith("none")).map((s) => s.el), "focus without outline").toEqual([]);
+    > 57 |   expect.soft(unnamed, "symbol-only buttons without aria-label").toEqual([]);
+         |                                                                  ^
+      58 | });
+      59 |
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/08-a11y.spec.ts:57:66
+
+    Error Context: results/test-output/08-a11y-keyboard-only-tab--0f76a-sible-focus-unnamed-buttons-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/08-a11y-keyboard-only-tab--0f76a-sible-focus-unnamed-buttons-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/08-a11y-keyboard-only-tab--0f76a-sible-focus-unnamed-buttons-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  11) [mobile] › e2e/03-sidebar.spec.ts:24:1 › search: hits, no hits, special characters, Arabic ───
+
+    Error: search "مفتاح" should find something
+
+    expect(received).toBeGreaterThan(expected)
+
+    Expected: > 0
+    Received:   0
+
+      40 |   for (const [q, want] of queries) {
+      41 |     if (q.trim() === "") continue;
+    > 42 |     if (want === "hits") expect.soft(out[q].rows, `search "${q}" should find something`).toBeGreaterThan(0);
+         |                                                                                          ^
+      43 |     else expect.soft(out[q].rows, `search "${q}" should find nothing`).toBe(0);
+      44 |   }
+      45 |   expect(errorsOnly(logs)).toEqual([]);
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/03-sidebar.spec.ts:42:90
+
+    Error Context: results/test-output/03-sidebar-search-hits-no-hits-special-characters-Arabic-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/03-sidebar-search-hits-no-hits-special-characters-Arabic-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/03-sidebar-search-hits-no-hits-special-characters-Arabic-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  12) [mobile] › e2e/05-dialogs.spec.ts:27:3 › Grundkurs: close via ×, Escape, outside click; focus returns 
+
+    Error: outside click closes
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      66 |     expect.soft(r.closeEsc, "Escape closes").toBe(true);
+      67 |     expect.soft(r.focusAfterEsc, "focus back after Escape").toBe(trig.replace("#", ""));
+    > 68 |     expect.soft(r.closeOutside, "outside click closes").toBe(true);
+         |                                                         ^
+      69 |     expect.soft(r.role, "role=dialog").toBe(d.name === "Einstellungen" ? null : "dialog");
+      70 |     expect(errorsOnly(logs)).toEqual([]);
+      71 |   });
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/05-dialogs.spec.ts:68:57
+
+    Error Context: results/test-output/05-dialogs-Grundkurs-close-c144e-outside-click-focus-returns-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/05-dialogs-Grundkurs-close-c144e-outside-click-focus-returns-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/05-dialogs-Grundkurs-close-c144e-outside-click-focus-returns-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  13) [mobile] › e2e/05-dialogs.spec.ts:27:3 › Pfad: close via ×, Escape, outside click; focus returns 
+
+    Error: outside click closes
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      66 |     expect.soft(r.closeEsc, "Escape closes").toBe(true);
+      67 |     expect.soft(r.focusAfterEsc, "focus back after Escape").toBe(trig.replace("#", ""));
+    > 68 |     expect.soft(r.closeOutside, "outside click closes").toBe(true);
+         |                                                         ^
+      69 |     expect.soft(r.role, "role=dialog").toBe(d.name === "Einstellungen" ? null : "dialog");
+      70 |     expect(errorsOnly(logs)).toEqual([]);
+      71 |   });
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/05-dialogs.spec.ts:68:57
+
+    Error Context: results/test-output/05-dialogs-Pfad-close-via--002ac-outside-click-focus-returns-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/05-dialogs-Pfad-close-via--002ac-outside-click-focus-returns-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/05-dialogs-Pfad-close-via--002ac-outside-click-focus-returns-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  14) [mobile] › e2e/05-dialogs.spec.ts:27:3 › Studio: close via ×, Escape, outside click; focus returns 
+
+    Error: outside click closes
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      66 |     expect.soft(r.closeEsc, "Escape closes").toBe(true);
+      67 |     expect.soft(r.focusAfterEsc, "focus back after Escape").toBe(trig.replace("#", ""));
+    > 68 |     expect.soft(r.closeOutside, "outside click closes").toBe(true);
+         |                                                         ^
+      69 |     expect.soft(r.role, "role=dialog").toBe(d.name === "Einstellungen" ? null : "dialog");
+      70 |     expect(errorsOnly(logs)).toEqual([]);
+      71 |   });
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/05-dialogs.spec.ts:68:57
+
+    Error Context: results/test-output/05-dialogs-Studio-close-vi-c5505-outside-click-focus-returns-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/05-dialogs-Studio-close-vi-c5505-outside-click-focus-returns-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/05-dialogs-Studio-close-vi-c5505-outside-click-focus-returns-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  15) [mobile] › e2e/05-dialogs.spec.ts:27:3 › Einstellungen: close via ×, Escape, outside click; focus returns 
+
+    Error: outside click closes
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      66 |     expect.soft(r.closeEsc, "Escape closes").toBe(true);
+      67 |     expect.soft(r.focusAfterEsc, "focus back after Escape").toBe(trig.replace("#", ""));
+    > 68 |     expect.soft(r.closeOutside, "outside click closes").toBe(true);
+         |                                                         ^
+      69 |     expect.soft(r.role, "role=dialog").toBe(d.name === "Einstellungen" ? null : "dialog");
+      70 |     expect(errorsOnly(logs)).toEqual([]);
+      71 |   });
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/05-dialogs.spec.ts:68:57
+
+    Error Context: results/test-output/05-dialogs-Einstellungen-c-2cb40-outside-click-focus-returns-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/05-dialogs-Einstellungen-c-2cb40-outside-click-focus-returns-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/05-dialogs-Einstellungen-c-2cb40-outside-click-focus-returns-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  16) [mobile] › e2e/06-states.spec.ts:22:1 › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap 
+
+    Error: toast must not cover the caption
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+      49 |   expect.soft(r.visibleAfterLang, "toast stays dismissed after language change").toBe(false);
+      50 |   expect.soft(r.overlapsStrip, "toast must not cover the filmstrip").toBeFalsy();
+    > 51 |   expect.soft(r.overlapsCaption, "toast must not cover the caption").toBeFalsy();
+         |                                                                      ^
+      52 |   expect(errorsOnly(logs)).toEqual([]);
+      53 | });
+      54 |
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/06-states.spec.ts:51:70
+
+    Error Context: results/test-output/06-states-direct-link-toas-219c1-guage-change-mobile-overlap-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/06-states-direct-link-toas-219c1-guage-change-mobile-overlap-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/06-states-direct-link-toas-219c1-guage-change-mobile-overlap-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  17) [mobile] › e2e/06-states.spec.ts:94:1 › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px 
+
+    Error: de: touch targets < 44px
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 20
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "el": "button#menu",
+    +     "h": 40,
+    +     "text": "☰ Durchsuchen",
+    +     "w": 110,
+    +   },
+    +   Object {
+    +     "el": "button#fund-quick-btn",
+    +     "h": 40,
+    +     "text": "★ Grundkurs",
+    +     "w": 93,
+    +   },
+    +   Object {
+    +     "el": "button#atlas-more-btn",
+    +     "h": 40,
+    +     "text": "⋯",
+    +     "w": 40,
+    +   },
+    + ]
+
+      114 |     expect.soft(o.scrollWidth, `${lang}: horizontal scroll`).toBeLessThanOrEqual(o.innerWidth);
+      115 |     expect.soft(o.overlaps, `${lang}: overlaps`).toEqual([]);
+    > 116 |     expect.soft(o.smallTargets, `${lang}: touch targets < 44px`).toEqual([]);
+          |                                                                  ^
+      117 |   }
+      118 |   expect(errorsOnly(logs)).toEqual([]);
+      119 | });
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/06-states.spec.ts:116:66
+
+    Error: ar: touch targets < 44px
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 20
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "el": "button#menu",
+    +     "h": 40,
+    +     "text": "☰ تصفح",
+    +     "w": 65,
+    +   },
+    +   Object {
+    +     "el": "button#fund-quick-btn",
+    +     "h": 40,
+    +     "text": "★ الأساسيات",
+    +     "w": 89,
+    +   },
+    +   Object {
+    +     "el": "button#atlas-more-btn",
+    +     "h": 40,
+    +     "text": "⋯",
+    +     "w": 40,
+    +   },
+    + ]
+
+      114 |     expect.soft(o.scrollWidth, `${lang}: horizontal scroll`).toBeLessThanOrEqual(o.innerWidth);
+      115 |     expect.soft(o.overlaps, `${lang}: overlaps`).toEqual([]);
+    > 116 |     expect.soft(o.smallTargets, `${lang}: touch targets < 44px`).toEqual([]);
+          |                                                                  ^
+      117 |   }
+      118 |   expect(errorsOnly(logs)).toEqual([]);
+      119 | });
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/06-states.spec.ts:116:66
+
+    Error Context: results/test-output/06-states-mobile-layout-no-08bf7--overlap-touch-targets-44px-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/06-states-mobile-layout-no-08bf7--overlap-touch-targets-44px-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/06-states-mobile-layout-no-08bf7--overlap-touch-targets-44px-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  17 failed
+    [desktop] › e2e/01-deeplinks.spec.ts:8:1 › all transitions via hash: real title, scene, no errors 
+    [desktop] › e2e/01-deeplinks.spec.ts:28:1 › full page loads: >=100 deep links spread over all ids 
+    [desktop] › e2e/03-sidebar.spec.ts:24:1 › search: hits, no hits, special characters, Arabic ────
+    [desktop] › e2e/05-dialogs.spec.ts:27:3 › Grundkurs: close via ×, Escape, outside click; focus returns 
+    [desktop] › e2e/05-dialogs.spec.ts:27:3 › Pfad: close via ×, Escape, outside click; focus returns 
+    [desktop] › e2e/05-dialogs.spec.ts:27:3 › Studio: close via ×, Escape, outside click; focus returns 
+    [desktop] › e2e/06-states.spec.ts:22:1 › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap 
+    [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (de) ────────────────────────────────────
+    [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (ar) ────────────────────────────────────
+    [desktop] › e2e/08-a11y.spec.ts:38:1 › keyboard only: tab order, visible focus, unnamed buttons 
+    [mobile] › e2e/03-sidebar.spec.ts:24:1 › search: hits, no hits, special characters, Arabic ─────
+    [mobile] › e2e/05-dialogs.spec.ts:27:3 › Grundkurs: close via ×, Escape, outside click; focus returns 
+    [mobile] › e2e/05-dialogs.spec.ts:27:3 › Pfad: close via ×, Escape, outside click; focus returns 
+    [mobile] › e2e/05-dialogs.spec.ts:27:3 › Studio: close via ×, Escape, outside click; focus returns 
+    [mobile] › e2e/05-dialogs.spec.ts:27:3 › Einstellungen: close via ×, Escape, outside click; focus returns 
+    [mobile] › e2e/06-states.spec.ts:22:1 › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap 
+    [mobile] › e2e/06-states.spec.ts:94:1 › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px 
+  18 skipped
+  51 passed (8.1m)

@@ -33,15 +33,14 @@ export function panel(p: PanelProps): Panel {
   lang.value = p.language;
   lang.onchange = () => p.onLanguage(lang.value);
   const theme = button({ label: "", id: "theme", round: true, onClick: p.onTheme });
-  theme.removeAttribute("aria-label");
   const body = el("div", { id: "panel-body" });
   const element = el("aside", { id: "panel" },
     el("div", { className: "top" },
       el("div", { className: "top-row" },
         el("a", { className: "name", href: "#" }, el("img", { src: p.icon, alt: "", width: 26, height: 26 }), p.name),
-        button({ label: "✕", id: "panel-close", round: true, onClick: p.onClose })),
+        button({ label: "✕", id: "panel-close", round: true, ariaLabel: "Close", onClick: p.onClose })),
       search),
     body,
     el("div", { className: "foot" }, el("p", { id: "about", className: "muted" }, p.about), el("div", { className: "prefs" }, lang, theme)));
-  return { element, body, search, setTheme(symbol, title) { theme.textContent = symbol; theme.title = title; } };
+  return { element, body, search, setTheme(symbol, title) { theme.textContent = symbol; theme.title = title; theme.setAttribute("aria-label", title); } };
 }

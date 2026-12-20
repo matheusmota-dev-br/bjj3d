@@ -1,0 +1,105 @@
+{
+  "id": "knee-cut-pass",
+  "reviewed": false,
+  "names": {
+    "en": "Knee Cut / Knee Slice Pass",
+    "pt-BR": "Passagem de joelho cortando (Knee Cut)",
+    "de": "Knee Cut / Slice Pass",
+    "ar": "تمرير قطع الركبة (Knee Cut)"
+  },
+  "source": {
+    "grapplemap_line": 13296,
+    "from": "standing quarter",
+    "to": "sliced knee"
+  },
+  "steps": [
+    {
+      "frame": 0,
+      "text": {
+        "en": "Pin the opponent's inside thigh and step your shin across the knee line.",
+        "pt-BR": "Controle a coxa interna e cruze o joelho.",
+        "de": "Oberschenkel fixieren und mit dem Schienbein die Knie-Linie kontrollieren.",
+        "ar": "تثبيت الفخذ وعبور خط الركبة."
+      }
+    },
+    {
+      "frame": 1,
+      "text": {
+        "en": "Win the far underhook or cross-collar grip before dropping your hip.",
+        "pt-BR": "Conquiste a esgrima (underhook) ou gola antes de descer.",
+        "de": "Vor dem Absenken den Underhook oder Cross-Collar-Griff sichern.",
+        "ar": "كسب الأندرهوك أو الياقة قبل خفض الورك."
+      }
+    },
+    {
+      "frame": 2,
+      "text": {
+        "en": "Slice your knee cleanly to the mat beside the hip with heavy chest pressure.",
+        "pt-BR": "Deslize o joelho ao chão com pressão no peito.",
+        "de": "Knie sauber neben der Hüfte zur Matte schneiden und Brustdruck aufbauen.",
+        "ar": "انزلاق الركبة بجانب الورك مع ضغط الصدر."
+      }
+    }
+  ],
+  "note": {
+    "en": "Biomechanics: controlling the knee line and upper body prevents the underhook counter. Common mistake: slicing too fast without winning the upper-body fight.",
+    "de": "Biomechanik: Knie-Linie + Oberkörperkontrolle verhindern den Back-Take-Konter. Häufiger Fehler: zu schnell durchrutschen ohne Underhook.",
+    "ar": "الميكانيكا الحيوية: السيطرة على خط الركبة والجزء العلوي تمنع الهجوم المضاد."
+  },
+  "belt": "white",
+  "giMode": [
+    "gi",
+    "nogi"
+  ],
+  "defensive": false,
+  "perspective": {
+    "top": {
+      "de": "Dynamischer Haupt-Pass in Side Control",
+      "en": "Primary dynamic pass straight into side control",
+      "ar": "تمرير ديناميكي رئيسي نحو السيطرة الجانبية"
+    },
+    "bottom": {
+      "de": "Knee Shield halten & Underhook verteidigen",
+      "en": "Defend with knee shield and underhook fight",
+      "ar": "الدفاع بدرع الركبة وقتال الأندرهوك"
+    }
+  },
+  "prerequisites": [
+    {
+      "de": "Schienbein sauber über der Knie-Linie",
+      "en": "Shin controlling opponent's knee line",
+      "ar": "السيطرة على خط ركبة الخصم"
+    },
+    {
+      "de": "Underhook oder starke Collar-Kontrolle",
+      "en": "Underhook or strong collar/lapel control",
+      "ar": "أندرهوك أو سيطرة قوية على الياقة"
+    }
+  ],
+  "grip": {
+    "de": "Cross-Collar + Ärmel (Gi) / Underhook + Handgelenk (No-Gi); Kopf bleibt tief auf der Gegenseite, um Guillotines/Underhooks zu vermeiden",
+    "en": "Cross-collar + sleeve (Gi) / underhook + wrist (No-Gi); keep head low away from the underhook to reduce counter risk",
+    "ar": "الياقة المتقاطعة + الكم (Gi) / أندرهوك + المعصم (No-Gi)؛ أبقِ الرأس منخفضاً لتقليل خطر الهجمات المضادة"
+  },
+  "timing": {
+    "de": "Sofort durchschneiden, wenn das Knie-Schild leicht nachgibt",
+    "en": "Slice the instant bottom's knee shield softens",
+    "ar": "انزلق فوراً لحظة ضعف درع الركبة"
+  },
+  "pressure": {
+    "de": "Hüfte tief & parallel, Schulter schwer Richtung Kinn — nie nach hinten lehnen",
+    "en": "Drop hip low beside theirs; heavy shoulder pressure toward chin",
+    "ar": "خفض الورك بجانب الخصم مع ضغط الكتف للأمام"
+  },
+  "rules": {
+    "whiteBeltGi": true,
+    "whiteBeltNoGi": true,
+    "asOf": "IBJJF 2024 (Orientierung)",
+    "note": {
+      "de": "Erlaubt für White Belts im Gi & No-Gi.",
+      "en": "Legal for white belts in Gi & No-Gi.",
+      "ar": "مسموح للحزام الأبيض في البدلة وبدون بدلة."
+    }
+  },
+  "status": "entwurf"
+}

@@ -1,0 +1,26 @@
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 960,
+            "height": 540,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "bit_rate": "641025",
+            "nb_frames": "89"
+        }
+    ],
+    "format": {
+        "duration": "3.708333",
+        "size": "299086",
+        "bit_rate": "645219"
+    }
+}

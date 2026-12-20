@@ -1,0 +1,56 @@
+{
+  "fps": {
+    "avg": 60.6,
+    "min": 60,
+    "max": 61,
+    "samples": [
+      61,
+      61,
+      60,
+      61,
+      61,
+      60,
+      61,
+      60,
+      61,
+      61,
+      61,
+      60,
+      61,
+      60,
+      61,
+      60,
+      61,
+      61,
+      60,
+      61,
+      61,
+      61,
+      60,
+      61,
+      60,
+      61,
+      60,
+      60,
+      61
+    ]
+  },
+  "before": {
+    "heapMB": 18.3,
+    "geometries": 45,
+    "textures": 10,
+    "calls": 23,
+    "triangles": 55104,
+    "programs": 21
+  },
+  "after": {
+    "heapMB": 19.4,
+    "geometries": 45,
+    "textures": 10,
+    "calls": 21,
+    "triangles": 55102,
+    "programs": 21
+  },
+  "dpr": 1,
+  "pixelRatio": 1
+}

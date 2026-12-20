@@ -1,0 +1,4463 @@
+{
+  "counts": {
+    "positions": 601,
+    "transitions": 1485,
+    "techniques": 12,
+    "substeps": 2
+  },
+  "positionsUnnamed": [
+    [
+      592,
+      "...A"
+    ],
+    [
+      593,
+      "...B"
+    ],
+    [
+      597,
+      "...C"
+    ]
+  ],
+  "transitionNameStats": {
+    "ellipsisUnicode": 0,
+    "ellipsisDots": 136,
+    "empty": 0,
+    "undefinedOrNull": 0,
+    "containsEllipsisAnywhere": 136,
+    "literalBackslashN": 0,
+    "realNewline": 0
+  },
+  "placeholderTransitionIds": [
+    1,
+    8,
+    9,
+    10,
+    13,
+    16,
+    20,
+    42,
+    48,
+    52,
+    60,
+    66,
+    67,
+    79,
+    92,
+    96,
+    97,
+    104,
+    108,
+    111,
+    116,
+    119,
+    120,
+    126,
+    127,
+    129,
+    140,
+    145,
+    152,
+    153,
+    167,
+    190,
+    191,
+    196,
+    203,
+    216,
+    223,
+    237,
+    250,
+    255,
+    353,
+    356,
+    357,
+    377,
+    378,
+    391,
+    395,
+    396,
+    399,
+    400,
+    401,
+    410,
+    488,
+    495,
+    550,
+    557,
+    565,
+    606,
+    610,
+    665,
+    674,
+    675,
+    686,
+    687,
+    689,
+    694,
+    814,
+    818,
+    819,
+    865,
+    882,
+    899,
+    931,
+    935,
+    937,
+    955,
+    970,
+    981,
+    1017,
+    1026,
+    1033,
+    1049,
+    1059,
+    1068,
+    1078,
+    1086,
+    1091,
+    1118,
+    1119,
+    1143,
+    1164,
+    1182,
+    1195,
+    1201,
+    1232,
+    1245,
+    1262,
+    1272,
+    1275,
+    1280,
+    1291,
+    1318,
+    1321,
+    1340,
+    1342,
+    1350,
+    1363,
+    1384,
+    1386,
+    1393,
+    1396,
+    1418,
+    1420,
+    1421,
+    1423,
+    1425,
+    1430,
+    1431,
+    1432,
+    1435,
+    1436,
+    1437,
+    1438,
+    1440,
+    1441,
+    1443,
+    1445,
+    1447,
+    1452,
+    1455,
+    1458,
+    1463,
+    1464,
+    1475,
+    1481,
+    1482
+  ],
+  "placeholderWithoutEnds": [
+    66,
+    67,
+    190,
+    399,
+    610,
+    818,
+    937,
+    1033,
+    1059,
+    1086,
+    1143,
+    1195,
+    1201,
+    1245,
+    1275,
+    1280,
+    1291,
+    1340,
+    1393,
+    1396,
+    1421,
+    1425,
+    1436,
+    1443,
+    1452,
+    1481,
+    1482
+  ],
+  "badRefs": [],
+  "unlinked": [
+    {
+      "i": 30,
+      "name": "countered",
+      "from": 211,
+      "to": null,
+      "line": 4197
+    },
+    {
+      "i": 50,
+      "name": "to triangle",
+      "from": 271,
+      "to": null,
+      "line": 4694
+    },
+    {
+      "i": 58,
+      "name": "toward headlocks",
+      "from": 251,
+      "to": null,
+      "line": 4943
+    },
+    {
+      "i": 66,
+      "name": "...",
+      "from": null,
+      "to": 262,
+      "line": 5095
+    },
+    {
+      "i": 67,
+      "name": "...",
+      "from": null,
+      "to": 261,
+      "line": 5105
+    },
+    {
+      "i": 109,
+      "name": "arm bar (wip)",
+      "from": 272,
+      "to": null,
+      "line": 6082
+    },
+    {
+      "i": 114,
+      "name": "adjust",
+      "from": 235,
+      "to": null,
+      "line": 6215
+    },
+    {
+      "i": 136,
+      "name": "top bases bottom triangles",
+      "from": 232,
+      "to": null,
+      "line": 6787
+    },
+    {
+      "i": 185,
+      "name": "leg grab attempt intercepted by underhook",
+      "from": 157,
+      "to": null,
+      "line": 7909
+    },
+    {
+      "i": 189,
+      "name": "leg grab attempt intercepted by underhook",
+      "from": null,
+      "to": 56,
+      "line": 7983
+    },
+    {
+      "i": 190,
+      "name": "...",
+      "from": null,
+      "to": 161,
+      "line": 8011
+    },
+    {
+      "i": 210,
+      "name": "top isolates near arm",
+      "from": 1,
+      "to": null,
+      "line": 8463
+    },
+    {
+      "i": 217,
+      "name": "leg lever to back",
+      "from": 177,
+      "to": null,
+      "line": 8613
+    },
+    {
+      "i": 239,
+      "name": "new",
+      "from": 225,
+      "to": null,
+      "line": 9128
+    },
+    {
+      "i": 252,
+      "name": "escape",
+      "from": 135,
+      "to": null,
+      "line": 9361
+    },
+    {
+      "i": 282,
+      "name": "pass",
+      "from": 112,
+      "to": null,
+      "line": 10017
+    },
+    {
+      "i": 293,
+      "name": "hip bump sweep",
+      "from": 110,
+      "to": null,
+      "line": 10268
+    },
+    {
+      "i": 336,
+      "name": "wrist control to double",
+      "from": 94,
+      "to": null,
+      "line": 11416
+    },
+    {
+      "i": 361,
+      "name": "bottom inverts",
+      "from": 25,
+      "to": null,
+      "line": 11951
+    },
+    {
+      "i": 372,
+      "name": "flatten",
+      "from": 251,
+      "to": null,
+      "line": 12174
+    },
+    {
+      "i": 397,
+      "name": "escape",
+      "from": 222,
+      "to": null,
+      "line": 12788
+    },
+    {
+      "i": 398,
+      "name": "escape",
+      "from": null,
+      "to": 1,
+      "line": 12816
+    },
+    {
+      "i": 399,
+      "name": "...",
+      "from": null,
+      "to": 379,
+      "line": 12840
+    },
+    {
+      "i": 412,
+      "name": "finish",
+      "from": 73,
+      "to": null,
+      "line": 13170
+    },
+    {
+      "i": 424,
+      "name": "top postures up",
+      "from": 110,
+      "to": null,
+      "line": 13400
+    },
+    {
+      "i": 432,
+      "name": "kimura",
+      "from": 239,
+      "to": null,
+      "line": 13591
+    },
+    {
+      "i": 444,
+      "name": "stand up",
+      "from": 67,
+      "to": null,
+      "line": 13917
+    },
+    {
+      "i": 453,
+      "name": "pick up and crucify",
+      "from": null,
+      "to": 363,
+      "line": 14094
+    },
+    {
+      "i": 459,
+      "name": "step over legs",
+      "from": 63,
+      "to": null,
+      "line": 14277
+    },
+    {
+      "i": 468,
+      "name": "break down",
+      "from": 265,
+      "to": null,
+      "line": 14458
+    },
+    {
+      "i": 471,
+      "name": "sorcerer",
+      "from": 176,
+      "to": null,
+      "line": 14510
+    },
+    {
+      "i": 504,
+      "name": "backtake",
+      "from": 30,
+      "to": null,
+      "line": 15143
+    },
+    {
+      "i": 507,
+      "name": "bottom stands up",
+      "from": 46,
+      "to": null,
+      "line": 15229
+    },
+    {
+      "i": 515,
+      "name": "jedi mind trick",
+      "from": 129,
+      "to": null,
+      "line": 15442
+    },
+    {
+      "i": 524,
+      "name": "heisman",
+      "from": 23,
+      "to": null,
+      "line": 15618
+    },
+    {
+      "i": 534,
+      "name": "top frees knee and threatens mount",
+      "from": 290,
+      "to": null,
+      "line": 15810
+    },
+    {
+      "i": 535,
+      "name": "top mounts",
+      "from": null,
+      "to": 201,
+      "line": 15829
+    },
+    {
+      "i": 536,
+      "name": "bottom blocks knee, top takes underhook",
+      "from": null,
+      "to": 147,
+      "line": 15844
+    },
+    {
+      "i": 551,
+      "name": "pin leg",
+      "from": 290,
+      "to": null,
+      "line": 16309
+    },
+    {
+      "i": 558,
+      "name": "near wrist control sweep",
+      "from": 34,
+      "to": null,
+      "line": 16441
+    },
+    {
+      "i": 605,
+      "name": "pass",
+      "from": 180,
+      "to": null,
+      "line": 17558
+    },
+    {
+      "i": 607,
+      "name": "top snatches arm",
+      "from": 29,
+      "to": null,
+      "line": 17591
+    },
+    {
+      "i": 610,
+      "name": "...",
+      "from": 312,
+      "to": null,
+      "line": 17670
+    },
+    {
+      "i": 611,
+      "name": "clubbing sweep",
+      "from": null,
+      "to": 327,
+      "line": 17693
+    },
+    {
+      "i": 612,
+      "name": "recover",
+      "from": null,
+      "to": 155,
+      "line": 17721
+    },
+    {
+      "i": 620,
+      "name": "bottom inverts",
+      "from": 315,
+      "to": null,
+      "line": 17885
+    },
+    {
+      "i": 632,
+      "name": "kick leg free",
+      "from": 321,
+      "to": null,
+      "line": 18144
+    },
+    {
+      "i": 658,
+      "name": "pass",
+      "from": null,
+      "to": 99,
+      "line": 18767
+    },
+    {
+      "i": 659,
+      "name": "wrist control",
+      "from": null,
+      "to": 344,
+      "line": 18799
+    },
+    {
+      "i": 710,
+      "name": "to turtle",
+      "from": 357,
+      "to": null,
+      "line": 19924
+    },
+    {
+      "i": 727,
+      "name": "to back",
+      "from": null,
+      "to": 159,
+      "line": 20346
+    },
+    {
+      "i": 728,
+      "name": "unintercepted",
+      "from": null,
+      "to": 233,
+      "line": 20381
+    },
+    {
+      "i": 734,
+      "name": "takedown",
+      "from": 368,
+      "to": null,
+      "line": 20536
+    },
+    {
+      "i": 740,
+      "name": "fake-sweep and take overhook",
+      "from": 369,
+      "to": null,
+      "line": 20667
+    },
+    {
+      "i": 742,
+      "name": "pick up and crucify",
+      "from": 154,
+      "to": null,
+      "line": 20725
+    },
+    {
+      "i": 752,
+      "name": "sprawl and circle to back",
+      "from": 164,
+      "to": null,
+      "line": 20987
+    },
+    {
+      "i": 753,
+      "name": "jam knee and roll",
+      "from": 167,
+      "to": null,
+      "line": 21018
+    },
+    {
+      "i": 764,
+      "name": "end on side",
+      "from": null,
+      "to": 254,
+      "line": 21333
+    },
+    {
+      "i": 765,
+      "name": "end in north/south",
+      "from": null,
+      "to": 2,
+      "line": 21365
+    },
+    {
+      "i": 796,
+      "name": "trap arm and roll escape",
+      "from": 384,
+      "to": null,
+      "line": 22135
+    },
+    {
+      "i": 817,
+      "name": "backtake",
+      "from": null,
+      "to": 276,
+      "line": 22587
+    },
+    {
+      "i": 818,
+      "name": "...",
+      "from": null,
+      "to": 252,
+      "line": 22606
+    },
+    {
+      "i": 828,
+      "name": "pummel",
+      "from": 296,
+      "to": null,
+      "line": 22776
+    },
+    {
+      "i": 829,
+      "name": "top gets underhook",
+      "from": null,
+      "to": 396,
+      "line": 22795
+    },
+    {
+      "i": 830,
+      "name": "bottom turns away",
+      "from": null,
+      "to": 194,
+      "line": 22814
+    },
+    {
+      "i": 833,
+      "name": "arm triangle",
+      "from": null,
+      "to": 147,
+      "line": 22861
+    },
+    {
+      "i": 877,
+      "name": "bottom releases",
+      "from": null,
+      "to": 265,
+      "line": 24027
+    },
+    {
+      "i": 878,
+      "name": "get up",
+      "from": null,
+      "to": 582,
+      "line": 24037
+    },
+    {
+      "i": 892,
+      "name": "turtle topples",
+      "from": null,
+      "to": 252,
+      "line": 24373
+    },
+    {
+      "i": 902,
+      "name": "posture and wedge",
+      "from": 240,
+      "to": null,
+      "line": 24647
+    },
+    {
+      "i": 904,
+      "name": "turn to knees",
+      "from": 534,
+      "to": null,
+      "line": 24754
+    },
+    {
+      "i": 906,
+      "name": "omoplata",
+      "from": 420,
+      "to": null,
+      "line": 24780
+    },
+    {
+      "i": 909,
+      "name": "take back",
+      "from": null,
+      "to": 237,
+      "line": 24848
+    },
+    {
+      "i": 910,
+      "name": "to double",
+      "from": null,
+      "to": 368,
+      "line": 24868
+    },
+    {
+      "i": 918,
+      "name": "jump to web",
+      "from": 97,
+      "to": null,
+      "line": 25059
+    },
+    {
+      "i": 919,
+      "name": "break posture",
+      "from": null,
+      "to": null,
+      "line": 25077
+    },
+    {
+      "i": 922,
+      "name": "bottom gets 2-on-1",
+      "from": 283,
+      "to": null,
+      "line": 25130
+    },
+    {
+      "i": 936,
+      "name": "break down",
+      "from": null,
+      "to": 49,
+      "line": 25464
+    },
+    {
+      "i": 937,
+      "name": "...",
+      "from": null,
+      "to": 428,
+      "line": 25479
+    },
+    {
+      "i": 939,
+      "name": "wrist control",
+      "from": 433,
+      "to": null,
+      "line": 25545
+    },
+    {
+      "i": 940,
+      "name": "to boston",
+      "from": null,
+      "to": 431,
+      "line": 25556
+    },
+    {
+      "i": 944,
+      "name": "to k-control",
+      "from": null,
+      "to": 434,
+      "line": 25653
+    },
+    {
+      "i": 951,
+      "name": "heisman",
+      "from": null,
+      "to": 278,
+      "line": 25836
+    },
+    {
+      "i": 952,
+      "name": "stand-up",
+      "from": null,
+      "to": 61,
+      "line": 25856
+    },
+    {
+      "i": 1015,
+      "name": "far knee finish",
+      "from": 456,
+      "to": null,
+      "line": 27465
+    },
+    {
+      "i": 1020,
+      "name": "arm drag to shoulder pin",
+      "from": null,
+      "to": 458,
+      "line": 27594
+    },
+    {
+      "i": 1033,
+      "name": "...",
+      "from": null,
+      "to": 387,
+      "line": 27890
+    },
+    {
+      "i": 1035,
+      "name": "hip escape",
+      "from": 290,
+      "to": null,
+      "line": 27931
+    },
+    {
+      "i": 1036,
+      "name": "sweep",
+      "from": null,
+      "to": 581,
+      "line": 27946
+    },
+    {
+      "i": 1037,
+      "name": "recover knee shield",
+      "from": null,
+      "to": 155,
+      "line": 28021
+    },
+    {
+      "i": 1040,
+      "name": "arm drag",
+      "from": 155,
+      "to": null,
+      "line": 28152
+    },
+    {
+      "i": 1041,
+      "name": "x-pass",
+      "from": 122,
+      "to": null,
+      "line": 28192
+    },
+    {
+      "i": 1042,
+      "name": "x-pass",
+      "from": null,
+      "to": 193,
+      "line": 28207
+    },
+    {
+      "i": 1043,
+      "name": "mount",
+      "from": null,
+      "to": 538,
+      "line": 28222
+    },
+    {
+      "i": 1051,
+      "name": "to regular side",
+      "from": 465,
+      "to": null,
+      "line": 28406
+    },
+    {
+      "i": 1055,
+      "name": "sweep",
+      "from": 468,
+      "to": null,
+      "line": 28494
+    },
+    {
+      "i": 1057,
+      "name": "to slx",
+      "from": 170,
+      "to": null,
+      "line": 28537
+    },
+    {
+      "i": 1058,
+      "name": "to slx",
+      "from": null,
+      "to": 365,
+      "line": 28556
+    },
+    {
+      "i": 1059,
+      "name": "...",
+      "from": 468,
+      "to": null,
+      "line": 28571
+    },
+    {
+      "i": 1083,
+      "name": "kick-up2",
+      "from": 474,
+      "to": null,
+      "line": 29093
+    },
+    {
+      "i": 1085,
+      "name": "triangle",
+      "from": null,
+      "to": 266,
+      "line": 29136
+    },
+    {
+      "i": 1086,
+      "name": "...",
+      "from": 88,
+      "to": null,
+      "line": 29166
+    },
+    {
+      "i": 1087,
+      "name": "slide",
+      "from": 472,
+      "to": null,
+      "line": 29179
+    },
+    {
+      "i": 1089,
+      "name": "flying scissor",
+      "from": 475,
+      "to": null,
+      "line": 29224
+    },
+    {
+      "i": 1094,
+      "name": "finish",
+      "from": 442,
+      "to": null,
+      "line": 29341
+    },
+    {
+      "i": 1095,
+      "name": "to over/under",
+      "from": null,
+      "to": 160,
+      "line": 29369
+    },
+    {
+      "i": 1096,
+      "name": "bottom throws leg up",
+      "from": null,
+      "to": 526,
+      "line": 29384
+    },
+    {
+      "i": 1100,
+      "name": "release leg",
+      "from": null,
+      "to": 302,
+      "line": 29470
+    },
+    {
+      "i": 1110,
+      "name": "bottom stands up",
+      "from": null,
+      "to": 61,
+      "line": 29732
+    },
+    {
+      "i": 1111,
+      "name": "to single",
+      "from": null,
+      "to": 450,
+      "line": 29751
+    },
+    {
+      "i": 1113,
+      "name": "kick over sweep",
+      "from": 484,
+      "to": null,
+      "line": 29802
+    },
+    {
+      "i": 1115,
+      "name": "drag",
+      "from": 483,
+      "to": null,
+      "line": 29863
+    },
+    {
+      "i": 1123,
+      "name": "knee pin pass",
+      "from": null,
+      "to": 201,
+      "line": 30023
+    },
+    {
+      "i": 1124,
+      "name": "flatten",
+      "from": 487,
+      "to": null,
+      "line": 30050
+    },
+    {
+      "i": 1126,
+      "name": "flatten",
+      "from": null,
+      "to": null,
+      "line": 30108
+    },
+    {
+      "i": 1127,
+      "name": "bottom retracts arm",
+      "from": null,
+      "to": 567,
+      "line": 30118
+    },
+    {
+      "i": 1128,
+      "name": "top pummels",
+      "from": null,
+      "to": 290,
+      "line": 30137
+    },
+    {
+      "i": 1136,
+      "name": "double leg drill",
+      "from": null,
+      "to": null,
+      "line": 30369
+    },
+    {
+      "i": 1137,
+      "name": "double leg drill (part 2)",
+      "from": null,
+      "to": null,
+      "line": 30388
+    },
+    {
+      "i": 1139,
+      "name": "pick up",
+      "from": 489,
+      "to": null,
+      "line": 30437
+    },
+    {
+      "i": 1140,
+      "name": "land",
+      "from": 490,
+      "to": null,
+      "line": 30447
+    },
+    {
+      "i": 1143,
+      "name": "...",
+      "from": null,
+      "to": 490,
+      "line": 30496
+    },
+    {
+      "i": 1145,
+      "name": "bottom turns in",
+      "from": null,
+      "to": 63,
+      "line": 30520
+    },
+    {
+      "i": 1146,
+      "name": "bottom turns away",
+      "from": null,
+      "to": 125,
+      "line": 30538
+    },
+    {
+      "i": 1148,
+      "name": "stuff",
+      "from": 578,
+      "to": null,
+      "line": 30572
+    },
+    {
+      "i": 1149,
+      "name": "pull to side",
+      "from": 54,
+      "to": null,
+      "line": 30590
+    },
+    {
+      "i": 1151,
+      "name": "stand up",
+      "from": null,
+      "to": 583,
+      "line": 30636
+    },
+    {
+      "i": 1152,
+      "name": "turn the corner",
+      "from": null,
+      "to": null,
+      "line": 30649
+    },
+    {
+      "i": 1153,
+      "name": "arm pulled out",
+      "from": null,
+      "to": 489,
+      "line": 30659
+    },
+    {
+      "i": 1157,
+      "name": "bottom keeps neck frame",
+      "from": null,
+      "to": 0,
+      "line": 30729
+    },
+    {
+      "i": 1158,
+      "name": "bottom wants underhook",
+      "from": null,
+      "to": 302,
+      "line": 30743
+    },
+    {
+      "i": 1165,
+      "name": "frame",
+      "from": 267,
+      "to": null,
+      "line": 30926
+    },
+    {
+      "i": 1166,
+      "name": "bridge",
+      "from": null,
+      "to": 493,
+      "line": 30942
+    },
+    {
+      "i": 1177,
+      "name": "tripod",
+      "from": 236,
+      "to": null,
+      "line": 31263
+    },
+    {
+      "i": 1178,
+      "name": "to leg drag",
+      "from": null,
+      "to": 316,
+      "line": 31277
+    },
+    {
+      "i": 1179,
+      "name": "tripod",
+      "from": 63,
+      "to": null,
+      "line": 31307
+    },
+    {
+      "i": 1184,
+      "name": "top blocks with elbow",
+      "from": 10,
+      "to": null,
+      "line": 31410
+    },
+    {
+      "i": 1185,
+      "name": "kimura",
+      "from": null,
+      "to": 499,
+      "line": 31425
+    },
+    {
+      "i": 1193,
+      "name": "polish throw",
+      "from": 54,
+      "to": null,
+      "line": 31710
+    },
+    {
+      "i": 1194,
+      "name": "throw",
+      "from": null,
+      "to": null,
+      "line": 31725
+    },
+    {
+      "i": 1195,
+      "name": "...",
+      "from": 78,
+      "to": null,
+      "line": 31736
+    },
+    {
+      "i": 1196,
+      "name": "polish throw",
+      "from": 92,
+      "to": null,
+      "line": 31749
+    },
+    {
+      "i": 1199,
+      "name": "top whizzers and frames",
+      "from": 487,
+      "to": null,
+      "line": 31859
+    },
+    {
+      "i": 1200,
+      "name": "knee slice",
+      "from": null,
+      "to": 56,
+      "line": 31879
+    },
+    {
+      "i": 1201,
+      "name": "...",
+      "from": 460,
+      "to": null,
+      "line": 31907
+    },
+    {
+      "i": 1205,
+      "name": "tap",
+      "from": null,
+      "to": 401,
+      "line": 32058
+    },
+    {
+      "i": 1245,
+      "name": "...",
+      "from": 427,
+      "to": null,
+      "line": 33184
+    },
+    {
+      "i": 1246,
+      "name": "inside trip",
+      "from": 54,
+      "to": null,
+      "line": 33206
+    },
+    {
+      "i": 1249,
+      "name": "top grabs neck",
+      "from": null,
+      "to": null,
+      "line": 33311
+    },
+    {
+      "i": 1250,
+      "name": "darce",
+      "from": null,
+      "to": 303,
+      "line": 33334
+    },
+    {
+      "i": 1256,
+      "name": "clear neck",
+      "from": 112,
+      "to": null,
+      "line": 33457
+    },
+    {
+      "i": 1257,
+      "name": "top postures up",
+      "from": null,
+      "to": 95,
+      "line": 33479
+    },
+    {
+      "i": 1258,
+      "name": "kung fu move",
+      "from": null,
+      "to": 104,
+      "line": 33493
+    },
+    {
+      "i": 1261,
+      "name": "mount low",
+      "from": null,
+      "to": 538,
+      "line": 33565
+    },
+    {
+      "i": 1266,
+      "name": "pin legs",
+      "from": 185,
+      "to": null,
+      "line": 33697
+    },
+    {
+      "i": 1267,
+      "name": "smash legs",
+      "from": null,
+      "to": 519,
+      "line": 33716
+    },
+    {
+      "i": 1268,
+      "name": "break open",
+      "from": 265,
+      "to": null,
+      "line": 33735
+    },
+    {
+      "i": 1269,
+      "name": "move closer",
+      "from": null,
+      "to": 7,
+      "line": 33750
+    },
+    {
+      "i": 1270,
+      "name": "to double under pass",
+      "from": null,
+      "to": 60,
+      "line": 33760
+    },
+    {
+      "i": 1274,
+      "name": "shoulder roll",
+      "from": null,
+      "to": 421,
+      "line": 33849
+    },
+    {
+      "i": 1275,
+      "name": "...",
+      "from": 530,
+      "to": null,
+      "line": 33885
+    },
+    {
+      "i": 1278,
+      "name": "square up",
+      "from": 516,
+      "to": null,
+      "line": 33938
+    },
+    {
+      "i": 1279,
+      "name": "shoot for single leg",
+      "from": null,
+      "to": 453,
+      "line": 33960
+    },
+    {
+      "i": 1280,
+      "name": "...",
+      "from": 474,
+      "to": null,
+      "line": 33991
+    },
+    {
+      "i": 1286,
+      "name": "move behind",
+      "from": null,
+      "to": 125,
+      "line": 34170
+    },
+    {
+      "i": 1287,
+      "name": "smash legs",
+      "from": null,
+      "to": 518,
+      "line": 34189
+    },
+    {
+      "i": 1288,
+      "name": "bottom pushes head",
+      "from": 277,
+      "to": null,
+      "line": 34199
+    },
+    {
+      "i": 1290,
+      "name": "top grabs legs",
+      "from": null,
+      "to": 588,
+      "line": 34241
+    },
+    {
+      "i": 1291,
+      "name": "...",
+      "from": null,
+      "to": 161,
+      "line": 34276
+    },
+    {
+      "i": 1295,
+      "name": "sprawl",
+      "from": 521,
+      "to": null,
+      "line": 34379
+    },
+    {
+      "i": 1296,
+      "name": "triangle",
+      "from": null,
+      "to": null,
+      "line": 34394
+    },
+    {
+      "i": 1299,
+      "name": "drag past",
+      "from": 93,
+      "to": null,
+      "line": 34459
+    },
+    {
+      "i": 1300,
+      "name": "take back",
+      "from": null,
+      "to": null,
+      "line": 34495
+    },
+    {
+      "i": 1301,
+      "name": "posture up",
+      "from": null,
+      "to": 539,
+      "line": 34505
+    },
+    {
+      "i": 1304,
+      "name": "block first hook",
+      "from": null,
+      "to": null,
+      "line": 34618
+    },
+    {
+      "i": 1305,
+      "name": "neck frame defense",
+      "from": 93,
+      "to": null,
+      "line": 34629
+    },
+    {
+      "i": 1310,
+      "name": "jump guard",
+      "from": 93,
+      "to": null,
+      "line": 34732
+    },
+    {
+      "i": 1317,
+      "name": "pin knee",
+      "from": null,
+      "to": 593,
+      "line": 34946
+    },
+    {
+      "i": 1325,
+      "name": "monoplata",
+      "from": null,
+      "to": 531,
+      "line": 35230
+    },
+    {
+      "i": 1326,
+      "name": "bottom rolls away",
+      "from": 542,
+      "to": null,
+      "line": 35254
+    },
+    {
+      "i": 1334,
+      "name": "slide",
+      "from": null,
+      "to": 313,
+      "line": 35462
+    },
+    {
+      "i": 1340,
+      "name": "...",
+      "from": 545,
+      "to": null,
+      "line": 35624
+    },
+    {
+      "i": 1343,
+      "name": "free leg",
+      "from": 547,
+      "to": null,
+      "line": 35693
+    },
+    {
+      "i": 1344,
+      "name": "anaconda",
+      "from": null,
+      "to": null,
+      "line": 35708
+    },
+    {
+      "i": 1345,
+      "name": "post foot",
+      "from": null,
+      "to": null,
+      "line": 35719
+    },
+    {
+      "i": 1346,
+      "name": "retract arms",
+      "from": null,
+      "to": 152,
+      "line": 35730
+    },
+    {
+      "i": 1347,
+      "name": "roll",
+      "from": null,
+      "to": 84,
+      "line": 35744
+    },
+    {
+      "i": 1349,
+      "name": "knee push sweep",
+      "from": 548,
+      "to": null,
+      "line": 35767
+    },
+    {
+      "i": 1366,
+      "name": "drag down",
+      "from": 535,
+      "to": null,
+      "line": 36171
+    },
+    {
+      "i": 1367,
+      "name": "insert hook",
+      "from": null,
+      "to": 461,
+      "line": 36201
+    },
+    {
+      "i": 1368,
+      "name": "to single",
+      "from": null,
+      "to": 288,
+      "line": 36232
+    },
+    {
+      "i": 1369,
+      "name": "sprawl and circle to back",
+      "from": null,
+      "to": 167,
+      "line": 36250
+    },
+    {
+      "i": 1370,
+      "name": "sprawl and circle",
+      "from": null,
+      "to": null,
+      "line": 36269
+    },
+    {
+      "i": 1372,
+      "name": "bottom rolls away",
+      "from": null,
+      "to": 237,
+      "line": 36324
+    },
+    {
+      "i": 1373,
+      "name": "bottom rolls away",
+      "from": null,
+      "to": 506,
+      "line": 36347
+    },
+    {
+      "i": 1379,
+      "name": "bridge for underhook",
+      "from": 556,
+      "to": null,
+      "line": 36511
+    },
+    {
+      "i": 1380,
+      "name": "turn the corner",
+      "from": null,
+      "to": null,
+      "line": 36527
+    },
+    {
+      "i": 1381,
+      "name": "hip throw",
+      "from": null,
+      "to": 268,
+      "line": 36545
+    },
+    {
+      "i": 1392,
+      "name": "take back",
+      "from": null,
+      "to": null,
+      "line": 36803
+    },
+    {
+      "i": 1393,
+      "name": "...",
+      "from": null,
+      "to": 162,
+      "line": 36834
+    },
+    {
+      "i": 1395,
+      "name": "trip",
+      "from": 561,
+      "to": null,
+      "line": 36863
+    },
+    {
+      "i": 1396,
+      "name": "...",
+      "from": null,
+      "to": null,
+      "line": 36911
+    },
+    {
+      "i": 1397,
+      "name": "pummel arm inside",
+      "from": null,
+      "to": null,
+      "line": 36928
+    },
+    {
+      "i": 1398,
+      "name": "pummel knee inside",
+      "from": null,
+      "to": null,
+      "line": 36955
+    },
+    {
+      "i": 1399,
+      "name": "pummel other knee inside",
+      "from": null,
+      "to": null,
+      "line": 36970
+    },
+    {
+      "i": 1400,
+      "name": "grab shoulder",
+      "from": null,
+      "to": 592,
+      "line": 36985
+    },
+    {
+      "i": 1402,
+      "name": "pull hips in",
+      "from": null,
+      "to": 576,
+      "line": 37031
+    },
+    {
+      "i": 1403,
+      "name": "pass",
+      "from": 576,
+      "to": null,
+      "line": 37050
+    },
+    {
+      "i": 1406,
+      "name": "grab leg",
+      "from": null,
+      "to": null,
+      "line": 37119
+    },
+    {
+      "i": 1408,
+      "name": "stand up",
+      "from": 564,
+      "to": null,
+      "line": 37154
+    },
+    {
+      "i": 1409,
+      "name": "takedown",
+      "from": null,
+      "to": 437,
+      "line": 37170
+    },
+    {
+      "i": 1410,
+      "name": "push head",
+      "from": null,
+      "to": null,
+      "line": 37201
+    },
+    {
+      "i": 1411,
+      "name": "overhook leg, head pushed",
+      "from": null,
+      "to": null,
+      "line": 37215
+    },
+    {
+      "i": 1412,
+      "name": "underhook leg",
+      "from": null,
+      "to": null,
+      "line": 37238
+    },
+    {
+      "i": 1413,
+      "name": "pull in",
+      "from": null,
+      "to": null,
+      "line": 37252
+    },
+    {
+      "i": 1421,
+      "name": "...",
+      "from": 450,
+      "to": null,
+      "line": 37448
+    },
+    {
+      "i": 1422,
+      "name": "wip",
+      "from": 565,
+      "to": null,
+      "line": 37466
+    },
+    {
+      "i": 1425,
+      "name": "...",
+      "from": null,
+      "to": 447,
+      "line": 37576
+    },
+    {
+      "i": 1426,
+      "name": "finish",
+      "from": null,
+      "to": 302,
+      "line": 37585
+    },
+    {
+      "i": 1427,
+      "name": "fireman's carry",
+      "from": 566,
+      "to": null,
+      "line": 37632
+    },
+    {
+      "i": 1436,
+      "name": "...",
+      "from": null,
+      "to": 184,
+      "line": 37776
+    },
+    {
+      "i": 1442,
+      "name": "dlr sweep",
+      "from": 21,
+      "to": null,
+      "line": 37897
+    },
+    {
+      "i": 1443,
+      "name": "...",
+      "from": null,
+      "to": 217,
+      "line": 37939
+    },
+    {
+      "i": 1448,
+      "name": "hop and turn",
+      "from": 588,
+      "to": null,
+      "line": 38034
+    },
+    {
+      "i": 1449,
+      "name": "hop",
+      "from": null,
+      "to": null,
+      "line": 38058
+    },
+    {
+      "i": 1450,
+      "name": "hop",
+      "from": null,
+      "to": null,
+      "line": 38081
+    },
+    {
+      "i": 1451,
+      "name": "settle",
+      "from": null,
+      "to": 0,
+      "line": 38112
+    },
+    {
+      "i": 1452,
+      "name": "...",
+      "from": 63,
+      "to": null,
+      "line": 38131
+    },
+    {
+      "i": 1453,
+      "name": "drive down",
+      "from": null,
+      "to": 65,
+      "line": 38144
+    },
+    {
+      "i": 1454,
+      "name": "ankle pick",
+      "from": null,
+      "to": null,
+      "line": 38168
+    },
+    {
+      "i": 1459,
+      "name": "arm drag to half guard",
+      "from": 278,
+      "to": null,
+      "line": 38290
+    },
+    {
+      "i": 1460,
+      "name": "rear naked",
+      "from": null,
+      "to": null,
+      "line": 38325
+    },
+    {
+      "i": 1461,
+      "name": "go deep",
+      "from": 549,
+      "to": null,
+      "line": 38368
+    },
+    {
+      "i": 1467,
+      "name": "control leg and hip",
+      "from": null,
+      "to": 480,
+      "line": 38511
+    },
+    {
+      "i": 1470,
+      "name": "sweep",
+      "from": 596,
+      "to": null,
+      "line": 38579
+    },
+    {
+      "i": 1473,
+      "name": "wrist control to double",
+      "from": null,
+      "to": 96,
+      "line": 38656
+    },
+    {
+      "i": 1474,
+      "name": "backdoor",
+      "from": null,
+      "to": 63,
+      "line": 38669
+    },
+    {
+      "i": 1481,
+      "name": "...",
+      "from": 61,
+      "to": null,
+      "line": 38973
+    },
+    {
+      "i": 1482,
+      "name": "...",
+      "from": null,
+      "to": 536,
+      "line": 39014
+    }
+  ],
+  "emptyPoses": [],
+  "selfLoops": 1,
+  "dupPositionNames": [
+    {
+      "name": "spiderweb w/o leg over head",
+      "ids": [
+        249,
+        477
+      ]
+    }
+  ],
+  "dupPositionPoses": [],
+  "dupTransitions": [],
+  "dupTransitionSameEndsAndName": 4,
+  "dupLines": 0,
+  "orphanPositions": [
+    {
+      "i": 111,
+      "name": "kung fu move w/ leg trapped"
+    },
+    {
+      "i": 250,
+      "name": "standing vs darce"
+    },
+    {
+      "i": 292,
+      "name": "completed o-soto-gari"
+    },
+    {
+      "i": 306,
+      "name": "butterflies engaged w/ over/under body lock"
+    },
+    {
+      "i": 546,
+      "name": "full domination top lock half"
+    }
+  ],
+  "kinds": {
+    "neckCrank": 2,
+    "kneeTwist": 12,
+    "choke": 85,
+    "elbow": 9,
+    "shoulder": 65,
+    "knee": 7
+  },
+  "kindSamples": {
+    "neckCrank": [
+      {
+        "i": 13,
+        "name": "...",
+        "from": "judo side w/ head and near open elbow",
+        "to": "scarf hold neck crank",
+        "tags": []
+      },
+      {
+        "i": 357,
+        "name": "...",
+        "from": "dogfight w/o leg control",
+        "to": "japanese necktie w/ top leg trapped",
+        "tags": []
+      }
+    ],
+    "kneeTwist": [
+      {
+        "i": 26,
+        "name": "top goes for toes",
+        "from": "z guard vs wrist pin",
+        "to": "z guard toe hold threat",
+        "tags": []
+      },
+      {
+        "i": 28,
+        "name": "top rolls",
+        "from": "z guard toe hold threat",
+        "to": "toe hold roll",
+        "tags": []
+      },
+      {
+        "i": 29,
+        "name": "uncountered",
+        "from": "toe hold roll",
+        "to": "toe hold",
+        "tags": [
+          "toehold"
+        ]
+      },
+      {
+        "i": 116,
+        "name": "...",
+        "from": "honey hole",
+        "to": "honey hole heel hook",
+        "tags": []
+      },
+      {
+        "i": 633,
+        "name": "takedown",
+        "from": "standing vs 50/50",
+        "to": "50/50 heel hook",
+        "tags": []
+      },
+      {
+        "i": 634,
+        "name": "to 50/50",
+        "from": "ashi",
+        "to": "50/50 heel hook",
+        "tags": []
+      },
+      {
+        "i": 635,
+        "name": "to 50/50",
+        "from": "seated leg drag start",
+        "to": "50/50 heel hook",
+        "tags": []
+      },
+      {
+        "i": 964,
+        "name": "thread the needle",
+        "from": "deep half leaning forward",
+        "to": "50/50 heel hook",
+        "tags": []
+      },
+      {
+        "i": 965,
+        "name": "to 50/50",
+        "from": "wide standing x-guard",
+        "to": "50/50 heel hook",
+        "tags": []
+      },
+      {
+        "i": 1202,
+        "name": "tap",
+        "from": "toe hold",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1216,
+        "name": "tap",
+        "from": "honey hole heel hook",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1480,
+        "name": "attack leg",
+        "from": "wide upright standing x",
+        "to": "50/50 heel hook",
+        "tags": []
+      }
+    ],
+    "choke": [
+      {
+        "i": 36,
+        "name": "to side",
+        "from": "half guard arm triangle",
+        "to": "side control arm triangle",
+        "tags": []
+      },
+      {
+        "i": 50,
+        "name": "to triangle",
+        "from": "pre-web",
+        "to": null,
+        "tags": []
+      },
+      {
+        "i": 66,
+        "name": "...",
+        "from": null,
+        "to": "kneeling darce vs half guard w/ underhook",
+        "tags": []
+      },
+      {
+        "i": 67,
+        "name": "...",
+        "from": null,
+        "to": "japanese necktie",
+        "tags": [
+          "arm_choke"
+        ]
+      },
+      {
+        "i": 74,
+        "name": "switch to triangle",
+        "from": "spiderweb w/ arms locked and leg control",
+        "to": "perpendicular triangle",
+        "tags": []
+      },
+      {
+        "i": 77,
+        "name": "threaten triangle",
+        "from": "clamp guard",
+        "to": "triangle threat",
+        "tags": []
+      },
+      {
+        "i": 78,
+        "name": "lock",
+        "from": "triangle threat",
+        "to": "locked triangle",
+        "tags": []
+      },
+      {
+        "i": 79,
+        "name": "...",
+        "from": "locked triangle halfway perpendicular",
+        "to": "perpendicular triangle",
+        "tags": []
+      },
+      {
+        "i": 81,
+        "name": "switch",
+        "from": "threatened triangle w/ hands clasped",
+        "to": "perpendicular triangle",
+        "tags": []
+      },
+      {
+        "i": 82,
+        "name": "clasp hands together",
+        "from": "triangle threat",
+        "to": "threatened triangle w/ hands clasped",
+        "tags": []
+      },
+      {
+        "i": 83,
+        "name": "reverse",
+        "from": "threatened triangle w/ hands clasped",
+        "to": "reverse triangle",
+        "tags": []
+      },
+      {
+        "i": 87,
+        "name": "rotate",
+        "from": "locked triangle",
+        "to": "locked triangle halfway perpendicular",
+        "tags": []
+      },
+      {
+        "i": 88,
+        "name": "block",
+        "from": "locked triangle",
+        "to": "blocked triangle",
+        "tags": []
+      },
+      {
+        "i": 91,
+        "name": "triangle counter to arm escape",
+        "from": "halfway pendulum sweep",
+        "to": "triangle threat",
+        "tags": []
+      },
+      {
+        "i": 97,
+        "name": "...",
+        "from": "hip bump sweep w/ hand post",
+        "to": "seated full guard guillotine",
+        "tags": [
+          "arm_choke",
+          "guillotine"
+        ]
+      },
+      {
+        "i": 98,
+        "name": "pin arm",
+        "from": "seated full guard guillotine",
+        "to": "triangle threat",
+        "tags": []
+      },
+      {
+        "i": 100,
+        "name": "triangle",
+        "from": "knee on belly drape",
+        "to": "mounted triangle",
+        "tags": []
+      },
+      {
+        "i": 103,
+        "name": "triangle",
+        "from": "full guard kimura threat",
+        "to": "triangle threat",
+        "tags": []
+      },
+      {
+        "i": 113,
+        "name": "kick through triangle",
+        "from": "distance seated butterfly",
+        "to": "triangle threat",
+        "tags": []
+      },
+      {
+        "i": 115,
+        "name": "rear naked choke",
+        "from": "back w/ arm trapped",
+        "to": "rear naked choke w/ arm trapped",
+        "tags": [
+          "rear_naked_choke"
+        ]
+      },
+      {
+        "i": 119,
+        "name": "...",
+        "from": "postured up mount",
+        "to": "mounted triangle",
+        "tags": []
+      },
+      {
+        "i": 126,
+        "name": "...",
+        "from": "safe haven",
+        "to": "mounted arm triangle",
+        "tags": [
+          "arm_triangle"
+        ]
+      },
+      {
+        "i": 136,
+        "name": "top bases bottom triangles",
+        "from": "hip bump sweep w/ hand post",
+        "to": null,
+        "tags": [
+          "triangle"
+        ]
+      },
+      {
+        "i": 141,
+        "name": "slow triangle",
+        "from": "gangsta-lean",
+        "to": "mounted triangle",
+        "tags": []
+      },
+      {
+        "i": 210,
+        "name": "top isolates near arm",
+        "from": "twister side control",
+        "to": null,
+        "tags": [
+          "darce"
+        ]
+      },
+      {
+        "i": 235,
+        "name": "(un)mount",
+        "from": "side control arm triangle",
+        "to": "mounted arm triangle",
+        "tags": []
+      },
+      {
+        "i": 236,
+        "name": "bottom rolls onto back",
+        "from": "near side side control kimura",
+        "to": "side control arm triangle",
+        "tags": [
+          "arm_triangle"
+        ]
+      },
+      {
+        "i": 277,
+        "name": "triangle",
+        "from": "new jersey w/ meat hook",
+        "to": "locked triangle halfway perpendicular",
+        "tags": [
+          "triangle",
+          "wrist_control"
+        ]
+      },
+      {
+        "i": 318,
+        "name": "triangle",
+        "from": "top attempting mount from side w/ open elbow",
+        "to": "triangle threat",
+        "tags": []
+      },
+      {
+        "i": 319,
+        "name": "triangle",
+        "from": "sprawl vs turtle w/ single",
+        "to": "triangle threat",
+        "tags": []
+      },
+      {
+        "i": 358,
+        "name": "arm-in guillotine",
+        "from": "dogfight w/o leg control",
+        "to": "arm-in guillotine",
+        "tags": [
+          "guillotine"
+        ]
+      },
+      {
+        "i": 412,
+        "name": "finish",
+        "from": "arm-in guillotine",
+        "to": null,
+        "tags": []
+      },
+      {
+        "i": 415,
+        "name": "guillotine",
+        "from": "coming up on distant single",
+        "to": "bottom coming up into guillotine",
+        "tags": [
+          "guillotine"
+        ]
+      },
+      {
+        "i": 416,
+        "name": "arm-in",
+        "from": "bottom coming up into guillotine",
+        "to": "arm-in guillotine",
+        "tags": []
+      },
+      {
+        "i": 417,
+        "name": "arm-out",
+        "from": "bottom coming up into guillotine",
+        "to": "arm-out guillotine",
+        "tags": []
+      },
+      {
+        "i": 431,
+        "name": "tap-through triangle",
+        "from": "angled out full guard",
+        "to": "triangle threat",
+        "tags": [
+          "triangle"
+        ]
+      },
+      {
+        "i": 536,
+        "name": "bottom blocks knee, top takes underhook",
+        "from": null,
+        "to": "side control arm triangle",
+        "tags": []
+      },
+      {
+        "i": 546,
+        "name": "roll under",
+        "from": "turtle vs darce",
+        "to": "north/south darce",
+        "tags": [
+          "darce"
+        ]
+      },
+      {
+        "i": 547,
+        "name": "bottom gets to knees",
+        "from": "side control darce",
+        "to": "turtle vs darce",
+        "tags": []
+      },
+      {
+        "i": 549,
+        "name": "far arm brabo",
+        "from": "forward leaning leg drag vs t-rex",
+        "to": "side control darce",
+        "tags": []
+      },
+      {
+        "i": 579,
+        "name": "darce",
+        "from": "electric cradle w/ open elbow",
+        "to": "north/south darce",
+        "tags": [
+          "darce"
+        ]
+      },
+      {
+        "i": 580,
+        "name": "to side",
+        "from": "north/south darce",
+        "to": "side control darce",
+        "tags": [
+          "darce"
+        ]
+      },
+      {
+        "i": 636,
+        "name": "trap arm and choke",
+        "from": "seated back w/ seatbelt",
+        "to": "seated rnc w/ trapped arm",
+        "tags": [
+          "rear_naked_choke"
+        ]
+      },
+      {
+        "i": 641,
+        "name": "to triangle",
+        "from": "blocked butterfly overhook sweep",
+        "to": "clamp guard",
+        "tags": []
+      },
+      {
+        "i": 643,
+        "name": "to triangle",
+        "from": "seated butterfly w/ reverse 2-on-1",
+        "to": "kneeling vs seated open guard w/ 2-on-1",
+        "tags": []
+      },
+      {
+        "i": 644,
+        "name": "to triangle",
+        "from": "kneeling vs seated open guard w/ 2-on-1",
+        "to": "triangle threat",
+        "tags": []
+      },
+      {
+        "i": 679,
+        "name": "bottom takes arm triangle",
+        "from": "top turning to twister pass",
+        "to": "bottom arm triangle w/ lockdown",
+        "tags": []
+      },
+      {
+        "i": 696,
+        "name": "arm triangle",
+        "from": "mount w/ head&armpit",
+        "to": "mounted arm triangle",
+        "tags": []
+      },
+      {
+        "i": 771,
+        "name": "bottom turns in",
+        "from": "twister side w/ bottom underhook",
+        "to": "side control w/ vice grip vs underhook",
+        "tags": []
+      },
+      {
+        "i": 772,
+        "name": "top drops to side",
+        "from": "side control w/ vice grip vs underhook",
+        "to": "turtle vs darce",
+        "tags": []
+      },
+      {
+        "i": 775,
+        "name": "drop to side",
+        "from": "turtle w/ open elbow vs vice",
+        "to": "turtle vs darce",
+        "tags": []
+      },
+      {
+        "i": 776,
+        "name": "bottom turns in",
+        "from": "judo side w/ whizzer vs shitty underhook",
+        "to": "side control w/ vice grip vs underhook",
+        "tags": []
+      },
+      {
+        "i": 777,
+        "name": "bottom turns in, top vice grips",
+        "from": "bottom starting to turn in",
+        "to": "side control w/ vice grip vs underhook",
+        "tags": []
+      },
+      {
+        "i": 779,
+        "name": "lock figure four",
+        "from": "turned in t-rex vs side vice",
+        "to": "side control darce",
+        "tags": []
+      },
+      {
+        "i": 781,
+        "name": "darce",
+        "from": "butterfly 2-on-1",
+        "to": "side control darce",
+        "tags": []
+      },
+      {
+        "i": 782,
+        "name": "arm triangle",
+        "from": "strike threat from mount",
+        "to": "mounted arm triangle",
+        "tags": []
+      },
+      {
+        "i": 795,
+        "name": "darce",
+        "from": "standing half guard knee slice start",
+        "to": "turtle vs darce",
+        "tags": []
+      },
+      {
+        "i": 833,
+        "name": "arm triangle",
+        "from": null,
+        "to": "side control arm triangle",
+        "tags": []
+      },
+      {
+        "i": 840,
+        "name": "guillotine",
+        "from": "distance supine butterfly",
+        "to": "butterfly guillotine",
+        "tags": []
+      },
+      {
+        "i": 849,
+        "name": "top advances",
+        "from": "blocked full guard kimura",
+        "to": "half guard arm triangle",
+        "tags": []
+      },
+      {
+        "i": 922,
+        "name": "bottom gets 2-on-1",
+        "from": "spider guard w/ shins against biceps",
+        "to": null,
+        "tags": [
+          "triangle"
+        ]
+      },
+      {
+        "i": 933,
+        "name": "triangle",
+        "from": "boston handshake",
+        "to": "boston handshake triangle",
+        "tags": []
+      },
+      {
+        "i": 934,
+        "name": "triangle",
+        "from": "boston handshake w/ grapevine",
+        "to": "boston handshake triangle",
+        "tags": []
+      },
+      {
+        "i": 935,
+        "name": "...",
+        "from": "boston handshake triangle",
+        "to": "perpendicular triangle",
+        "tags": []
+      },
+      {
+        "i": 1028,
+        "name": "roll to guard",
+        "from": "mounted triangle",
+        "to": "locked triangle",
+        "tags": []
+      },
+      {
+        "i": 1085,
+        "name": "triangle",
+        "from": null,
+        "to": "triangle threat",
+        "tags": []
+      },
+      {
+        "i": 1187,
+        "name": "lock reverse triangle",
+        "from": "crucifix w/ kimura",
+        "to": "rev. triangle crucifix + kimura",
+        "tags": []
+      },
+      {
+        "i": 1188,
+        "name": "isolate arm",
+        "from": "rev. triangle crucifix + kimura",
+        "to": "rev. mounted triangle-crucifix- kimura",
+        "tags": []
+      },
+      {
+        "i": 1189,
+        "name": "tap",
+        "from": "seated rnc w/ trapped arm",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1190,
+        "name": "tap",
+        "from": "rear naked choke w/ arm trapped",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1191,
+        "name": "tap",
+        "from": "side control darce",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1197,
+        "name": "tap",
+        "from": "side control arm triangle",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1206,
+        "name": "tap",
+        "from": "perpendicular triangle",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1215,
+        "name": "tap",
+        "from": "north/south choke",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1239,
+        "name": "guillotine",
+        "from": "homer",
+        "to": "arm-in guillotine vs single leg",
+        "tags": []
+      },
+      {
+        "i": 1240,
+        "name": "choke",
+        "from": "back on choke arm side w/ one leg trapped",
+        "to": "rnc with one hook and hip control",
+        "tags": []
+      },
+      {
+        "i": 1243,
+        "name": "choke",
+        "from": "back on choke arm side",
+        "to": "rnc on side",
+        "tags": [
+          "rear_naked_choke"
+        ]
+      },
+      {
+        "i": 1244,
+        "name": "tap",
+        "from": "rnc on side",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1250,
+        "name": "darce",
+        "from": null,
+        "to": "north/south darce",
+        "tags": [
+          "darce"
+        ]
+      },
+      {
+        "i": 1296,
+        "name": "triangle",
+        "from": null,
+        "to": null,
+        "tags": []
+      },
+      {
+        "i": 1302,
+        "name": "choke",
+        "from": "standing back mount",
+        "to": "standing rnc",
+        "tags": [
+          "rear_naked_choke"
+        ]
+      },
+      {
+        "i": 1303,
+        "name": "tap",
+        "from": "standing rnc",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1323,
+        "name": "choke",
+        "from": "flattened back mount",
+        "to": "prone rnc",
+        "tags": [
+          "rear_naked_choke"
+        ]
+      },
+      {
+        "i": 1324,
+        "name": "tap",
+        "from": "prone rnc",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1333,
+        "name": "tap",
+        "from": "rnc with one hook and hip control",
+        "to": "staredown",
+        "tags": []
+      }
+    ],
+    "elbow": [
+      {
+        "i": 92,
+        "name": "...",
+        "from": "distance closed guard",
+        "to": "arm lock",
+        "tags": [
+          "armbar"
+        ]
+      },
+      {
+        "i": 109,
+        "name": "arm bar (wip)",
+        "from": "muddy waters",
+        "to": null,
+        "tags": [
+          "armbar"
+        ]
+      },
+      {
+        "i": 225,
+        "name": "extend arm",
+        "from": "spiderweb w/ arms locked and leg control",
+        "to": "spider web w/ near arm extended but far arm free",
+        "tags": []
+      },
+      {
+        "i": 458,
+        "name": "arm bar",
+        "from": "knee on belly vs underhook",
+        "to": "arm bar w/ single leg over",
+        "tags": [
+          "armbar"
+        ]
+      },
+      {
+        "i": 857,
+        "name": "arm bar",
+        "from": "spider guard w/ wrist control",
+        "to": "arm lock",
+        "tags": [
+          "armbar"
+        ]
+      },
+      {
+        "i": 891,
+        "name": "armbar",
+        "from": "stacked double under pass",
+        "to": "arm bar w/ single leg over",
+        "tags": []
+      },
+      {
+        "i": 1207,
+        "name": "tap",
+        "from": "arm bar w/ single leg over",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1211,
+        "name": "tap",
+        "from": "spider web w/ near arm extended but far arm free",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1387,
+        "name": "arm bar",
+        "from": "throw finish",
+        "to": "arm bar w/ single leg over",
+        "tags": []
+      }
+    ],
+    "shoulder": [
+      {
+        "i": 101,
+        "name": "top posts, bottom kimuras",
+        "from": "hip bump sweep w/ hand post",
+        "to": "full guard kimura threat",
+        "tags": []
+      },
+      {
+        "i": 102,
+        "name": "finish",
+        "from": "full guard kimura threat",
+        "to": "full guard kimura",
+        "tags": []
+      },
+      {
+        "i": 237,
+        "name": "...",
+        "from": "north/south kimura",
+        "to": "near side side control kimura",
+        "tags": []
+      },
+      {
+        "i": 238,
+        "name": "step over",
+        "from": "far side side control kimura",
+        "to": "perfect kimura",
+        "tags": [
+          "kimura"
+        ]
+      },
+      {
+        "i": 275,
+        "name": "kung fu move",
+        "from": "neck cleared in new jersey",
+        "to": "omoplata on side",
+        "tags": []
+      },
+      {
+        "i": 281,
+        "name": "kung fu move",
+        "from": "new jersey w/ meat hook",
+        "to": "omoplata on side",
+        "tags": [
+          "omoplata",
+          "rubber_guard"
+        ]
+      },
+      {
+        "i": 285,
+        "name": "omoplata",
+        "from": "top shooting for underhooks in butterfly",
+        "to": "omoplata on side",
+        "tags": [
+          "omoplata"
+        ]
+      },
+      {
+        "i": 288,
+        "name": "bottom leg freed",
+        "from": "omoplata on side",
+        "to": "omoplata w/ bottom leg free",
+        "tags": [
+          "omoplata"
+        ]
+      },
+      {
+        "i": 295,
+        "name": "kung fu move",
+        "from": "invisible collar",
+        "to": "omoplata w/ bottom leg free",
+        "tags": [
+          "omoplata"
+        ]
+      },
+      {
+        "i": 296,
+        "name": "top postures up",
+        "from": "parallel jiu-claw",
+        "to": "omoplata posturing up",
+        "tags": []
+      },
+      {
+        "i": 297,
+        "name": "bottom sits up",
+        "from": "omoplata w/ bottom leg free",
+        "to": "basic omoplata finish",
+        "tags": []
+      },
+      {
+        "i": 298,
+        "name": "bottom sits up",
+        "from": "parallel jiu-claw",
+        "to": "basic omoplata finish",
+        "tags": []
+      },
+      {
+        "i": 301,
+        "name": "omoplata",
+        "from": "spider guard w/ shins against biceps",
+        "to": "omoplata on side",
+        "tags": [
+          "omoplata"
+        ]
+      },
+      {
+        "i": 302,
+        "name": "omoplata",
+        "from": "distance closed guard",
+        "to": "omoplata on side",
+        "tags": [
+          "omoplata"
+        ]
+      },
+      {
+        "i": 303,
+        "name": "bottom goes parallel",
+        "from": "omoplata w/ bottom leg free",
+        "to": "parallel jiu-claw",
+        "tags": []
+      },
+      {
+        "i": 304,
+        "name": "omoplata",
+        "from": "threatened triangle w/ hands clasped",
+        "to": "omoplata w/ bottom leg free",
+        "tags": [
+          "omoplata"
+        ]
+      },
+      {
+        "i": 305,
+        "name": "elbow remains trapped",
+        "from": "omoplata escape roll",
+        "to": "flipped omoplata",
+        "tags": [
+          "omoplata"
+        ]
+      },
+      {
+        "i": 379,
+        "name": "break grip",
+        "from": "north/south kimura",
+        "to": "perfect kimura",
+        "tags": []
+      },
+      {
+        "i": 427,
+        "name": "omoplata",
+        "from": "angled out full guard",
+        "to": "omoplata on side",
+        "tags": []
+      },
+      {
+        "i": 428,
+        "name": "tap",
+        "from": "basic omoplata finish",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 432,
+        "name": "kimura",
+        "from": "reverse triangle",
+        "to": null,
+        "tags": []
+      },
+      {
+        "i": 464,
+        "name": "top postures up",
+        "from": "omoplata posturing up",
+        "to": "postured up omoplata",
+        "tags": []
+      },
+      {
+        "i": 545,
+        "name": "top blocks",
+        "from": "full guard kimura threat",
+        "to": "blocked full guard kimura",
+        "tags": []
+      },
+      {
+        "i": 701,
+        "name": "roll forward",
+        "from": "flipped omoplata",
+        "to": "omoplata w/ bottom leg free",
+        "tags": []
+      },
+      {
+        "i": 702,
+        "name": "roll sideways",
+        "from": "flipped omoplata",
+        "to": "parallel jiu-claw",
+        "tags": []
+      },
+      {
+        "i": 703,
+        "name": "to omoplata",
+        "from": "arm-in guillotine",
+        "to": "omoplata on side",
+        "tags": []
+      },
+      {
+        "i": 704,
+        "name": "to mono",
+        "from": "flipped omoplata",
+        "to": "monoplata",
+        "tags": [
+          "monoplata"
+        ]
+      },
+      {
+        "i": 705,
+        "name": "top locks hands",
+        "from": "parallel jiu-claw",
+        "to": "parallel jiu-claw vs locked hands",
+        "tags": []
+      },
+      {
+        "i": 706,
+        "name": "to mono",
+        "from": "parallel jiu-claw vs locked hands",
+        "to": "monoplata",
+        "tags": [
+          "monoplata"
+        ]
+      },
+      {
+        "i": 707,
+        "name": "to mono",
+        "from": "omoplata dig under escape",
+        "to": "monoplata",
+        "tags": [
+          "monoplata"
+        ]
+      },
+      {
+        "i": 708,
+        "name": "to mono",
+        "from": "omoplata on side",
+        "to": "monoplata w/ leg trapped",
+        "tags": [
+          "monoplata"
+        ]
+      },
+      {
+        "i": 770,
+        "name": "kimura",
+        "from": "twister side w/ bottom underhook",
+        "to": "far side side control kimura",
+        "tags": [
+          "kimura"
+        ]
+      },
+      {
+        "i": 813,
+        "name": "to/from kimura",
+        "from": "inserting first hook from side",
+        "to": "near side side control kimura",
+        "tags": []
+      },
+      {
+        "i": 814,
+        "name": "...",
+        "from": "far side side control kimura",
+        "to": "north/south kimura",
+        "tags": []
+      },
+      {
+        "i": 851,
+        "name": "top hides arm",
+        "from": "sit up guard",
+        "to": "blocked full guard kimura",
+        "tags": []
+      },
+      {
+        "i": 852,
+        "name": "top body-locks",
+        "from": "sit up guard",
+        "to": "full guard kimura vs body-lock",
+        "tags": []
+      },
+      {
+        "i": 854,
+        "name": "kimura",
+        "from": "sit up guard",
+        "to": "full guard kimura threat",
+        "tags": []
+      },
+      {
+        "i": 906,
+        "name": "omoplata",
+        "from": "countering upa side control escape",
+        "to": null,
+        "tags": []
+      },
+      {
+        "i": 907,
+        "name": "bottom gets to knees",
+        "from": "countering upa side control escape",
+        "to": "omoplata on side",
+        "tags": []
+      },
+      {
+        "i": 908,
+        "name": "bottom gets to knees",
+        "from": "omoplata w/ far arm vs seated",
+        "to": "basic omoplata finish",
+        "tags": []
+      },
+      {
+        "i": 1024,
+        "name": "figure four",
+        "from": "top gogo",
+        "to": "angled monoplata",
+        "tags": []
+      },
+      {
+        "i": 1025,
+        "name": "top gets foot under armpit",
+        "from": "angled monoplata",
+        "to": "mono w/ figure four and foot-in-armpit",
+        "tags": []
+      },
+      {
+        "i": 1026,
+        "name": "...",
+        "from": "angled monoplata",
+        "to": "monoplata",
+        "tags": []
+      },
+      {
+        "i": 1132,
+        "name": "get double wrist lock",
+        "from": "standing behind w/ body lock, grip fighting",
+        "to": "standing body lock vs kimura",
+        "tags": []
+      },
+      {
+        "i": 1154,
+        "name": "kimura",
+        "from": "standing single w/ head outside",
+        "to": "single leg vs kimura",
+        "tags": []
+      },
+      {
+        "i": 1155,
+        "name": "throw",
+        "from": "single leg vs kimura",
+        "to": "kimura throw/sweep",
+        "tags": [
+          "sacrifice_throw",
+          "kimura",
+          "throw",
+          "sutemi_waza"
+        ]
+      },
+      {
+        "i": 1172,
+        "name": "bottom gets and uses two-on-one to get kimura",
+        "from": "parallel turtle w/ seatbelt",
+        "to": "kneeling body lock vs kimura",
+        "tags": [
+          "kimura"
+        ]
+      },
+      {
+        "i": 1173,
+        "name": "stand up",
+        "from": "kneeling body lock vs kimura",
+        "to": "standing body lock vs kimura",
+        "tags": [
+          "kimura",
+          "stand_up"
+        ]
+      },
+      {
+        "i": 1174,
+        "name": "hip heist and force roll",
+        "from": "kneeling body lock vs kimura",
+        "to": "parallel kimura roll",
+        "tags": [
+          "hip_heist"
+        ]
+      },
+      {
+        "i": 1175,
+        "name": "to side control",
+        "from": "parallel kimura roll",
+        "to": "entering side control w/ kimura",
+        "tags": []
+      },
+      {
+        "i": 1176,
+        "name": "shoulder roll",
+        "from": "kneeling body lock vs kimura",
+        "to": "far side side control kimura",
+        "tags": [
+          "shoulder_roll"
+        ]
+      },
+      {
+        "i": 1180,
+        "name": "stabilize",
+        "from": "entering side control w/ kimura",
+        "to": "far side side control kimura",
+        "tags": [
+          "kimura"
+        ]
+      },
+      {
+        "i": 1181,
+        "name": "continue roll",
+        "from": "kimura throw/sweep",
+        "to": "entering side control w/ kimura",
+        "tags": [
+          "kimura"
+        ]
+      },
+      {
+        "i": 1182,
+        "name": "...",
+        "from": "standing body lock vs kimura",
+        "to": "kimura throw/sweep",
+        "tags": [
+          "kimura"
+        ]
+      },
+      {
+        "i": 1185,
+        "name": "kimura",
+        "from": null,
+        "to": "half guard kimura",
+        "tags": [
+          "kimura"
+        ]
+      },
+      {
+        "i": 1186,
+        "name": "kimura",
+        "from": "crucifix",
+        "to": "crucifix w/ kimura",
+        "tags": [
+          "kimura"
+        ]
+      },
+      {
+        "i": 1192,
+        "name": "tap",
+        "from": "perfect kimura",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1203,
+        "name": "tap",
+        "from": "full guard kimura",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1258,
+        "name": "kung fu move",
+        "from": null,
+        "to": "omoplata on side",
+        "tags": []
+      },
+      {
+        "i": 1274,
+        "name": "shoulder roll",
+        "from": null,
+        "to": "omoplata w/ far arm vs seated",
+        "tags": [
+          "shoulder_roll"
+        ]
+      },
+      {
+        "i": 1294,
+        "name": "kimura",
+        "from": "tornado guard",
+        "to": "north/south kimura",
+        "tags": []
+      },
+      {
+        "i": 1314,
+        "name": "sit to mono",
+        "from": "3/4 mount with isolated arm",
+        "to": "monoplata w/ leg trapped",
+        "tags": []
+      },
+      {
+        "i": 1316,
+        "name": "tap",
+        "from": "monoplata w/ leg trapped",
+        "to": "staredown",
+        "tags": []
+      },
+      {
+        "i": 1325,
+        "name": "monoplata",
+        "from": null,
+        "to": "angled monoplata",
+        "tags": []
+      },
+      {
+        "i": 1329,
+        "name": "post leg",
+        "from": "parallel turtle",
+        "to": "kneeling body lock vs kimura",
+        "tags": []
+      }
+    ],
+    "knee": [
+      {
+        "i": 230,
+        "name": "supine knee bar",
+        "from": "deep half back roll",
+        "to": "knee bar",
+        "tags": [
+          "knee_bar",
+          "bottom_supine"
+        ]
+      },
+      {
+        "i": 421,
+        "name": "knee bar",
+        "from": "reverse knee on belly",
+        "to": "knee bar",
+        "tags": [
+          "knee_bar"
+        ]
+      },
+      {
+        "i": 860,
+        "name": "knee bar",
+        "from": "recovered half",
+        "to": "knee bar from half guard",
+        "tags": []
+      },
+      {
+        "i": 883,
+        "name": "extend leg",
+        "from": "knee bar from half guard",
+        "to": "knee bar",
+        "tags": []
+      },
+      {
+        "i": 884,
+        "name": "block",
+        "from": "knee bar from half guard",
+        "to": "blocked knee bar",
+        "tags": []
+      },
+      {
+        "i": 943,
+        "name": "to knee bar",
+        "from": "completed imanari roll",
+        "to": "knee bar",
+        "tags": []
+      },
+      {
+        "i": 1204,
+        "name": "tap",
+        "from": "knee bar",
+        "to": "staredown",
+        "tags": []
+      }
+    ]
+  },
+  "kindSuspicious": [
+    {
+      "kind": "choke",
+      "i": 771,
+      "name": "bottom turns in",
+      "from": "twister side w/ bottom underhook",
+      "to": "side control w/ vice grip vs underhook",
+      "tags": []
+    },
+    {
+      "kind": "choke",
+      "i": 776,
+      "name": "bottom turns in",
+      "from": "judo side w/ whizzer vs shitty underhook",
+      "to": "side control w/ vice grip vs underhook",
+      "tags": []
+    },
+    {
+      "kind": "choke",
+      "i": 777,
+      "name": "bottom turns in, top vice grips",
+      "from": "bottom starting to turn in",
+      "to": "side control w/ vice grip vs underhook",
+      "tags": []
+    },
+    {
+      "kind": "elbow",
+      "i": 225,
+      "name": "extend arm",
+      "from": "spiderweb w/ arms locked and leg control",
+      "to": "spider web w/ near arm extended but far arm free",
+      "tags": []
+    },
+    {
+      "kind": "elbow",
+      "i": 1211,
+      "name": "tap",
+      "from": "spider web w/ near arm extended but far arm free",
+      "to": "staredown",
+      "tags": []
+    },
+    {
+      "kind": "shoulder",
+      "i": 705,
+      "name": "top locks hands",
+      "from": "parallel jiu-claw",
+      "to": "parallel jiu-claw vs locked hands",
+      "tags": []
+    },
+    {
+      "kind": "shoulder",
+      "i": 706,
+      "name": "to mono",
+      "from": "parallel jiu-claw vs locked hands",
+      "to": "monoplata",
+      "tags": [
+        "monoplata"
+      ]
+    },
+    {
+      "kind": "shoulder",
+      "i": 1024,
+      "name": "figure four",
+      "from": "top gogo",
+      "to": "angled monoplata",
+      "tags": []
+    },
+    {
+      "kind": "shoulder",
+      "i": 1025,
+      "name": "top gets foot under armpit",
+      "from": "angled monoplata",
+      "to": "mono w/ figure four and foot-in-armpit",
+      "tags": []
+    },
+    {
+      "kind": "shoulder",
+      "i": 1026,
+      "name": "...",
+      "from": "angled monoplata",
+      "to": "monoplata",
+      "tags": []
+    },
+    {
+      "kind": "shoulder",
+      "i": 1314,
+      "name": "sit to mono",
+      "from": "3/4 mount with isolated arm",
+      "to": "monoplata w/ leg trapped",
+      "tags": []
+    },
+    {
+      "kind": "shoulder",
+      "i": 1316,
+      "name": "tap",
+      "from": "monoplata w/ leg trapped",
+      "to": "staredown",
+      "tags": []
+    },
+    {
+      "kind": "shoulder",
+      "i": 1325,
+      "name": "monoplata",
+      "from": null,
+      "to": "angled monoplata",
+      "tags": []
+    }
+  ],
+  "submissionsTab": [
+    {
+      "i": 102,
+      "name": "finish",
+      "kind": "shoulder"
+    },
+    {
+      "i": 412,
+      "name": "finish",
+      "kind": "choke"
+    },
+    {
+      "i": 428,
+      "name": "tap",
+      "kind": "shoulder"
+    },
+    {
+      "i": 431,
+      "name": "tap-through triangle",
+      "kind": "choke"
+    },
+    {
+      "i": 1189,
+      "name": "tap",
+      "kind": "choke"
+    },
+    {
+      "i": 1190,
+      "name": "tap",
+      "kind": "choke"
+    },
+    {
+      "i": 1191,
+      "name": "tap",
+      "kind": "choke"
+    },
+    {
+      "i": 1192,
+      "name": "tap",
+      "kind": "shoulder"
+    },
+    {
+      "i": 1197,
+      "name": "tap",
+      "kind": "choke"
+    },
+    {
+      "i": 1202,
+      "name": "tap",
+      "kind": "kneeTwist"
+    },
+    {
+      "i": 1203,
+      "name": "tap",
+      "kind": "shoulder"
+    },
+    {
+      "i": 1204,
+      "name": "tap",
+      "kind": "knee"
+    },
+    {
+      "i": 1206,
+      "name": "tap",
+      "kind": "choke"
+    },
+    {
+      "i": 1207,
+      "name": "tap",
+      "kind": "elbow"
+    },
+    {
+      "i": 1211,
+      "name": "tap",
+      "kind": "elbow"
+    },
+    {
+      "i": 1215,
+      "name": "tap",
+      "kind": "choke"
+    },
+    {
+      "i": 1216,
+      "name": "tap",
+      "kind": "kneeTwist"
+    },
+    {
+      "i": 1244,
+      "name": "tap",
+      "kind": "choke"
+    },
+    {
+      "i": 1303,
+      "name": "tap",
+      "kind": "choke"
+    },
+    {
+      "i": 1316,
+      "name": "tap",
+      "kind": "shoulder"
+    },
+    {
+      "i": 1324,
+      "name": "tap",
+      "kind": "choke"
+    },
+    {
+      "i": 1333,
+      "name": "tap",
+      "kind": "choke"
+    }
+  ],
+  "tapNamedWithoutKind": [
+    {
+      "i": 18,
+      "name": "sweep finish",
+      "from": "halfway butterfly overhook sweep"
+    },
+    {
+      "i": 90,
+      "name": "finish",
+      "from": "halfway pendulum sweep"
+    },
+    {
+      "i": 121,
+      "name": "foot-over-foot pass finish",
+      "from": "foot-over-foot pass start"
+    },
+    {
+      "i": 135,
+      "name": "sweep finish",
+      "from": "hip bump sweep w/ hand post"
+    },
+    {
+      "i": 475,
+      "name": "finish pass",
+      "from": "passing vs pimp-arm"
+    },
+    {
+      "i": 480,
+      "name": "finish pass",
+      "from": "approaching turned away t-rex"
+    },
+    {
+      "i": 482,
+      "name": "finish in quarter",
+      "from": "sliced knee"
+    },
+    {
+      "i": 531,
+      "name": "top finishes slice",
+      "from": "smashed ¼ vs whizzer"
+    },
+    {
+      "i": 649,
+      "name": "sweep finish",
+      "from": "clubbing butterfly sweep"
+    },
+    {
+      "i": 823,
+      "name": "finish pass",
+      "from": "stepping to side"
+    },
+    {
+      "i": 994,
+      "name": "finish",
+      "from": "kneeling fireman's carry"
+    },
+    {
+      "i": 1015,
+      "name": "far knee finish",
+      "from": "sweep single"
+    },
+    {
+      "i": 1065,
+      "name": "finish",
+      "from": "x-guard sweep"
+    },
+    {
+      "i": 1094,
+      "name": "finish",
+      "from": "high single w/ head on chest"
+    },
+    {
+      "i": 1198,
+      "name": "tap",
+      "from": "calf crank from truck"
+    },
+    {
+      "i": 1205,
+      "name": "tap",
+      "from": null
+    },
+    {
+      "i": 1223,
+      "name": "tap",
+      "from": "twister"
+    },
+    {
+      "i": 1319,
+      "name": "finish pass",
+      "from": "kneeling behind turned away passee"
+    },
+    {
+      "i": 1426,
+      "name": "finish",
+      "from": null
+    }
+  ],
+  "techniques": [
+    {
+      "i": 22,
+      "id": "upa-escape-mount",
+      "en": "Upa Escape (Bridge & Roll from Mount)",
+      "de": "Upa Escape (Mount)",
+      "gmName": "upa escape",
+      "from": "mount",
+      "to": "suspended butterfly",
+      "kind": null,
+      "mover": "bottom(1)",
+      "props": [
+        "bottom"
+      ],
+      "keyframes": 4,
+      "stepFrames": [
+        0,
+        2,
+        4
+      ],
+      "stepsBeyondEnd": 0,
+      "langs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "status": "entwurf",
+      "defensive": true,
+      "hasRisk": false,
+      "line": 4025
+    },
+    {
+      "i": 74,
+      "id": "triangle-choke",
+      "en": "Switch to Triangle Choke",
+      "de": "Wechsel zum Triangle Choke",
+      "gmName": "switch to triangle",
+      "from": "spiderweb w/ arms locked and leg control",
+      "to": "perpendicular triangle",
+      "kind": "choke",
+      "mover": "top(0)",
+      "props": [
+        "top"
+      ],
+      "keyframes": 6,
+      "stepFrames": [
+        0,
+        3,
+        6
+      ],
+      "stepsBeyondEnd": 0,
+      "langs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "status": "entwurf",
+      "defensive": false,
+      "hasRisk": false,
+      "line": 5244
+    },
+    {
+      "i": 89,
+      "id": "pendulum-sweep",
+      "en": "Pendulum / Flower Sweep",
+      "de": "Pendulum / Flower Sweep",
+      "gmName": "pendulum sweep start",
+      "from": "distance closed guard",
+      "to": "halfway pendulum sweep",
+      "kind": null,
+      "mover": "bottom(1)",
+      "props": [
+        "bottom",
+        "sweep"
+      ],
+      "keyframes": 4,
+      "stepFrames": [
+        0,
+        2,
+        4
+      ],
+      "stepsBeyondEnd": 0,
+      "langs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "status": "entwurf",
+      "defensive": false,
+      "hasRisk": false,
+      "line": 5571
+    },
+    {
+      "i": 92,
+      "id": "armlock-from-closed-guard",
+      "en": "Armbar setup from closed guard",
+      "de": "Armbar-Setup aus der Closed Guard",
+      "gmName": "...",
+      "from": "distance closed guard",
+      "to": "arm lock",
+      "kind": "elbow",
+      "mover": "bottom(1)",
+      "props": [
+        "bottom"
+      ],
+      "keyframes": 6,
+      "stepFrames": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "stepsBeyondEnd": 0,
+      "langs": [
+        "en",
+        "pt-BR",
+        "de"
+      ],
+      "status": "entwurf",
+      "defensive": false,
+      "hasRisk": false,
+      "line": 5658
+    },
+    {
+      "i": 94,
+      "id": "hip-bump-sweep",
+      "en": "Hip Bump Sweep",
+      "de": "Hip Bump Sweep",
+      "gmName": "hip bump",
+      "from": "distance closed guard",
+      "to": "hip bump sweep w/ hand post",
+      "kind": null,
+      "mover": "bottom(1)",
+      "props": [
+        "bottom"
+      ],
+      "keyframes": 3,
+      "stepFrames": [
+        0,
+        1,
+        3
+      ],
+      "stepsBeyondEnd": 0,
+      "langs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "status": "entwurf",
+      "defensive": false,
+      "hasRisk": false,
+      "line": 5708
+    },
+    {
+      "i": 101,
+      "id": "kimura-from-hip-bump",
+      "en": "Kimura (counter to hand post)",
+      "de": "Kimura (Konter gegen Stützhand)",
+      "gmName": "top posts, bottom kimuras",
+      "from": "hip bump sweep w/ hand post",
+      "to": "full guard kimura threat",
+      "kind": "shoulder",
+      "mover": "bottom(1)",
+      "props": [
+        "bottom"
+      ],
+      "keyframes": 3,
+      "stepFrames": [
+        0,
+        2,
+        3
+      ],
+      "stepsBeyondEnd": 0,
+      "langs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "status": "entwurf",
+      "defensive": false,
+      "hasRisk": false,
+      "line": 5906
+    },
+    {
+      "i": 115,
+      "id": "rear-naked-choke",
+      "en": "Rear Naked Choke (arm trapped)",
+      "de": "Rear Naked Choke (Arm isoliert)",
+      "gmName": "rear naked choke",
+      "from": "back w/ arm trapped",
+      "to": "rear naked choke w/ arm trapped",
+      "kind": "choke",
+      "mover": "top(0)",
+      "props": [
+        "top"
+      ],
+      "keyframes": 4,
+      "stepFrames": [
+        0,
+        2,
+        4
+      ],
+      "stepsBeyondEnd": 0,
+      "langs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "status": "entwurf",
+      "defensive": false,
+      "hasRisk": false,
+      "line": 6231
+    },
+    {
+      "i": 314,
+      "id": "back-escape-seatbelt",
+      "en": "Back Escape (Seatbelt to Safe Position)",
+      "de": "Back Escape (Seatbelt → Safe)",
+      "gmName": "escape",
+      "from": "straight back w/ seatbelt",
+      "to": "safe haven",
+      "kind": null,
+      "mover": "bottom(1)",
+      "props": [
+        "bottom"
+      ],
+      "keyframes": 5,
+      "stepFrames": [
+        0,
+        2,
+        5
+      ],
+      "stepsBeyondEnd": 0,
+      "langs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "status": "entwurf",
+      "defensive": true,
+      "hasRisk": false,
+      "line": 10839
+    },
+    {
+      "i": 387,
+      "id": "side-control-shrimp-escape",
+      "en": "Side Control Shrimp Escape",
+      "de": "Side Control Shrimp Escape",
+      "gmName": "shrimp escape",
+      "from": "side control w/ head&arm vs hip block + neck frame",
+      "to": "recovering guard",
+      "kind": null,
+      "mover": "bottom(1)",
+      "props": [
+        "bottom"
+      ],
+      "keyframes": 3,
+      "stepFrames": [
+        0,
+        1,
+        3
+      ],
+      "stepsBeyondEnd": 0,
+      "langs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "status": "entwurf",
+      "defensive": true,
+      "hasRisk": false,
+      "line": 12566
+    },
+    {
+      "i": 389,
+      "id": "guard-recovery-closed-guard",
+      "en": "Guard Recovery to Closed Guard",
+      "de": "Guard Recovery → Closed Guard",
+      "gmName": "to full guard",
+      "from": "recovering guard",
+      "to": "distance closed guard",
+      "kind": null,
+      "mover": "bottom(1)",
+      "props": [
+        "bottom"
+      ],
+      "keyframes": 3,
+      "stepFrames": [
+        0,
+        1,
+        3
+      ],
+      "stepsBeyondEnd": 0,
+      "langs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "status": "entwurf",
+      "defensive": true,
+      "hasRisk": false,
+      "line": 12609
+    },
+    {
+      "i": 419,
+      "id": "knee-cut-pass",
+      "en": "Knee Cut / Knee Slice Pass",
+      "de": "Knee Cut / Slice Pass",
+      "gmName": "start knee slice pass",
+      "from": "standing quarter",
+      "to": "sliced knee",
+      "kind": null,
+      "mover": "top(0)",
+      "props": [
+        "top"
+      ],
+      "keyframes": 2,
+      "stepFrames": [
+        0,
+        1,
+        2
+      ],
+      "stepsBeyondEnd": 0,
+      "langs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "status": "entwurf",
+      "defensive": false,
+      "hasRisk": false,
+      "line": 13296
+    },
+    {
+      "i": 458,
+      "id": "armlock-from-knee-on-belly",
+      "en": "Armbar from knee on belly",
+      "de": "Armbar aus Knee on Belly",
+      "gmName": "arm bar",
+      "from": "knee on belly vs underhook",
+      "to": "arm bar w/ single leg over",
+      "kind": "elbow",
+      "mover": "top(0)",
+      "props": [
+        "top"
+      ],
+      "keyframes": 8,
+      "stepFrames": [
+        0,
+        3,
+        6,
+        8
+      ],
+      "stepsBeyondEnd": 0,
+      "langs": [
+        "en",
+        "pt-BR",
+        "de"
+      ],
+      "status": "entwurf",
+      "defensive": false,
+      "hasRisk": false,
+      "line": 14237
+    }
+  ],
+  "techniqueLangCoverage": [
+    {
+      "id": "upa-escape-mount",
+      "nameLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "stepLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ]
+    },
+    {
+      "id": "triangle-choke",
+      "nameLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "stepLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ]
+    },
+    {
+      "id": "pendulum-sweep",
+      "nameLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "stepLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ]
+    },
+    {
+      "id": "armlock-from-closed-guard",
+      "nameLangs": [
+        "en",
+        "pt-BR",
+        "de"
+      ],
+      "stepLangs": [
+        "en",
+        "pt-BR",
+        "de"
+      ]
+    },
+    {
+      "id": "hip-bump-sweep",
+      "nameLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "stepLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ]
+    },
+    {
+      "id": "kimura-from-hip-bump",
+      "nameLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "stepLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ]
+    },
+    {
+      "id": "rear-naked-choke",
+      "nameLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "stepLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ]
+    },
+    {
+      "id": "back-escape-seatbelt",
+      "nameLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "stepLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ]
+    },
+    {
+      "id": "side-control-shrimp-escape",
+      "nameLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "stepLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ]
+    },
+    {
+      "id": "guard-recovery-closed-guard",
+      "nameLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "stepLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ]
+    },
+    {
+      "id": "knee-cut-pass",
+      "nameLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ],
+      "stepLangs": [
+        "en",
+        "pt-BR",
+        "de",
+        "ar"
+      ]
+    },
+    {
+      "id": "armlock-from-knee-on-belly",
+      "nameLangs": [
+        "en",
+        "pt-BR",
+        "de"
+      ],
+      "stepLangs": [
+        "en",
+        "pt-BR",
+        "de"
+      ]
+    }
+  ],
+  "courseRefs": [
+    {
+      "title": "Upa Escape (Mount)",
+      "i": 22,
+      "hasTechnique": true,
+      "gm": "upa escape",
+      "from": "mount",
+      "to": "suspended butterfly"
+    },
+    {
+      "title": "Side Control Shrimp Escape",
+      "i": 387,
+      "hasTechnique": true,
+      "gm": "shrimp escape",
+      "from": "side control w/ head&arm vs hip block + neck frame",
+      "to": "recovering guard"
+    },
+    {
+      "title": "Guard Recovery → Closed Guard",
+      "i": 389,
+      "hasTechnique": true,
+      "gm": "to full guard",
+      "from": "recovering guard",
+      "to": "distance closed guard"
+    },
+    {
+      "title": "Back Escape (Seatbelt → Safe)",
+      "i": 314,
+      "hasTechnique": true,
+      "gm": "escape",
+      "from": "straight back w/ seatbelt",
+      "to": "safe haven"
+    },
+    {
+      "title": "Hip Bump Sweep",
+      "i": 94,
+      "hasTechnique": true,
+      "gm": "hip bump",
+      "from": "distance closed guard",
+      "to": "hip bump sweep w/ hand post"
+    },
+    {
+      "title": "Pendulum / Flower Sweep",
+      "i": 89,
+      "hasTechnique": true,
+      "gm": "pendulum sweep start",
+      "from": "distance closed guard",
+      "to": "halfway pendulum sweep"
+    },
+    {
+      "title": "Armbar-Setup",
+      "i": 92,
+      "hasTechnique": true,
+      "gm": "...",
+      "from": "distance closed guard",
+      "to": "arm lock"
+    },
+    {
+      "title": "Kimura (Konter gegen Stützhand)",
+      "i": 101,
+      "hasTechnique": true,
+      "gm": "top posts, bottom kimuras",
+      "from": "hip bump sweep w/ hand post",
+      "to": "full guard kimura threat"
+    },
+    {
+      "title": "Wechsel zum Triangle Choke",
+      "i": 74,
+      "hasTechnique": true,
+      "gm": "switch to triangle",
+      "from": "spiderweb w/ arms locked and leg control",
+      "to": "perpendicular triangle"
+    },
+    {
+      "title": "Knee Cut / Slice Pass",
+      "i": 419,
+      "hasTechnique": true,
+      "gm": "start knee slice pass",
+      "from": "standing quarter",
+      "to": "sliced knee"
+    },
+    {
+      "title": "Armbar aus Knee on Belly",
+      "i": 458,
+      "hasTechnique": true,
+      "gm": "arm bar",
+      "from": "knee on belly vs underhook",
+      "to": "arm bar w/ single leg over"
+    },
+    {
+      "title": "Rear Naked Choke",
+      "i": 115,
+      "hasTechnique": true,
+      "gm": "rear naked choke",
+      "from": "back w/ arm trapped",
+      "to": "rear naked choke w/ arm trapped"
+    }
+  ],
+  "studioMedia": [
+    {
+      "i": 22,
+      "image": "studio/upa.webp",
+      "imageExists": true,
+      "video": null,
+      "videoExists": null,
+      "label": "Upa Escape (Mount)",
+      "gm": "upa escape",
+      "techniqueEn": "Upa Escape (Bridge & Roll from Mount)"
+    },
+    {
+      "i": 74,
+      "image": "studio/triangle.webp",
+      "imageExists": true,
+      "video": null,
+      "videoExists": null,
+      "label": "Triangle Choke",
+      "gm": "switch to triangle",
+      "techniqueEn": "Switch to Triangle Choke"
+    },
+    {
+      "i": 89,
+      "image": "studio/pendulum.webp",
+      "imageExists": true,
+      "video": null,
+      "videoExists": null,
+      "label": "Pendulum / Flower Sweep",
+      "gm": "pendulum sweep start",
+      "techniqueEn": "Pendulum / Flower Sweep"
+    },
+    {
+      "i": 92,
+      "image": "studio/armbar.webp",
+      "imageExists": true,
+      "video": "studio/axis_jj_mpfb2_armbar_demo.mp4",
+      "videoExists": true,
+      "label": "Armbar-Setup (Closed Guard)",
+      "gm": "...",
+      "techniqueEn": "Armbar setup from closed guard"
+    },
+    {
+      "i": 94,
+      "image": "studio/hip_bump.webp",
+      "imageExists": true,
+      "video": null,
+      "videoExists": null,
+      "label": "Hip Bump Sweep",
+      "gm": "hip bump",
+      "techniqueEn": "Hip Bump Sweep"
+    },
+    {
+      "i": 101,
+      "image": "studio/kimura.webp",
+      "imageExists": true,
+      "video": null,
+      "videoExists": null,
+      "label": "Kimura (Konter gegen Stützhand)",
+      "gm": "top posts, bottom kimuras",
+      "techniqueEn": "Kimura (counter to hand post)"
+    },
+    {
+      "i": 115,
+      "image": "studio/rnc.webp",
+      "imageExists": true,
+      "video": null,
+      "videoExists": null,
+      "label": "Rear Naked Choke",
+      "gm": "rear naked choke",
+      "techniqueEn": "Rear Naked Choke (arm trapped)"
+    },
+    {
+      "i": 314,
+      "image": "studio/back_escape.webp",
+      "imageExists": true,
+      "video": null,
+      "videoExists": null,
+      "label": "Back Escape (Seatbelt → Safe)",
+      "gm": "escape",
+      "techniqueEn": "Back Escape (Seatbelt to Safe Position)"
+    },
+    {
+      "i": 387,
+      "image": "studio/shrimp_escape.webp",
+      "imageExists": true,
+      "video": null,
+      "videoExists": null,
+      "label": "Side Control Shrimp Escape",
+      "gm": "shrimp escape",
+      "techniqueEn": "Side Control Shrimp Escape"
+    },
+    {
+      "i": 389,
+      "image": "studio/guard_recovery.webp",
+      "imageExists": true,
+      "video": null,
+      "videoExists": null,
+      "label": "Guard Recovery → Closed Guard",
+      "gm": "to full guard",
+      "techniqueEn": "Guard Recovery to Closed Guard"
+    },
+    {
+      "i": 419,
+      "image": "studio/knee_cut.webp",
+      "imageExists": true,
+      "video": null,
+      "videoExists": null,
+      "label": "Knee Cut / Slice Pass",
+      "gm": "start knee slice pass",
+      "techniqueEn": "Knee Cut / Knee Slice Pass"
+    },
+    {
+      "i": 458,
+      "image": "studio/knee_on_belly.webp",
+      "imageExists": true,
+      "video": null,
+      "videoExists": null,
+      "label": "Armbar aus Knee on Belly",
+      "gm": "arm bar",
+      "techniqueEn": "Armbar from knee on belly"
+    }
+  ],
+  "pathAliasesRaw": "BJJ_ALIASES: Record<string, string[]> = {\n  rnc: [\"rear naked choke\", \"mata leao\", \"mata-leão\", \"rnc\"],\n  slx: [\"single leg x\", \"ashi garami\", \"slx\"],\n  dlr: [\"de la riva\", \"dlr\"],\n  rdlr: [\"reverse de la riva\", \"rdlr\"],\n  \"411\": [\"honey hole\", \"saddle\", \"411\", \"inside sankaku\"],\n  saddle: [\"honey hole\", \"411\", \"saddle\", \"inside sankaku\"],\n  \"honey hole\": [\"honey hole\", \"saddle\", \"411\"],\n  armbar: [\"arm bar\", \"armbar\", \"arm lock\", \"juji\"],\n  juji: [\"arm bar\", \"armbar\", \"arm lock\"],\n  triangle: [\"triangle\", \"sankaku\"],\n  sankaku: [\"triangle\", \"sankaku\"],\n  kob: [\"knee on belly\", \"kob\"],\n  side: [\"side control\", \"cross side\", \"100 kilos\"],\n  mount: [\"mount\", \"montada\"],\n  back: [\"back\", \"back control\", \"rear mount\"],\n  guard: [\"closed guard\", \"full guard\", \"guard\"],\n  half: [\"half guard\", \"deep half\"],\n  kimura: [\"kimura\", \"double wrist lock\"],\n  guillotine: [\"guillotine\", \"front headlock\"],\n  darce: [\"darce\", \"d'arce\", \"brabo\"],\n  anaconda: [\"anaconda\"],\n  heel: [\"heel hook\", \"outside ashi\", \"50/50\"],\n  omoplata: [\"omoplata\"],\n  bolo: [\"berimbolo\"],\n};",
+  "hardcodedCounts": [
+    {
+      "file": "landingUi.ts",
+      "value": "601",
+      "line": 17
+    },
+    {
+      "file": "landingUi.ts",
+      "value": "1.485",
+      "line": 17
+    },
+    {
+      "file": "landingUi.ts",
+      "value": "601",
+      "line": 45
+    },
+    {
+      "file": "landingUi.ts",
+      "value": "1,485",
+      "line": 45
+    },
+    {
+      "file": "landingUi.ts",
+      "value": "601",
+      "line": 73
+    },
+    {
+      "file": "landingUi.ts",
+      "value": "1,485",
+      "line": 73
+    },
+    {
+      "file": "landingUi.ts",
+      "value": "600",
+      "line": 315
+    },
+    {
+      "file": "fundamentalsUi.ts",
+      "value": "601",
+      "line": 3
+    },
+    {
+      "file": "fundamentalsUi.ts",
+      "value": "600",
+      "line": 398
+    },
+    {
+      "file": "fallbackUi.ts",
+      "value": "600",
+      "line": 150
+    },
+    {
+      "file": "fallbackUi.ts",
+      "value": "600",
+      "line": 180
+    },
+    {
+      "file": "fallbackUi.ts",
+      "value": "600",
+      "line": 181
+    },
+    {
+      "file": "fallbackUi.ts",
+      "value": "600",
+      "line": 280
+    }
+  ]
+}

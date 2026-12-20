@@ -222,15 +222,51 @@ export class MetricRegistry {
     return d;
   }
 
-  /** A transition's submission kind: from its own tags, else from the positions it joins. */
+  /**
+   * A transition's submission kind: from its own tags, else from the positions it joins.
+   * Defensive/escape transitions never inherit an attacking submission kind from their start/end positions.
+   */
   kindOf(...tagLists: string[][]): Kind | null {
     for (const tags of tagLists) for (const t of tags) { const d = this.byTag.get(t); if (d) return d.id; }
+    return null;
+  }
+
+  /**
+   * A transition's kind. Its own tags or name first ("kimura", "arm bar"). A finish ("tap", "finish") is the lock of the position it starts from
+   * (its tags, else its name, e.g. "north/south choke"). A positional move (sweep, pass, takedown) is no lock. Any other
+   * move carries the lock of the position it goes into, never of the one it leaves (e.g. "bottom gets to knees").
+   */
+  kindOfTransition(name: string, trTags: string[], fromTags: string[], toTags: string[], fromName = ""): Kind | null {
+    if (isDefensiveTransition(name, trTags)) return null;
+    const own = this.kindOf(trTags) ?? this.kindByName(name);
+    if (own) return own;
+    if (/^(tap|finish)$/i.test(name.trim())) return this.kindOf(fromTags) ?? this.kindByName(fromName);
+    if (trTags.some((t) => POSITIONAL_TAG.test(t))) return null;
+    return this.kindOf(toTags);
+  }
+
+  /** A kind from a position's name, for finishes whose start position has no tags. Only kinds this registry has. */
+  private kindByName(name: string): Kind | null {
+    for (const [re, kind] of KIND_BY_NAME) if (re.test(name) && this.byId.has(kind)) return kind;
     return null;
   }
 
   /** The sides to try for a kind: both for a limb, one for the neck. */
   sides(kind: Kind): Side[] { return this.get(kind).sided ? ["Left", "Right"] : ["Left"]; }
 }
+
+/** GrappleMap tags of moves that change position rather than lock a joint (sweep, butterfly_sweep, pass_around,
+ *  single_leg_takedown, knee_slice, throw, trip, ankle_pick, te_waza, guard_pull, stand_up, arm_drag, back_step …). */
+const POSITIONAL_TAG = /sweep|takedown|^pass|knee_slice|throw|trip|ankle_pick|waza|guard_pull|stand_up|arm_drag|back_step|reversal/;
+
+/** Names of submission positions without tags. Calf cranks and twisters have no category yet: left out on purpose. */
+const KIND_BY_NAME: [RegExp, Kind][] = [
+  [/\bchoke\b|\btriangle\b/i, "choke"],
+  [/\btoe ?hold\b|\bheel hook\b/i, "kneeTwist"],
+  [/\bknee ?bar\b/i, "knee"],
+  [/\barm ?bar\b/i, "elbow"],
+  [/\b(kimura|americana|omoplata|monoplata)\b/i, "shoulder"],
+];
 
 export const createMetrics = (defs: SubmissionMetric[] = builtinMetrics) => new MetricRegistry(defs);
 
@@ -244,3 +280,22 @@ export const SIDED: Record<Kind, boolean> = Object.fromEntries(builtinMetrics.ma
 export const read = (kind: Kind, target: Landmarks, opponent: Landmarks, s: Side = "Left"): Reading => defaultMetrics.get(kind).read(target, opponent, s);
 export const glowPoint = (kind: Kind, l: Landmarks, s: Side): THREE.Vector3 => defaultMetrics.get(kind).glowPoint(l, s);
 export const submissionKind = (...tagLists: string[][]): Kind | null => defaultMetrics.kindOf(...tagLists);
+
+/** Detects defensive/escape/counter transitions so they are never mislabeled as attacking submissions. */
+export function isDefensiveTransition(name: string, tags: string[] = []): boolean {
+  const text = `${name} ${tags.join(" ")}`.toLowerCase();
+  if (/\b(escape|escapes|escaping|defend|defense|defence|defensive|release|survive|clear\s+grip|break\s+out|broken\s+out)\b/.test(text)) {
+    // Allow explicit counter-attack finishes like "triangle counter to arm escape"
+    if (/\b(triangle\s+counter|counter\s+with\s+sub|kimura\s+counter|armbar\s+counter)\b/.test(text)) return false;
+    return true;
+  }
+  return false;
+}
+
+export const submissionKindForTransition = (
+  name: string,
+  trTags: string[],
+  fromTags: string[],
+  toTags: string[],
+  fromName = "",
+): Kind | null => defaultMetrics.kindOfTransition(name, trTags, fromTags, toTags, fromName);

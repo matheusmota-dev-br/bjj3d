@@ -1,0 +1,15 @@
+{
+  "role": "dialog",
+  "ariaModal": "true",
+  "focusInsideAfterOpen": true,
+  "closeX": true,
+  "focusAfterX": "studio-quick-btn",
+  "closeEsc": true,
+  "focusAfterEsc": "studio-quick-btn",
+  "outsidePoint": {
+    "x": 13,
+    "y": 400,
+    "el": "view"
+  },
+  "closeOutside": true
+}

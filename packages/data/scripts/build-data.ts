@@ -7,10 +7,11 @@
 //   node scripts/build-data.ts
 // BJJ3D_ADDITIONS and BJJ3D_GRAPH replace the additions file and the output (the end-to-end
 // tests point them at a scratch copy, so they never touch the real data).
+import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { ContactSolver, SUBSTEPS } from "@bjj3d/core/contact";
 import { buildGraph, encodePose, parse } from "@bjj3d/grapplemap";
-import { submissionKind } from "@bjj3d/metrics";
+import { submissionKindForTransition } from "@bjj3d/metrics";
 import type { GraphFile, TechniqueFile } from "../src/data.ts";
 
 const root = new URL("../../../", import.meta.url);
@@ -19,10 +20,14 @@ const additionsFile = process.env.BJJ3D_ADDITIONS ? pathToFileURL(process.env.BJ
 const graphFile = process.env.BJJ3D_GRAPH ? pathToFileURL(process.env.BJJ3D_GRAPH) : new URL("apps/web/public/graph.json", root);
 const text = readFileSync(new URL("data/grapplemap/GrappleMap.txt", root), "utf8") + "\n" + (existsSync(additionsFile) ? readFileSync(additionsFile, "utf8") : "");
 const graph = buildGraph(parse(text));
-const solver = new ContactSolver(JSON.parse(readFileSync(new URL("data/body/capsules.json", root), "utf8")));
+const capsules = readFileSync(new URL("data/body/capsules.json", root), "utf8");
+const solver = new ContactSolver(JSON.parse(capsules));
 
+// The cache holds the solver's output: it is only valid for the solver code and body that made it.
+const solverId = createHash("sha1").update(readFileSync(new URL("packages/core/src/contact.ts", root), "utf8")).update(capsules).digest("hex").slice(0, 12);
 const cacheFile = new URL("packages/data/.cache/solved.json", root);
-const cache: Record<string, string[]> = existsSync(cacheFile) ? JSON.parse(readFileSync(cacheFile, "utf8")) : {};
+const stored: { solver?: string; poses?: Record<string, string[]> } = existsSync(cacheFile) ? JSON.parse(readFileSync(cacheFile, "utf8")) : {};
+const cache: Record<string, string[]> = stored.solver === solverId && stored.poses ? stored.poses : {};
 let hits = 0;
 /** Solved, densified poses for a block, from the cache when its input is unchanged. */
 function solved(encoded: string[], run: () => string[]): string[] {
@@ -45,7 +50,7 @@ const out: GraphFile = {
     line: t.block.line,
     from: t.from,
     to: t.to,
-    kind: submissionKind(t.block.tags, t.from === null ? [] : graph.positions[t.from].tags, t.to === null ? [] : graph.positions[t.to].tags),
+    kind: submissionKindForTransition(t.block.name, t.block.tags, t.from === null ? [] : graph.positions[t.from].tags, t.to === null ? [] : graph.positions[t.to].tags, t.from === null ? "" : graph.positions[t.from].name),
     poses: solved(t.block.encoded, () => solver.transition(t.block.poses).map(encodePose)),
   })),
   techniques: {},
@@ -65,6 +70,6 @@ for (const file of readdirSync(new URL("data/techniques/", root)).filter((f) => 
 mkdirSync(new URL(".", graphFile), { recursive: true });
 writeFileSync(graphFile, JSON.stringify(out));
 mkdirSync(new URL("packages/data/.cache/", root), { recursive: true });
-writeFileSync(cacheFile, JSON.stringify(cache));
+writeFileSync(cacheFile, JSON.stringify({ solver: solverId, poses: cache }));
 const kinds = out.transitions.filter((t) => t.kind).length;
 console.log(`graph.json: ${out.positions.length} positions, ${out.transitions.length} transitions (${kinds} with a submission kind), ${Object.keys(out.techniques).length} reviewed-technique files; ${hits} solved poses from the cache`);

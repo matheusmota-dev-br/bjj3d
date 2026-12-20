@@ -14,3 +14,7 @@ packages/data/.cache/
 apps/storybook/dist/
 storybook-static/
 .vite/
+
+# QA-Rohbilder (mit qa/scripts neu erzeugbar)
+qa/screenshots/visual/
+qa/screenshots/states/

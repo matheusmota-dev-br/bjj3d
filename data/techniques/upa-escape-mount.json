@@ -1,0 +1,110 @@
+{
+  "id": "upa-escape-mount",
+  "reviewed": false,
+  "names": {
+    "en": "Upa Escape (Bridge & Roll from Mount)",
+    "pt-BR": "Fuga Upa da Montada",
+    "de": "Upa Escape (Mount)",
+    "ar": "هروب أوبا من الماونت"
+  },
+  "source": {
+    "grapplemap_line": 4025,
+    "from": "mount",
+    "to": "suspended butterfly"
+  },
+  "steps": [
+    {
+      "frame": 0,
+      "text": {
+        "en": "Keep elbows tight to ribs and protect your neck under mount.",
+        "pt-BR": "Cotovelos fechados e pescoço protegido na montada.",
+        "de": "Ellbogen eng an den Rippen halten und Hals unter Mount schützen.",
+        "ar": "إبقاء المرفقين قريبين وحماية الرقبة."
+      }
+    },
+    {
+      "frame": 2,
+      "text": {
+        "en": "Trap one arm and block the same-side foot so the opponent cannot post.",
+        "pt-BR": "Prenda um braço e o pé do mesmo lado.",
+        "de": "Einen Arm und den Fuß auf derselben Seite blockieren.",
+        "ar": "حبس ذراع وقدَم نفس الجهة لمنع الاستناد."
+      }
+    },
+    {
+      "frame": 4,
+      "text": {
+        "en": "Bridge high diagonally over your shoulder and roll straight into guard.",
+        "pt-BR": "Faça a ponte diagonal sobre o ombro e role.",
+        "de": "Explosiv diagonal über die Schulter brücken und sauber rollen.",
+        "ar": "رفع الجسر قطرياً فوق الكتف والتدحرج."
+      }
+    }
+  ],
+  "note": {
+    "en": "Biomechanics: removing both posts on one side collapses the top base. Common mistake: bridging sideways without blocking the foot.",
+    "de": "Biomechanik: Beide Stützpunkte auf einer Seite blockieren kippt das Gleichgewicht. Häufiger Fehler: brücken, ohne den Fuß zu blockieren.",
+    "ar": "الميكانيكا الحيوية: إزالة نقطتي الدعم على جهة واحدة يُسقط توازن الخصم."
+  },
+  "belt": "white",
+  "giMode": [
+    "gi",
+    "nogi"
+  ],
+  "defensive": true,
+  "perspective": {
+    "bottom": {
+      "de": "Mount-Befreiung durch Brücke & Roll",
+      "en": "Mount escape via bridge and roll",
+      "ar": "الهروب من الماونت بالجسر والتدحرج"
+    },
+    "top": {
+      "de": "Stützarm/Fuß breit halten & Hüfte tief",
+      "en": "Keep base wide and hips low",
+      "ar": "توسيع القاعدة وخفض الورك"
+    }
+  },
+  "prerequisites": [
+    {
+      "de": "Hals geschützt, keine gestreckten Arme",
+      "en": "Neck protected, arms tucked",
+      "ar": "حماية الرقبة وإغلاق الذراعين"
+    },
+    {
+      "de": "Arm & Fuß derselben Seite geblockt",
+      "en": "Same-side arm and foot trapped",
+      "ar": "حبس الذراع والقدم في نفس الجهة"
+    }
+  ],
+  "grip": {
+    "de": "Gleichseitigen Arm (Ellbogen/Handgelenk) und denselben Fuß blockieren, Kinn tief halten, diagonal über die blockierte Schulter brücken",
+    "en": "Trap same-side arm (elbow/wrist) and block the same-side foot, keep chin tucked, bridge diagonally over the trapped-side shoulder",
+    "ar": "ثبّت الذراع والقدم في نفس الجانب، اخفض الذقن، وارفع الجسر بشكل مائل فوق الكتف المثبتة"
+  },
+  "timing": {
+    "de": "Auslösen, sobald der Gegner mit dem Gewicht nach vorn lehnt",
+    "en": "Bridge the moment opponent leans weight forward",
+    "ar": "انفجر بالجسر لحظة ميل الخصم للأمام"
+  },
+  "pressure": {
+    "de": "Kraft aus den Fersen und der Hüfte, nicht aus den Armen; Blick zur Rollrichtung",
+    "en": "Drive from heels and hips; look over your rolling shoulder",
+    "ar": "الدفع من الكعبين والورك مع النظر باتجاه الدوران"
+  },
+  "rules": {
+    "whiteBeltGi": true,
+    "whiteBeltNoGi": true,
+    "asOf": "IBJJF 2024 (Orientierung)",
+    "note": {
+      "de": "Erlaubt für White Belts im Gi & No-Gi.",
+      "en": "Legal for white belts in Gi & No-Gi.",
+      "ar": "مسموح للحزام الأبيض في البدلة وبدون بدلة."
+    }
+  },
+  "status": "entwurf",
+  "variantNote": {
+    "de": "Animation zeigt eine Variante: endet in „suspended butterfly“ statt oben in der Closed Guard.",
+    "en": "Animation shows a variant: ends in “suspended butterfly” rather than inside top closed guard.",
+    "ar": "تعرض الحركة نسخة بديلة: تنتهي في «suspended butterfly» بدلاً من داخل Closed Guard."
+  }
+}

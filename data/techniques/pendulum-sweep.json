@@ -1,0 +1,110 @@
+{
+  "id": "pendulum-sweep",
+  "reviewed": false,
+  "names": {
+    "en": "Pendulum / Flower Sweep",
+    "pt-BR": "Raspagem Pêndulo (Flor)",
+    "de": "Pendulum / Flower Sweep",
+    "ar": "إسقاط البندول (الزهرة)"
+  },
+  "source": {
+    "grapplemap_line": 5571,
+    "from": "distance closed guard",
+    "to": "halfway pendulum sweep"
+  },
+  "steps": [
+    {
+      "frame": 0,
+      "text": {
+        "en": "Control the opponent's sleeve on the sweeping side.",
+        "pt-BR": "Controle a manga do lado da raspagem.",
+        "de": "Stützarm/Ärmel auf der Kippseite sauber kontrollieren.",
+        "ar": "السيطرة على الذراع في جهة الإسقاط."
+      }
+    },
+    {
+      "frame": 2,
+      "text": {
+        "en": "Underhook the opposite leg and cut your torso sideways underneath.",
+        "pt-BR": "Abrace a perna oposta e entre de lado.",
+        "de": "Gegenbein umgreifen (Underhook) und mit dem Oberkörper seitlich eindrehen.",
+        "ar": "تطويق الساق المقابلة والدوران جانباً."
+      }
+    },
+    {
+      "frame": 4,
+      "text": {
+        "en": "Swing your top leg like a pendulum while lifting the hips straight through.",
+        "pt-BR": "Bata a perna de cima como um pêndulo e raspe.",
+        "de": "Oberes Bein wie ein Pendel schwingen und den Gegner sauber in Mount kippen.",
+        "ar": "أرجحة الساق العليا كالبندول لإتمام الإسقاط."
+      }
+    }
+  ],
+  "note": {
+    "en": "Biomechanics: pendulum leg momentum + trapped post creates effortless rotation. Common mistake: staying centered straight under the opponent.",
+    "de": "Biomechanik: Pendelschwung + blockierter Stützarm erzeugen Rotation mit wenig Kraft. Häufiger Fehler: gerade unter dem Gegner liegen bleiben.",
+    "ar": "الميكانيكا الحيوية: زخم الساق المعلقة يولد دوراناً سلساً."
+  },
+  "belt": "white",
+  "giMode": [
+    "gi",
+    "nogi"
+  ],
+  "defensive": false,
+  "perspective": {
+    "bottom": {
+      "de": "Schwung-Sweep in Mount oder Armbar",
+      "en": "Momentum sweep chaining straight to armbar",
+      "ar": "إسقاط بالزخم متصل بكسر الذراع"
+    },
+    "top": {
+      "de": "Stützarm befreien & Schwerpunkt tief halten",
+      "en": "Free the trapped arm and keep base low",
+      "ar": "تحرير الذراع وخفض الثقل"
+    }
+  },
+  "prerequisites": [
+    {
+      "de": "Ärmel/Arm auf der Kippseite fixiert",
+      "en": "Arm on sweep side trapped",
+      "ar": "تثبيت الذراع في جهة الإسقاط"
+    },
+    {
+      "de": "Winkel seitlich unter dem Schwerpunkt",
+      "en": "Perpendicular angle under opponent's hips",
+      "ar": "زاوية جانبية تحت ورك الخصم"
+    }
+  ],
+  "grip": {
+    "de": "Ärmel-/Handgelenkkontrolle + Underhook ums gegenüberliegende Bein",
+    "en": "Sleeve/wrist control + leg scoop underhook",
+    "ar": "قبضة كم/رسغ + تطويق الساق"
+  },
+  "timing": {
+    "de": "Sobald der Gegner sich vorbeugt oder das Knie etwas anhebt",
+    "en": "Kick as opponent shifts forward or narrows base",
+    "ar": "ابدأ لحظة ميل الخصم للأمام"
+  },
+  "pressure": {
+    "de": "Pendelbein aktiv bis über die Schulter schwingen, ruhig durchziehen",
+    "en": "Keep pendulum leg heavy and continuous",
+    "ar": "أرجحة الساق بحركة متصلة وسلسة"
+  },
+  "rules": {
+    "whiteBeltGi": true,
+    "whiteBeltNoGi": true,
+    "asOf": "IBJJF 2024 (Orientierung)",
+    "note": {
+      "de": "Erlaubt für White Belts im Gi & No-Gi.",
+      "en": "Legal for white belts in Gi & No-Gi.",
+      "ar": "مسموح للحزام الأبيض في البدلة وبدون بدلة."
+    }
+  },
+  "status": "entwurf",
+  "variantNote": {
+    "de": "Animation zeigt den Eingang bis zur Mitte des Sweeps („halfway pendulum sweep“). Der Abschluss in Mount folgt in #90.",
+    "en": "Animation shows the setup halfway through (“halfway pendulum sweep”). Finishing to mount continues in #90.",
+    "ar": "تعرض الحركة بداية الإسقاط حتى المنتصف. يكتمل إلى Mount في #90."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "side-control-shrimp-escape",
+  "reviewed": false,
+  "names": {
+    "en": "Side Control Shrimp Escape",
+    "pt-BR": "Fuga de quadril dos 100 quilos",
+    "de": "Side Control Shrimp Escape",
+    "ar": "هروب الروبيان من السيطرة الجانبية"
+  },
+  "source": {
+    "grapplemap_line": 12566,
+    "from": "side control w/ head&arm vs hip block + neck frame",
+    "to": "recovering guard"
+  },
+  "steps": [
+    {
+      "frame": 0,
+      "text": {
+        "en": "Build strong skeletal frames across neck and hip line.",
+        "pt-BR": "Crie frames firmes no pescoço e quadril.",
+        "de": "Stabile Knochen-Frames an Hals und Hüfte aufbauen.",
+        "ar": "بناء دعامات قوية عند الرقبة والورك."
+      }
+    },
+    {
+      "frame": 1,
+      "text": {
+        "en": "Bridge slightly to create space, then shrimp your hips away.",
+        "pt-BR": "Faça uma ponte curta e afaste o quadril.",
+        "de": "Kurz brücken für Raum, dann die Hüfte seitlich wegschieben (Shrimp).",
+        "ar": "جسر خفيف لصنع مساحة ثم إبعاد الورك."
+      }
+    },
+    {
+      "frame": 3,
+      "text": {
+        "en": "Slide your bottom knee inside the gap to start guard recovery.",
+        "pt-BR": "Entre o joelho de baixo no espaço criado.",
+        "de": "Unteres Knie aktiv in die Lücke schieben und Guard zurückholen.",
+        "ar": "إدخال الركبة السفلية لاستعادة الحرس."
+      }
+    }
+  ],
+  "note": {
+    "en": "Biomechanics: frames hold skeletal structure instead of tiring muscles. Common mistake: bench-pressing the opponent with straight arms.",
+    "de": "Biomechanik: Frames tragen über Knochenstruktur statt Muskelkraft. Häufiger Fehler: Gegner mit gestreckten Armen wegdrücken.",
+    "ar": "الميكانيكا الحيوية: الدعامات تعتمد على العظام لا على جهد العضلات."
+  },
+  "belt": "white",
+  "giMode": [
+    "gi",
+    "nogi"
+  ],
+  "defensive": true,
+  "perspective": {
+    "bottom": {
+      "de": "Raum schaffen & Knie einbringen",
+      "en": "Create space and insert knee frame",
+      "ar": "صنع مساحة وإدخال الركبة"
+    },
+    "top": {
+      "de": "Crossface & enge Hüftkontrolle halten",
+      "en": "Maintain crossface and hip control",
+      "ar": "الحفاظ على ضغط الوجه والورك"
+    }
+  },
+  "prerequisites": [
+    {
+      "de": "Beide Unterarme als Frames (Hals & Hüfte)",
+      "en": "Forearms framing neck and hip",
+      "ar": "الساعدان كدعامتين عند الرقبة والورك"
+    },
+    {
+      "de": "Auf die Seite drehen, nicht flach liegen bleiben",
+      "en": "Turn onto your side rather than staying flat",
+      "ar": "الالتفاف للجانب وعدم البقاء مسطحاً"
+    }
+  ],
+  "grip": {
+    "de": "Keine festen Griffe nötig — offene/geschlossene Hand an Schulter & Hüftknochen",
+    "en": "No gripping required — forearm frames on neck and hip bone",
+    "ar": "دعامات بالساعدين على الرقبة وعظم الورك"
+  },
+  "timing": {
+    "de": "Auslösen, sobald der Crossface kurz locker wird",
+    "en": "Shrimp the instant crossface pressure eases",
+    "ar": "تحرك فور انخفاض ضغط الكروس فيس"
+  },
+  "pressure": {
+    "de": "Ruhig ausatmen, kurz brücken und nicht durchgehend gegen das volle Gewicht drücken",
+    "en": "Exhale steadily; bridge once to shift weight rather than pushing constantly",
+    "ar": "زفير هادئ وجسر خاطف بدل الدفع المستمر"
+  },
+  "rules": {
+    "whiteBeltGi": true,
+    "whiteBeltNoGi": true,
+    "asOf": "IBJJF 2024 (Orientierung)",
+    "note": {
+      "de": "Erlaubt für White Belts im Gi & No-Gi.",
+      "en": "Legal for white belts in Gi & No-Gi.",
+      "ar": "مسموح للحزام الأبيض في البدلة وبدون بدلة."
+    }
+  },
+  "status": "entwurf"
+}

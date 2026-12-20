@@ -1,0 +1,442 @@
+{"test":"02-navigation.spec.ts › next chip moves to the following transition and plays it","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › course button 'Weiter mit: …' jumps to the next course technique","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › browser back/forward restores the previous transition and title","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › reload on a deep link keeps the transition","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › play/pause button and step thumbnails","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › keyboard: space plays, arrows step","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › next chip moves to the following transition and plays it","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › course button 'Weiter mit: …' jumps to the next course technique","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › browser back/forward restores the previous transition and title","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › reload on a deep link keeps the transition","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"04-timeline.spec.ts › play/pause button and step thumbnails","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › keyboard: space plays, arrows step","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › next chip moves to the following transition and plays it","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › course button 'Weiter mit: …' jumps to the next course technique","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › browser back/forward restores the previous transition and title","project":"desktop","status":"passed","summary":{}}
+{"test":"02-navigation.spec.ts › reload on a deep link keeps the transition","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"03-sidebar.spec.ts › menu opens and closes the sidebar (button, ✕, Escape)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › search: hits, no hits, special characters, Arabic","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › tabs Techniken / Aufgabegriffe / Positionen list entries","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › play/pause button and step thumbnails","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › keyboard: space plays, arrows step","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › next chip moves to the following transition and plays it","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › course button 'Weiter mit: …' jumps to the next course technique","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › browser back/forward restores the previous transition and title","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › reload on a deep link keeps the transition","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › menu opens and closes the sidebar (button, ✕, Escape)","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › search: hits, no hits, special characters, Arabic","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › tabs Techniken / Aufgabegriffe / Positionen list entries","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › play/pause button and step thumbnails","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › keyboard: space plays, arrows step","project":"mobile","status":"passed","summary":{}}
+{"test":"03-sidebar.spec.ts › menu opens and closes the sidebar (button, ✕, Escape)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › search: hits, no hits, special characters, Arabic","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › tabs Techniken / Aufgabegriffe / Positionen list entries","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › menu opens and closes the sidebar (button, ✕, Escape)","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › search: hits, no hits, special characters, Arabic","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › tabs Techniken / Aufgabegriffe / Positionen list entries","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: course list, a course item opens 3D, quiz played once to the end","project":"desktop","status":"timedOut","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: A → B computes a route and can play it","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: card opens the technique in 3D","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: every option toggled once without errors","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › About dialog opens from settings and closes","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › CoG on/off during playback: no errors, BufferGeometry warnings counted","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"06-states.spec.ts › all 16 languages: no crash, html lang/dir, RTL mirrored for Arabic","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":14}}
+{"test":"06-states.spec.ts › light/dark theme toggle","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"desktop","status":"skipped","summary":{}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: course list, a course item opens 3D, quiz played once to the end","project":"mobile","status":"timedOut","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: A → B computes a route and can play it","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: card opens the technique in 3D","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: every option toggled once without errors","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › About dialog opens from settings and closes","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › CoG on/off during playback: no errors, BufferGeometry warnings counted","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"06-states.spec.ts › all 16 languages: no crash, html lang/dir, RTL mirrored for Arabic","project":"mobile","status":"skipped","summary":{}}
+{"test":"06-states.spec.ts › light/dark theme toggle","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: course list, a course item opens 3D, quiz played once to the end","project":"desktop","status":"timedOut","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"desktop","status":"skipped","summary":{}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: course list, a course item opens 3D, quiz played once to the end","project":"mobile","status":"timedOut","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: course list, a course item opens 3D, quiz played once to the end","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"desktop","status":"skipped","summary":{}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: course list, a course item opens 3D, quiz played once to the end","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"desktop","status":"skipped","summary":{}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":2,"pageerror: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.":2}}
+{"test":"01-deeplinks.spec.ts › all transitions via hash: real title, scene, no errors","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › full page loads: >=100 deep links spread over all ids","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/999999 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/abc shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/-1 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #p/99999 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #x/1 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1485 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1.5 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/%3Cscript%3E shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › reversed deep link #t/<i>r of a bidirectional transition loads","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":10,"pageerror: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.":54}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":10,"pageerror: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.":54}}
+{"test":"08-a11y.spec.ts › keyboard only: tab order, visible focus, unnamed buttons","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"09-screenshots.spec.ts › screenshots de","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":15,"pageerror: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.":104}}
+{"test":"09-screenshots.spec.ts › screenshots ar","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":15,"pageerror: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.":104}}
+{"test":"01-deeplinks.spec.ts › all transitions via hash: real title, scene, no errors","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › full page loads: >=100 deep links spread over all ids","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/999999 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/abc shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/-1 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #p/99999 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #x/1 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1485 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1.5 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/%3Cscript%3E shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › reversed deep link #t/<i>r of a bidirectional transition loads","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › keyboard only: tab order, visible focus, unnamed buttons","project":"mobile","status":"skipped","summary":{}}
+{"test":"09-screenshots.spec.ts › screenshots de","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":15,"pageerror: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.":104}}
+{"test":"09-screenshots.spec.ts › screenshots ar","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":15,"pageerror: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.":104}}
+{"test":"07-performance.spec.ts › load time until the first visible scene","project":"desktop","status":"passed","summary":{}}
+{"test":"07-performance.spec.ts › BufferGeometry warning: rate per second of playback and its origin","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2,"pageerror: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.":2}}
+{"test":"07-performance.spec.ts › 30 s playback: FPS and heap before/after","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"07-performance.spec.ts › leak test: 30× switching between two transitions","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"07-performance.spec.ts › load time until the first visible scene","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"07-performance.spec.ts › BufferGeometry warning: rate per second of playback and its origin","project":"mobile","status":"skipped","summary":{}}
+{"test":"07-performance.spec.ts › 30 s playback: FPS and heap before/after","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"07-performance.spec.ts › leak test: 30× switching between two transitions","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › all transitions via hash: real title, scene, no errors","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › full page loads: >=100 deep links spread over all ids","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/999999 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/abc shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/-1 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #p/99999 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #x/1 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1485 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1.5 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/%3Cscript%3E shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › reversed deep link #t/<i>r of a bidirectional transition loads","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › next chip moves to the following transition and plays it","project":"desktop","status":"passed","summary":{}}
+{"test":"02-navigation.spec.ts › course button 'Weiter mit: …' jumps to the next course technique","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › browser back/forward restores the previous transition and title","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › reload on a deep link keeps the transition","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"03-sidebar.spec.ts › menu opens and closes the sidebar (button, ✕, Escape)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › search: hits, no hits, special characters, Arabic","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › tabs Techniken / Aufgabegriffe / Positionen list entries","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › play/pause button and step thumbnails","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › keyboard: space plays, arrows step","project":"desktop","status":"passed","summary":{}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: course list, a course item opens 3D, quiz played once to the end","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: A → B computes a route and can play it","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: card opens the technique in 3D","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: every option toggled once without errors","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › About dialog opens from settings and closes","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › CoG on/off during playback: no errors, BufferGeometry warnings counted","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"06-states.spec.ts › all 16 languages: no crash, html lang/dir, RTL mirrored for Arabic","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":13}}
+{"test":"06-states.spec.ts › light/dark theme toggle","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"desktop","status":"skipped","summary":{}}
+{"test":"07-performance.spec.ts › load time until the first visible scene","project":"desktop","status":"passed","summary":{}}
+{"test":"07-performance.spec.ts › BufferGeometry warning: rate per second of playback and its origin","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"07-performance.spec.ts › 30 s playback: FPS and heap before/after","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"07-performance.spec.ts › leak test: 30× switching between two transitions","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › keyboard only: tab order, visible focus, unnamed buttons","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"09-screenshots.spec.ts › screenshots de","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":15}}
+{"test":"09-screenshots.spec.ts › screenshots ar","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":15}}
+{"test":"01-deeplinks.spec.ts › all transitions via hash: real title, scene, no errors","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › full page loads: >=100 deep links spread over all ids","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/999999 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/abc shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/-1 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #p/99999 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #x/1 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1485 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1.5 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/%3Cscript%3E shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › reversed deep link #t/<i>r of a bidirectional transition loads","project":"mobile","status":"skipped","summary":{}}
+{"test":"02-navigation.spec.ts › next chip moves to the following transition and plays it","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › course button 'Weiter mit: …' jumps to the next course technique","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › browser back/forward restores the previous transition and title","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › reload on a deep link keeps the transition","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › menu opens and closes the sidebar (button, ✕, Escape)","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › search: hits, no hits, special characters, Arabic","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › tabs Techniken / Aufgabegriffe / Positionen list entries","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › play/pause button and step thumbnails","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › keyboard: space plays, arrows step","project":"mobile","status":"passed","summary":{}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: course list, a course item opens 3D, quiz played once to the end","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: A → B computes a route and can play it","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: card opens the technique in 3D","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: every option toggled once without errors","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › About dialog opens from settings and closes","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › CoG on/off during playback: no errors, BufferGeometry warnings counted","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"06-states.spec.ts › all 16 languages: no crash, html lang/dir, RTL mirrored for Arabic","project":"mobile","status":"skipped","summary":{}}
+{"test":"06-states.spec.ts › light/dark theme toggle","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"07-performance.spec.ts › load time until the first visible scene","project":"mobile","status":"passed","summary":{}}
+{"test":"07-performance.spec.ts › BufferGeometry warning: rate per second of playback and its origin","project":"mobile","status":"skipped","summary":{}}
+{"test":"07-performance.spec.ts › 30 s playback: FPS and heap before/after","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"07-performance.spec.ts › leak test: 30× switching between two transitions","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › keyboard only: tab order, visible focus, unnamed buttons","project":"mobile","status":"skipped","summary":{}}
+{"test":"09-screenshots.spec.ts › screenshots de","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":15}}
+{"test":"09-screenshots.spec.ts › screenshots ar","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":15}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › axe: all states (de, dark)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (de, dark)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › axe: all states (de, dark)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › keyboard only: tab order, visible focus, unnamed buttons","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (de, dark)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › keyboard only: tab order, visible focus, unnamed buttons","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › keyboard only: tab order, visible focus, unnamed buttons","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"08-a11y.spec.ts › keyboard only: tab order, visible focus, unnamed buttons","project":"mobile","status":"skipped","summary":{}}
+{"test":"03-sidebar.spec.ts › menu opens and closes the sidebar (button, ✕, Escape)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › search: hits, no hits, special characters, Arabic","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › tabs Techniken / Aufgabegriffe / Positionen list entries","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › CoG on/off during playback: no errors, BufferGeometry warnings counted","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"06-states.spec.ts › all 16 languages: no crash, html lang/dir, RTL mirrored for Arabic","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":13}}
+{"test":"06-states.spec.ts › light/dark theme toggle","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"desktop","status":"skipped","summary":{}}
+{"test":"03-sidebar.spec.ts › menu opens and closes the sidebar (button, ✕, Escape)","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › search: hits, no hits, special characters, Arabic","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › tabs Techniken / Aufgabegriffe / Positionen list entries","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › CoG on/off during playback: no errors, BufferGeometry warnings counted","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"06-states.spec.ts › all 16 languages: no crash, html lang/dir, RTL mirrored for Arabic","project":"mobile","status":"skipped","summary":{}}
+{"test":"06-states.spec.ts › light/dark theme toggle","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"03-sidebar.spec.ts › search: hits, no hits, special characters, Arabic","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › search: hits, no hits, special characters, Arabic","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › all transitions via hash: real title, scene, no errors","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › full page loads: >=100 deep links spread over all ids","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/999999 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/abc shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/-1 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #p/99999 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #x/1 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1485 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1.5 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/%3Cscript%3E shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › reversed deep link #t/<i>r of a bidirectional transition loads","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › all transitions via hash: real title, scene, no errors","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › full page loads: >=100 deep links spread over all ids","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/999999 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/abc shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/-1 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #p/99999 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #x/1 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1485 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1.5 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/%3Cscript%3E shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › reversed deep link #t/<i>r of a bidirectional transition loads","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › switching from a scene to an invalid link leaves nothing of the old scene playable","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › switching from a scene to an invalid link leaves nothing of the old scene playable","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › switching from a scene to an invalid link leaves nothing of the old scene playable","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › switching from a scene to an invalid link leaves nothing of the old scene playable","project":"mobile","status":"skipped","summary":{}}
+{"test":"06-states.spec.ts › mobile portrait: the directed camera keeps both fighters in the picture","project":"mobile","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"06-states.spec.ts › mobile portrait: the directed camera keeps both fighters in the picture","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Einstellungen: every option toggled once without errors","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › opening help from the settings closes the settings popover","project":"desktop","status":"timedOut","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › jumping from a studio card returns focus to the studio button","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › opening help from the settings closes the settings popover","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: course list, a course item opens 3D, quiz played once to the end","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: A → B computes a route and can play it","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: card opens the technique in 3D","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Einstellungen: every option toggled once without errors","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › About dialog opens from settings and closes","project":"desktop","status":"passed","summary":{}}
+{"test":"05-dialogs.spec.ts › opening help from the settings closes the settings popover","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › jumping from a studio card returns focus to the studio button","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: course list, a course item opens 3D, quiz played once to the end","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: A → B computes a route and can play it","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: card opens the technique in 3D","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: every option toggled once without errors","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › About dialog opens from settings and closes","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › opening help from the settings closes the settings popover","project":"mobile","status":"skipped","summary":{}}
+{"test":"05-dialogs.spec.ts › jumping from a studio card returns focus to the studio button","project":"mobile","status":"skipped","summary":{}}
+{"test":"05-dialogs.spec.ts › the outfit switch is only active for the look it changes (solid)","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Einstellungen: every option toggled once without errors","project":"desktop","status":"timedOut","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › the outfit switch is only active for the look it changes (solid)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Einstellungen: every option toggled once without errors","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Einstellungen: every option toggled once without errors","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › landing page shows the counts of the loaded data","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › landing page shows the counts of the loaded data","project":"desktop","status":"passed","summary":{}}
+{"test":"05-dialogs.spec.ts › quiz: a technique is mastered only after right answers in two runs","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › quiz: a technique is mastered only after right answers in two runs","project":"desktop","status":"failed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › all transitions via hash: real title, scene, no errors","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › full page loads: >=100 deep links spread over all ids","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/999999 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/abc shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/-1 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #p/99999 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #x/1 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1485 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1.5 shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/%3Cscript%3E shows the invalid-link card","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › switching from a scene to an invalid link leaves nothing of the old scene playable","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"01-deeplinks.spec.ts › reversed deep link #t/<i>r of a bidirectional transition loads","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › next chip moves to the following transition and plays it","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › course button 'Weiter mit: …' jumps to the next course technique","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › browser back/forward restores the previous transition and title","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › reload on a deep link keeps the transition","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"03-sidebar.spec.ts › menu opens and closes the sidebar (button, ✕, Escape)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › search: hits, no hits, special characters, Arabic","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › tabs Techniken / Aufgabegriffe / Positionen list entries","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › play/pause button and step thumbnails","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › keyboard: space plays, arrows step","project":"desktop","status":"passed","summary":{}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: course list, a course item opens 3D, quiz played once to the end","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: A → B computes a route and can play it","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: card opens the technique in 3D","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: every option toggled once without errors","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › About dialog opens from settings and closes","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › opening help from the settings closes the settings popover","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › jumping from a studio card returns focus to the studio button","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › the outfit switch is only active for the look it changes (solid)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › quiz: a technique is mastered only after right answers in two runs","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › CoG on/off during playback: no errors, BufferGeometry warnings counted","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"06-states.spec.ts › all 16 languages: no crash, html lang/dir, RTL mirrored for Arabic","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":16}}
+{"test":"06-states.spec.ts › light/dark theme toggle","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"desktop","status":"skipped","summary":{}}
+{"test":"06-states.spec.ts › mobile portrait: the directed camera keeps both fighters in the picture","project":"desktop","status":"skipped","summary":{}}
+{"test":"06-states.spec.ts › landing page shows the counts of the loaded data","project":"desktop","status":"passed","summary":{}}
+{"test":"07-performance.spec.ts › load time until the first visible scene","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"07-performance.spec.ts › BufferGeometry warning: rate per second of playback and its origin","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"07-performance.spec.ts › 30 s playback: FPS and heap before/after","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"07-performance.spec.ts › leak test: 30× switching between two transitions","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › axe: all states (de, dark)","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":10}}
+{"test":"08-a11y.spec.ts › keyboard only: tab order, visible focus, unnamed buttons","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"09-screenshots.spec.ts › screenshots de","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":15}}
+{"test":"09-screenshots.spec.ts › screenshots ar","project":"desktop","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":15}}
+{"test":"01-deeplinks.spec.ts › all transitions via hash: real title, scene, no errors","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › full page loads: >=100 deep links spread over all ids","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/999999 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/abc shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/-1 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #p/99999 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #x/1 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1485 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/1.5 shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › invalid deep link #t/%3Cscript%3E shows the invalid-link card","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › switching from a scene to an invalid link leaves nothing of the old scene playable","project":"mobile","status":"skipped","summary":{}}
+{"test":"01-deeplinks.spec.ts › reversed deep link #t/<i>r of a bidirectional transition loads","project":"mobile","status":"skipped","summary":{}}
+{"test":"02-navigation.spec.ts › next chip moves to the following transition and plays it","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › course button 'Weiter mit: …' jumps to the next course technique","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › browser back/forward restores the previous transition and title","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"02-navigation.spec.ts › reload on a deep link keeps the transition","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › menu opens and closes the sidebar (button, ✕, Escape)","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › search: hits, no hits, special characters, Arabic","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"03-sidebar.spec.ts › tabs Techniken / Aufgabegriffe / Positionen list entries","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › play/pause button and step thumbnails","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"04-timeline.spec.ts › keyboard: space plays, arrows step","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: close via ×, Escape, outside click; focus returns","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Grundkurs: course list, a course item opens 3D, quiz played once to the end","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Pfad: A → B computes a route and can play it","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › Studio: card opens the technique in 3D","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"05-dialogs.spec.ts › Einstellungen: every option toggled once without errors","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › About dialog opens from settings and closes","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"05-dialogs.spec.ts › opening help from the settings closes the settings popover","project":"mobile","status":"skipped","summary":{}}
+{"test":"05-dialogs.spec.ts › jumping from a studio card returns focus to the studio button","project":"mobile","status":"skipped","summary":{}}
+{"test":"05-dialogs.spec.ts › the outfit switch is only active for the look it changes (solid)","project":"mobile","status":"skipped","summary":{}}
+{"test":"05-dialogs.spec.ts › quiz: a technique is mastered only after right answers in two runs","project":"mobile","status":"skipped","summary":{}}
+{"test":"06-states.spec.ts › CoG on/off during playback: no errors, BufferGeometry warnings counted","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › direct-link toast: 'Überspringen' persists across reload and language change; mobile overlap","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"06-states.spec.ts › all 16 languages: no crash, html lang/dir, RTL mirrored for Arabic","project":"mobile","status":"skipped","summary":{}}
+{"test":"06-states.spec.ts › light/dark theme toggle","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"06-states.spec.ts › mobile layout: no horizontal scroll, no overlap, touch targets >= 44px","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":2}}
+{"test":"06-states.spec.ts › mobile portrait: the directed camera keeps both fighters in the picture","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":3}}
+{"test":"06-states.spec.ts › landing page shows the counts of the loaded data","project":"mobile","status":"skipped","summary":{}}
+{"test":"07-performance.spec.ts › load time until the first visible scene","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"07-performance.spec.ts › BufferGeometry warning: rate per second of playback and its origin","project":"mobile","status":"skipped","summary":{}}
+{"test":"07-performance.spec.ts › 30 s playback: FPS and heap before/after","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":1}}
+{"test":"07-performance.spec.ts › leak test: 30× switching between two transitions","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (de)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (ar)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › axe: all states (de, dark)","project":"mobile","status":"skipped","summary":{}}
+{"test":"08-a11y.spec.ts › keyboard only: tab order, visible focus, unnamed buttons","project":"mobile","status":"skipped","summary":{}}
+{"test":"09-screenshots.spec.ts › screenshots de","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":15}}
+{"test":"09-screenshots.spec.ts › screenshots ar","project":"mobile","status":"passed","summary":{"requestfailed: net::ERR_ABORTED":15}}

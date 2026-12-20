@@ -1,0 +1,414 @@
+{
+  "unreferenced": [
+    "studio/armbar.png",
+    "studio/back_escape.png",
+    "studio/guard_recovery.png",
+    "studio/hip_bump.png",
+    "studio/kimura.png",
+    "studio/knee_cut.png",
+    "studio/knee_on_belly.png",
+    "studio/pendulum.png",
+    "studio/rnc.png",
+    "studio/shrimp_escape.png",
+    "studio/triangle.png",
+    "studio/upa.png"
+  ],
+  "unreferencedBytes": 8047265,
+  "sizes": {
+    "studio/armbar.png": 674945,
+    "studio/back_escape.png": 665001,
+    "studio/guard_recovery.png": 678401,
+    "studio/hip_bump.png": 676205,
+    "studio/kimura.png": 663341,
+    "studio/knee_cut.png": 674225,
+    "studio/knee_on_belly.png": 661462,
+    "studio/pendulum.png": 675594,
+    "studio/rnc.png": 664619,
+    "studio/shrimp_escape.png": 673251,
+    "studio/triangle.png": 664395,
+    "studio/upa.png": 675826
+  },
+  "missing": [],
+  "unusedExports": [
+    {
+      "file": "apps/web/src/fallbackUi.ts",
+      "name": "StageFallbackLang",
+      "usedInsideFile": true
+    },
+    {
+      "file": "apps/web/src/fallbackUi.ts",
+      "name": "isDirectHintDismissed",
+      "usedInsideFile": true
+    },
+    {
+      "file": "apps/web/src/fallbackUi.ts",
+      "name": "dismissDirectHint",
+      "usedInsideFile": true
+    },
+    {
+      "file": "apps/web/src/fundamentalsUi.ts",
+      "name": "CourseItem",
+      "usedInsideFile": true
+    },
+    {
+      "file": "apps/web/src/fundamentalsUi.ts",
+      "name": "WHITE_BELT_COURSE",
+      "usedInsideFile": true
+    },
+    {
+      "file": "apps/web/src/landingUi.ts",
+      "name": "LandingUiOptions",
+      "usedInsideFile": true
+    },
+    {
+      "file": "apps/web/src/quizData.ts",
+      "name": "LocalizedQuizSet",
+      "usedInsideFile": true
+    },
+    {
+      "file": "apps/web/src/quizLogic.ts",
+      "name": "QuizOption",
+      "usedInsideFile": true
+    },
+    {
+      "file": "apps/web/src/quizLogic.ts",
+      "name": "QuizEvaluation",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/core/src/contact.ts",
+      "name": "Radii",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/core/src/contact.ts",
+      "name": "deepestOverlap",
+      "usedInsideFile": false
+    },
+    {
+      "file": "packages/core/src/pose.ts",
+      "name": "Reorientation",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/core/src/pose.ts",
+      "name": "SAME",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/core/src/pose.ts",
+      "name": "basicallySame",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/data/src/data.ts",
+      "name": "PositionEntry",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/data/src/data.ts",
+      "name": "TransitionEntry",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/data/src/pathfinder.ts",
+      "name": "BJJ_ALIASES",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/data/src/pathfinder.ts",
+      "name": "expandQuery",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/data/src/pathfinder.ts",
+      "name": "PositionHit",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/data/src/pathfinder.ts",
+      "name": "PathResult",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/data/src/pathfinder.ts",
+      "name": "PathOptions",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/data/src/pathfinder.ts",
+      "name": "isRestartOrTapTransition",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/data/src/search.ts",
+      "name": "normalizeText",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/data/src/search.ts",
+      "name": "SEARCH_SYNONYMS",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/data/src/search.ts",
+      "name": "GroupedSearchResults",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/data/src/search.ts",
+      "name": "SearchOptions",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/editor/src/editor-server.ts",
+      "name": "EditorServerOptions",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/editor/src/editor-server.ts",
+      "name": "buildData",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/editor/src/editor-server.ts",
+      "name": "editorHandlers",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/editor/src/editor-server.ts",
+      "name": "editorServer",
+      "usedInsideFile": false
+    },
+    {
+      "file": "packages/editor/src/editor.ts",
+      "name": "host",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/grapplemap/src/grapplemap.ts",
+      "name": "Graph",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/metrics/src/balance.ts",
+      "name": "BalanceReading",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/metrics/src/balance.ts",
+      "name": "centerOfGravity",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/metrics/src/metrics.ts",
+      "name": "BuiltinKind",
+      "usedInsideFile": false
+    },
+    {
+      "file": "packages/metrics/src/metrics.ts",
+      "name": "SubmissionMetric",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/metrics/src/metrics.ts",
+      "name": "builtinMetrics",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/metrics/src/metrics.ts",
+      "name": "createMetrics",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/metrics/src/metrics.ts",
+      "name": "isDefensiveTransition",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/athlete.ts",
+      "name": "AthletePalette",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/athlete.ts",
+      "name": "ATHLETE_PALETTES",
+      "usedInsideFile": false
+    },
+    {
+      "file": "packages/three/src/environment.ts",
+      "name": "BuiltinPlace",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/environment.ts",
+      "name": "PLACES",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/environment.ts",
+      "name": "buildEnvironment",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/loft.ts",
+      "name": "Profile",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/loft.ts",
+      "name": "Section",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/loft.ts",
+      "name": "PieceSpec",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/mannequin.ts",
+      "name": "JOINT_BALLS",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/mannequin.ts",
+      "name": "CORE_REACH",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/materials.ts",
+      "name": "BuiltinLook",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/materials.ts",
+      "name": "LOOKS",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/materials.ts",
+      "name": "TENSION_COLOR",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/viewer.ts",
+      "name": "Clip",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/viewer.ts",
+      "name": "Frame",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/three/src/viewer.ts",
+      "name": "ViewerOptions",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/atoms/button.ts",
+      "name": "ButtonKind",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/atoms/button.ts",
+      "name": "ButtonProps",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/molecules/option.ts",
+      "name": "Option",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/molecules/ref-row.ts",
+      "name": "RefRowProps",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/molecules/segmented.ts",
+      "name": "SegmentedProps",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/molecules/segmented.ts",
+      "name": "Segmented",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/molecules/slider.ts",
+      "name": "SliderProps",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/molecules/tabs.ts",
+      "name": "TabsProps",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/molecules/title-card.ts",
+      "name": "TitleCard",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/organisms/attention.ts",
+      "name": "Attention",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/organisms/customizer.ts",
+      "name": "Customizer",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/organisms/filmstrip.ts",
+      "name": "FilmstripProps",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/organisms/filmstrip.ts",
+      "name": "NextMove",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/organisms/filmstrip.ts",
+      "name": "Filmstrip",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/organisms/now-card.ts",
+      "name": "NowCardProps",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/organisms/panel.ts",
+      "name": "PanelProps",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/organisms/panel.ts",
+      "name": "Panel",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/organisms/settings.ts",
+      "name": "SettingsProps",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/organisms/settings.ts",
+      "name": "Settings",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/templates/cinema.ts",
+      "name": "CinemaParts",
+      "usedInsideFile": true
+    },
+    {
+      "file": "packages/ui/src/templates/cinema.ts",
+      "name": "Cinema",
+      "usedInsideFile": true
+    }
+  ]
+}

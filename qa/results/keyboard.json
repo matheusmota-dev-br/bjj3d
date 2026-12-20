@@ -1,0 +1,365 @@
+{
+  "seq": [
+    {
+      "el": "button#menu",
+      "name": "☰ Durchsuchen",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 12,
+      "y": 12
+    },
+    {
+      "el": "button#fund-quick-btn",
+      "name": "Grundkurs",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 906,
+      "y": 12
+    },
+    {
+      "el": "button#pf-quick-btn",
+      "name": "Pfad",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1015,
+      "y": 16
+    },
+    {
+      "el": "button#studio-quick-btn",
+      "name": "Studio",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1083,
+      "y": 16
+    },
+    {
+      "el": "button#cog-quick-btn",
+      "name": "◎ CoG",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1165,
+      "y": 16
+    },
+    {
+      "el": "button#settings-btn",
+      "name": "Einstellungen",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1234,
+      "y": 12
+    },
+    {
+      "el": "button#play",
+      "name": "Pause",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 171,
+      "y": 705
+    },
+    {
+      "el": "a#next-chip",
+      "name": "weiter →Kimura (Konter gegen S",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 949,
+      "y": 679
+    },
+    {
+      "el": "body#",
+      "name": "BJJ Atlas✕Auf dem BildschirmHi",
+      "outline": "none 3px",
+      "visible": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "el": "button#menu",
+      "name": "☰ Durchsuchen",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 12,
+      "y": 12
+    },
+    {
+      "el": "button#fund-quick-btn",
+      "name": "Grundkurs",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 906,
+      "y": 12
+    },
+    {
+      "el": "button#pf-quick-btn",
+      "name": "Pfad",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1015,
+      "y": 16
+    },
+    {
+      "el": "button#studio-quick-btn",
+      "name": "Studio",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1083,
+      "y": 16
+    },
+    {
+      "el": "button#cog-quick-btn",
+      "name": "◎ CoG",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1165,
+      "y": 16
+    },
+    {
+      "el": "button#settings-btn",
+      "name": "Einstellungen",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1234,
+      "y": 12
+    },
+    {
+      "el": "button#play",
+      "name": "Pause",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 171,
+      "y": 705
+    },
+    {
+      "el": "a#next-chip",
+      "name": "weiter →Kimura (Konter gegen S",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 949,
+      "y": 679
+    },
+    {
+      "el": "button#menu",
+      "name": "☰ Durchsuchen",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 12,
+      "y": 12
+    },
+    {
+      "el": "button#fund-quick-btn",
+      "name": "Grundkurs",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 906,
+      "y": 12
+    },
+    {
+      "el": "button#pf-quick-btn",
+      "name": "Pfad",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1015,
+      "y": 16
+    },
+    {
+      "el": "button#studio-quick-btn",
+      "name": "Studio",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1083,
+      "y": 16
+    },
+    {
+      "el": "button#cog-quick-btn",
+      "name": "◎ CoG",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1165,
+      "y": 16
+    },
+    {
+      "el": "button#settings-btn",
+      "name": "Einstellungen",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1234,
+      "y": 12
+    },
+    {
+      "el": "button#play",
+      "name": "Pause",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 171,
+      "y": 705
+    },
+    {
+      "el": "a#next-chip",
+      "name": "weiter →Kimura (Konter gegen S",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 949,
+      "y": 679
+    },
+    {
+      "el": "body#",
+      "name": "BJJ Atlas✕Auf dem BildschirmHi",
+      "outline": "none 3px",
+      "visible": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "el": "button#menu",
+      "name": "☰ Durchsuchen",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 12,
+      "y": 12
+    },
+    {
+      "el": "button#fund-quick-btn",
+      "name": "Grundkurs",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 906,
+      "y": 12
+    },
+    {
+      "el": "button#pf-quick-btn",
+      "name": "Pfad",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1015,
+      "y": 16
+    },
+    {
+      "el": "button#studio-quick-btn",
+      "name": "Studio",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1083,
+      "y": 16
+    },
+    {
+      "el": "button#cog-quick-btn",
+      "name": "◎ CoG",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1165,
+      "y": 16
+    },
+    {
+      "el": "button#settings-btn",
+      "name": "Einstellungen",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1234,
+      "y": 12
+    },
+    {
+      "el": "button#play",
+      "name": "Pause",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 171,
+      "y": 705
+    },
+    {
+      "el": "a#next-chip",
+      "name": "weiter →Kimura (Konter gegen S",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 949,
+      "y": 679
+    },
+    {
+      "el": "button#menu",
+      "name": "☰ Durchsuchen",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 12,
+      "y": 12
+    },
+    {
+      "el": "button#fund-quick-btn",
+      "name": "Grundkurs",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 906,
+      "y": 12
+    },
+    {
+      "el": "button#pf-quick-btn",
+      "name": "Pfad",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1015,
+      "y": 16
+    },
+    {
+      "el": "button#studio-quick-btn",
+      "name": "Studio",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1083,
+      "y": 16
+    },
+    {
+      "el": "button#cog-quick-btn",
+      "name": "◎ CoG",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1165,
+      "y": 16
+    },
+    {
+      "el": "button#settings-btn",
+      "name": "Einstellungen",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 1234,
+      "y": 12
+    },
+    {
+      "el": "button#play",
+      "name": "Pause",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 171,
+      "y": 705
+    },
+    {
+      "el": "a#next-chip",
+      "name": "weiter →Kimura (Konter gegen S",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 949,
+      "y": 679
+    },
+    {
+      "el": "body#",
+      "name": "BJJ Atlas✕Auf dem BildschirmHi",
+      "outline": "none 3px",
+      "visible": true,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "el": "button#menu",
+      "name": "☰ Durchsuchen",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 12,
+      "y": 12
+    },
+    {
+      "el": "button#fund-quick-btn",
+      "name": "Grundkurs",
+      "outline": "solid 2px",
+      "visible": true,
+      "x": 906,
+      "y": 12
+    }
+  ],
+  "unnamed": []
+}

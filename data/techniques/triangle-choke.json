@@ -1,0 +1,116 @@
+{
+  "id": "triangle-choke",
+  "reviewed": false,
+  "names": {
+    "en": "Switch to Triangle Choke",
+    "pt-BR": "Transição para o Triângulo",
+    "de": "Wechsel zum Triangle Choke",
+    "ar": "الانتقال إلى خنق المثلث"
+  },
+  "source": {
+    "grapplemap_line": 5244,
+    "from": "spiderweb w/ arms locked and leg control",
+    "to": "perpendicular triangle"
+  },
+  "steps": [
+    {
+      "frame": 0,
+      "text": {
+        "en": "Control the opponent from the armbar attack; their arms lock together defensively.",
+        "pt-BR": "Controle o adversário no ataque de chave de braço.",
+        "de": "Gegner im Armbar-Angriff kontrollieren; er verteidigt mit verschränkten Armen.",
+        "ar": "السيطرة على الخصم أثناء هجوم كسر الذراع عند دفاعه بذراعيه."
+      }
+    },
+    {
+      "frame": 3,
+      "text": {
+        "en": "Thread your bottom leg across and cut a sharp perpendicular angle.",
+        "pt-BR": "Passe a perna e corte um ângulo perpendicular.",
+        "de": "Bein umstellen und seitlich einen scharfen 90°-Winkel schneiden.",
+        "ar": "إدخال الساق وصنع زاوية عمودية حادة."
+      }
+    },
+    {
+      "frame": 6,
+      "text": {
+        "en": "Lock your ankle behind the knee and pull the head downward to close both carotids.",
+        "pt-BR": "Feche o tornozelo atrás do joelho e puxe a cabeça para baixo.",
+        "de": "Knöchel fest in der Kniekehle schließen und den Kopf nach unten ziehen.",
+        "ar": "إغلاق الكاحل خلف الركبة وسحب الرأس للأسفل."
+      }
+    }
+  ],
+  "note": {
+    "en": "Biomechanics: angle beats brute force. Common mistake: staying flat in front of the opponent allows them to posture up.",
+    "pt-BR": "Biomecânica: ângulo vence força bruta. Erro comum: ficar de frente sem ângulo.",
+    "de": "Biomechanik: Winkel schlägt Kraft. Häufiger Fehler: flach vor dem Gegner liegen bleiben, sodass er sich aufrichtet.",
+    "ar": "الميكانيكا الحيوية: الزاوية أهم من القوة. الخطأ الشائع: البقاء مسطحاً أمام الخصم."
+  },
+  "belt": "blue",
+  "giMode": [
+    "gi",
+    "nogi"
+  ],
+  "defensive": false,
+  "perspective": {
+    "bottom": {
+      "de": "Triangle-Übergang aus Armbar-Kette",
+      "en": "Triangle transition from armbar chain",
+      "ar": "الانتقال إلى المثلث من سلسلة كسر الذراع"
+    },
+    "top": {
+      "de": "Kopf- und Armisolation (Escape nötig)",
+      "en": "Head and arm trapped (posture escape needed)",
+      "ar": "حبس الرأس والذراع (دفاع)"
+    }
+  },
+  "prerequisites": [
+    {
+      "de": "Ein Arm innen, ein Arm außen",
+      "en": "One arm in, one arm out",
+      "ar": "ذراع واحدة بالداخل والأخرى بالخارج"
+    },
+    {
+      "de": "Gefangener Arm über die Brust gekreuzt",
+      "en": "Trapped arm dragged across chest",
+      "ar": "سحب الذراع المحبوسة عبر الصدر"
+    },
+    {
+      "de": "Seitlicher Winkel bis ins Ohr schauen",
+      "en": "Cut angle until looking into ear",
+      "ar": "صنع زاوية جانبية نحو الأذن"
+    }
+  ],
+  "grip": {
+    "de": "Schienbein/Knöchel sichern (eigenes Bein), andere Hand zieht den Kopf am Hinterkopf (oder Collar-Grip im Gi)",
+    "en": "Anchor own shin, opposite hand pulls crown of head (or collar in Gi)",
+    "ar": "تثبيت الساق وسحب الرأس باليد الأخرى"
+  },
+  "timing": {
+    "de": "Beim Herausziehen eines Arms sofort Hüfte hochwerfen und Winkel schneiden",
+    "en": "Shoot hips high the moment one arm separates",
+    "ar": "رفع الورك فور انفصال إحدى الذراعين"
+  },
+  "pressure": {
+    "de": "Knie zusammenführen, Füße anziehen (Flex), kein krampfhaftes Zerren",
+    "en": "Pinch knees inward, flex feet, apply steady lateral compression",
+    "ar": "ضم الركبتين وثني القدمين بضغط جانبي ثابت"
+  },
+  "rules": {
+    "whiteBeltGi": true,
+    "whiteBeltNoGi": true,
+    "asOf": "IBJJF 2024 (Orientierung)",
+    "note": {
+      "de": "Erlaubt für White Belts (bei Jugendlichen ohne Ziehen am Kopf prüfen).",
+      "en": "Legal for adult white belts (check youth head-pull restrictions).",
+      "ar": "مسموح للحزام الأبيض للبالغين."
+    }
+  },
+  "status": "entwurf",
+  "variantNote": {
+    "de": "Animation zeigt den Wechsel aus dem Spiderweb (Armbar-Position mit verschränkten Armen) ins Triangle, nicht direkt aus der Closed Guard.",
+    "en": "Animation shows the switch from Spiderweb (armbar position with locked arms) to the triangle, not directly from closed guard.",
+    "ar": "تعرض الحركة الانتقال من وضعية Spiderweb (قفل الكوع مع تشابك الذراعين) إلى المثلث، وليس مباشرة من Closed Guard."
+  }
+}

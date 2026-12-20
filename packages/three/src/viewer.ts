@@ -3,11 +3,14 @@
 
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 import { isReoriented, JOINTS, mirror, reorient, type Joint, type Pose } from "@bjj3d/core";
 import { builtinPlaces, type Environment, type Place, type PlaceDef, type Theme } from "./environment.ts";
 import { BELT_COLORS, Mannequin, type Belt, type Paint } from "./mannequin.ts";
+import { Athlete, type Outfit } from "./athlete.ts";
+export type { Outfit };
 import { builtinLooks, sharedUniforms, type Look, type LookDef, type SharedUniforms } from "./materials.ts";
-import { defaultMetrics, landmarksFromPlayer, type Kind, type Landmarks, type MetricRegistry, type Reading, type Side } from "@bjj3d/metrics";
+import { computeBalance, defaultMetrics, landmarksFromPlayer, type Kind, type Landmarks, type MetricRegistry, type Reading, type Side } from "@bjj3d/metrics";
 
 /** Player 0 is amber, player 1 blue, for as long as a chain of transitions goes on. */
 export const COLORS = ["#f2b544", "#5fb4ff"] as const;
@@ -41,6 +44,7 @@ export interface Style { build: number; belt: Belt }
 
 interface Fighter {
   mannequin: Mannequin;
+  athlete: Athlete;
   uniforms: SharedUniforms;
   style: Style;
   paints: Partial<Record<Look, Paint>>;
@@ -89,6 +93,21 @@ export class Viewer {
   loop = false;
   mirrored = false;
   look: Look = "solid";
+  outfit: Outfit = "nogi";
+  /** Fires once the live rigged athlete GLBs finish loading. */
+  onAthletesReady: () => void = () => {};
+  private athletesNotified = false;
+
+  setOutfit(outfit: Outfit) {
+    if (this.outfit === outfit) return;
+    this.outfit = outfit;
+    let remaining = this.fighters.length;
+    const done = () => {
+      remaining--;
+      if (remaining <= 0) this.onAthletesReady();
+    };
+    for (const f of this.fighters) f.athlete.setOutfit(outfit, done);
+  }
   cameraMode: CameraMode = "directed";
   visible: [boolean, boolean] = [true, true];
   onFrame: (f: Frame) => void = () => {};
@@ -99,6 +118,56 @@ export class Viewer {
   private impact: { t: number; joint: THREE.Vector3; started: boolean } | null = null;
   private impactDone = false;
   private sticks: THREE.LineSegments | null = null;
+  showBalance = false;
+  private balanceVisuals: {
+    group: THREE.Group;
+    cog: THREE.Mesh;
+    drop: THREE.Line;
+    ring: THREE.Mesh;
+    hull: THREE.LineLoop;
+    hullMat: THREE.LineBasicMaterial;
+    color: number;
+  }[] = [];
+
+  private ensureBalanceVisuals() {
+    if (this.balanceVisuals.length) return;
+    const cols = [0xf2b544, 0x5fb4ff];
+    for (let i = 0; i < 2; i++) {
+      const color = cols[i];
+      const group = new THREE.Group();
+      const cog = new THREE.Mesh(
+        new THREE.SphereGeometry(0.036, 18, 14),
+        new THREE.MeshBasicMaterial({ color, depthTest: false, transparent: true, opacity: 0.95 })
+      );
+      cog.renderOrder = 25;
+      const drop = new THREE.Line(
+        new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]),
+        new THREE.LineBasicMaterial({ color, transparent: true, opacity: 0.72 })
+      );
+      const ring = new THREE.Mesh(
+        new THREE.RingGeometry(0.032, 0.056, 32),
+        new THREE.MeshBasicMaterial({ color, side: THREE.DoubleSide, transparent: true, opacity: 0.85 })
+      );
+      ring.rotation.x = -Math.PI / 2;
+      ring.position.y = 0.009;
+      const hullMat = new THREE.LineBasicMaterial({ color, transparent: true, opacity: 0.72 });
+      const maxHullPts = 24;
+      const hullGeom = new THREE.BufferGeometry();
+      hullGeom.setAttribute("position", new THREE.BufferAttribute(new Float32Array(maxHullPts * 3), 3));
+      hullGeom.setDrawRange(0, 0);
+      const hull = new THREE.LineLoop(hullGeom, hullMat);
+      group.add(cog, drop, ring, hull);
+      group.visible = false;
+      this.scene.add(group);
+      this.balanceVisuals.push({ group, cog, drop, ring, hull, hullMat, color });
+    }
+  }
+
+  setShowBalance(on: boolean) {
+    this.showBalance = Boolean(on);
+    if (this.showBalance) this.ensureBalanceVisuals();
+    for (const bv of this.balanceVisuals) bv.group.visible = this.showBalance;
+  }
 
   private onPointerDown = () => { if (this.cameraMode === "directed" && this.studio === null) this.onGrab(); };
   private onResize = () => this.resize();
@@ -115,6 +184,12 @@ export class Viewer {
     this.belts = { ...BELT_COLORS, ...options.belts };
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: options.preserveDrawingBuffer ?? true });
     this.renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    this.renderer.toneMappingExposure = 1.06;
+    const pmrem = new THREE.PMREMGenerator(this.renderer);
+    this.scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+    this.scene.environmentIntensity = 0.36;
+    pmrem.dispose();
     this.scene.background = new THREE.Color("#0e1726");
     this.controls = new OrbitControls(this.camera, canvas);
     this.controls.enableDamping = true;
@@ -122,23 +197,32 @@ export class Viewer {
 
     this.renderer.shadowMap.enabled = true;
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-    this.hemi = new THREE.HemisphereLight("#dfe8f5", "#24324a", 1.4);
-    const key = new THREE.DirectionalLight("#ffffff", 2.2);
-    key.position.set(1.5, 4, 2);
+    this.hemi = new THREE.HemisphereLight("#e2ecfa", "#1c283b", 1.35);
+    const key = new THREE.DirectionalLight("#fff6e8", 2.45);
+    key.position.set(1.8, 4.2, 2.2);
     key.castShadow = true;
     key.shadow.mapSize.set(2048, 2048);
     Object.assign(key.shadow.camera, { left: -2.5, right: 2.5, top: 2.5, bottom: -2.5, near: 0.5, far: 10 });
     key.shadow.bias = -0.0005;
     key.shadow.normalBias = 0.02;
     this.key = key;
-    const fill = new THREE.DirectionalLight("#9fb8ff", 0.6);
-    fill.position.set(-2, 2, -1.5);
-    this.scene.add(this.hemi, key, key.target, fill);
+    const fill = new THREE.DirectionalLight("#93c5fd", 0.72);
+    fill.position.set(-2.4, 2.2, -1.6);
+    const rim = new THREE.DirectionalLight("#bae6fd", 0.92);
+    rim.position.set(-0.6, 2.8, -3.2);
+    this.scene.add(this.hemi, key, key.target, fill, rim);
 
-    this.fighters = COLORS.map(() => {
+    this.fighters = COLORS.map((_, idx) => {
       const mannequin = new Mannequin();
-      this.scene.add(mannequin.group);
-      return { mannequin, uniforms: sharedUniforms(), style: { build: 1, belt: "white" as Belt }, paints: {} };
+      const athlete = new Athlete(idx, "models/bjj_fighter_nogi.glb");
+      athlete.onReady = () => {
+        if (!this.athletesNotified && this.fighters.every((x) => x.athlete.isReady)) {
+          this.athletesNotified = true;
+          this.onAthletesReady();
+        }
+      };
+      this.scene.add(mannequin.group, athlete.group);
+      return { mannequin, athlete, uniforms: sharedUniforms(), style: { build: 1, belt: "white" as Belt }, paints: {} };
     });
     this.setLook(this.look);
     canvas.addEventListener("pointerdown", this.onPointerDown);
@@ -335,9 +419,7 @@ export class Viewer {
     const from = this.cameraMode;
     this.cameraMode = mode;
     this.controls.enabled = mode === "free";
-    // A grappler's view is mostly the opponent at arm's length: a wide lens shows more of it.
-    this.camera.fov = mode.startsWith("eyes") ? 80 : 40;
-    this.camera.updateProjectionMatrix();
+    this.applyFov();
     if (mode === "free" && from !== "directed") this.frameCamera(true);
     if (mode === "directed") { this.lastKey = -1; this.directedJump = from !== "free"; this.eased.position.copy(this.camera.position); this.eased.target.copy(this.controls.target); }
   }
@@ -426,17 +508,36 @@ export class Viewer {
     canvas.height = height;
     const ctx = canvas.getContext("2d")!;
     const image = ctx.createImageData(width, height);
-    const saved = { azimuth: this.azimuth, sticks: this.sticks?.visible ?? false, target: this.target, aspect: this.camera.aspect };
+    const saved = { azimuth: this.azimuth, sticks: this.sticks?.visible ?? false, target: this.target, aspect: this.camera.aspect, fov: this.camera.fov };
     if (this.sticks) this.sticks.visible = false;
+    for (const bv of this.balanceVisuals) bv.group.visible = false;
     this.target = target;
-    this.camera.aspect = cam.aspect; // fitDistance reads the live camera's aspect
+    this.camera.aspect = cam.aspect; // fitDistance reads the live camera's aspect and lens
+    this.camera.fov = cam.fov;
     const out: string[] = [];
     for (const l of frames) {
-      this.fighters.forEach((f, p) => { f.mannequin.pose(l[p]); f.mannequin.group.visible = true; f.uniforms.tension.value = 0; f.uniforms.intensity.value = 1; });
+      this.fighters.forEach((f, p) => {
+        const useAthlete = this.look === "solid" && f.athlete.isReady;
+        f.athlete.group.visible = useAthlete;
+        f.mannequin.group.visible = !useAthlete;
+        if (useAthlete) {
+          f.athlete.setBuild(f.style.build);
+          f.athlete.pose(l[p]);
+          f.athlete.setTension(0);
+        } else {
+          f.mannequin.pose(l[p]);
+        }
+        f.uniforms.tension.value = 0;
+        f.uniforms.intensity.value = 1;
+      });
       if (target) {
         const u = this.fighters[target.player].uniforms;
-        u.tension.value = this.metrics.get(target.kind).read(l[target.player], l[1 - target.player], target.side).value;
+        const val = this.metrics.get(target.kind).read(l[target.player], l[1 - target.player], target.side).value;
+        u.tension.value = val;
         u.tensionCenter.value.copy(this.metrics.get(target.kind).glowPoint(l[target.player], target.side));
+        if (this.look === "solid" && this.fighters[target.player].athlete.isReady) {
+          this.fighters[target.player].athlete.setTension(val);
+        }
       }
       const mid = l[0].MidHip.clone().add(l[1].MidHip).multiplyScalar(0.5);
       this.key.target.position.copy(mid);
@@ -457,6 +558,7 @@ export class Viewer {
     this.azimuth = saved.azimuth;
     this.target = saved.target;
     this.camera.aspect = saved.aspect;
+    this.camera.fov = saved.fov;
     if (this.sticks) this.sticks.visible = saved.sticks;
     return out;
   }
@@ -531,10 +633,23 @@ export class Viewer {
     this.resize();
   }
 
+  /**
+   * The lens for the mode. A grappler's view is mostly the opponent at arm's length: a wide lens shows more of it.
+   * On a portrait screen the other views open the lens vertically until it is as wide as a square screen's, rather
+   * than backing the camera off: in a room it would stop at the wall (5.2 m in the gym) and crop the fighters.
+   */
+  private applyFov() {
+    const base = this.cameraMode.startsWith("eyes") ? 80 : 40;
+    const a = this.camera.aspect;
+    this.camera.fov = base === 40 && a < 1 ? THREE.MathUtils.radToDeg(2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(base) / 2) / a)) : base;
+    this.camera.updateProjectionMatrix();
+  }
+
   private resize() {
     const w = this.canvas.clientWidth, h = this.canvas.clientHeight;
     this.renderer.setSize(w, h, false);
     this.camera.aspect = w / h;
+    this.applyFov();
     if (this.shift) this.camera.setViewOffset(w, h, -this.shift, 0, w, h);
     else this.camera.clearViewOffset();
     this.camera.updateProjectionMatrix();
@@ -570,8 +685,16 @@ export class Viewer {
 
     const l = [0, 1].map((p) => this.landmarksAt(this.time, p));
     this.fighters.forEach((f, p) => {
-      f.mannequin.pose(l[p]);
-      f.mannequin.group.visible = this.visible[p];
+      const useAthlete = this.look === "solid" && f.athlete.isReady && this.cameraMode !== `eyes${p}`;
+      f.athlete.group.visible = this.visible[p] && useAthlete;
+      f.mannequin.group.visible = this.visible[p] && !useAthlete;
+      if (useAthlete) {
+        f.athlete.setBuild(f.style.build);
+        f.athlete.pose(l[p]);
+        f.athlete.setTension(0);
+      } else {
+        f.mannequin.pose(l[p]);
+      }
       f.uniforms.tension.value = 0;
       // Through someone's eyes their own body fills the lens; keep it faint.
       f.uniforms.intensity.value = this.cameraMode === `eyes${p}` ? 0.12 : 1;
@@ -586,6 +709,9 @@ export class Viewer {
       const u = this.fighters[player].uniforms;
       u.tension.value = this.visible[player] ? reading.value : 0;
       u.tensionCenter.value.copy(pos);
+      if (this.look === "solid" && this.fighters[player].athlete.isReady) {
+        this.fighters[player].athlete.setTension(this.visible[player] ? reading.value : 0);
+      }
       if (reading.danger && this.playing && this.impactEffect && !this.impactDone && !this.impact) {
         this.impact = { t: 0, joint: pos.clone(), started: false };
         this.impactDone = true;
@@ -598,6 +724,33 @@ export class Viewer {
       let k = 0;
       for (const p of l) for (const [x, y] of STICKS) { a.setXYZ(k++, p[x].x, p[x].y, p[x].z); a.setXYZ(k++, p[y].x, p[y].y, p[y].z); }
       a.needsUpdate = true;
+    }
+    if (this.showBalance) {
+      this.ensureBalanceVisuals();
+      for (let i = 0; i < 2; i++) {
+        const bv = this.balanceVisuals[i];
+        const shown = this.visible[i];
+        bv.group.visible = shown;
+        if (!shown) continue;
+        const b = computeBalance(l[i]);
+        bv.cog.position.copy(b.cog);
+        const dp = bv.drop.geometry.getAttribute("position") as THREE.BufferAttribute;
+        dp.setXYZ(0, b.cog.x, b.cog.y, b.cog.z);
+        dp.setXYZ(1, b.cog.x, 0.01, b.cog.z);
+        dp.needsUpdate = true;
+        bv.ring.position.set(b.cog.x, 0.01, b.cog.z);
+        const count = Math.min(b.base.length, 24);
+        const hp = bv.hull.geometry.getAttribute("position") as THREE.BufferAttribute;
+        for (let k = 0; k < count; k++) {
+          hp.setXYZ(k, b.base[k].x, b.base[k].y, b.base[k].z);
+        }
+        bv.hull.geometry.setDrawRange(0, count);
+        hp.needsUpdate = true;
+        bv.hullMat.color.setHex(b.stable ? bv.color : 0xfb7185);
+        (bv.ring.material as THREE.MeshBasicMaterial).color.setHex(b.stable ? bv.color : 0xfb7185);
+      }
+    } else if (this.balanceVisuals.length) {
+      for (const bv of this.balanceVisuals) bv.group.visible = false;
     }
     const mid = l[0].MidHip.clone().add(l[1].MidHip).multiplyScalar(0.5);
     this.key.target.position.copy(mid);
@@ -617,12 +770,23 @@ export class Viewer {
   private tickStudio(dt: number) {
     this.fighters.forEach((f, p) => {
       const shown = p === this.studio;
-      f.mannequin.group.visible = shown;
-      if (shown && this.studioLandmarks) f.mannequin.pose(this.studioLandmarks);
+      const useAthlete = this.look === "solid" && f.athlete.isReady;
+      f.athlete.group.visible = shown && useAthlete;
+      f.mannequin.group.visible = shown && !useAthlete;
+      if (shown && this.studioLandmarks) {
+        if (useAthlete) {
+          f.athlete.setBuild(f.style.build);
+          f.athlete.pose(this.studioLandmarks);
+          f.athlete.setTension(0);
+        } else {
+          f.mannequin.pose(this.studioLandmarks);
+        }
+      }
       f.uniforms.tension.value = 0;
       f.uniforms.intensity.value = 1;
     });
     if (this.sticks) this.sticks.visible = false;
+    for (const bv of this.balanceVisuals) bv.group.visible = false;
     if (this.camAnim) {
       const a = this.camAnim;
       a.t = Math.min(1, a.t + dt / 0.7);

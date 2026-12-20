@@ -3,7 +3,8 @@
   "reviewed": false,
   "names": {
     "en": "Armbar from knee on belly",
-    "pt-BR": "Chave de braço do joelho na barriga"
+    "pt-BR": "Chave de braço do joelho na barriga",
+    "de": "Armbar aus Knee on Belly"
   },
   "source": {
     "grapplemap_line": 14237,
@@ -15,29 +16,89 @@
       "frame": 0,
       "text": {
         "en": "Knee on belly; the opponent pushes with the near arm.",
-        "pt-BR": "Joelho na barriga; o adversário empurra com o braço de perto."
+        "pt-BR": "Joelho na barriga; o adversário empurra com o braço de perto.",
+        "de": "Knee on Belly; der Gegner drückt mit dem nahen Arm."
       }
     },
     {
       "frame": 3,
       "text": {
         "en": "Trap the arm and step the far leg around the head.",
-        "pt-BR": "Prenda o braço e passe a perna de longe em volta da cabeça."
+        "pt-BR": "Prenda o braço e passe a perna de longe em volta da cabeça.",
+        "de": "Arm einklemmen und mit dem fernen Bein um den Kopf steigen."
       }
     },
     {
       "frame": 6,
       "text": {
         "en": "Sit close to the shoulder and fall back.",
-        "pt-BR": "Sente perto do ombro e caia para trás."
+        "pt-BR": "Sente perto do ombro e caia para trás.",
+        "de": "Eng an der Schulter absetzen und nach hinten fallen."
       }
     },
     {
       "frame": 8,
       "text": {
         "en": "Knees together, thumb up, hips rise against the elbow.",
-        "pt-BR": "Joelhos fechados, polegar para cima, quadril sobe contra o cotovelo."
+        "pt-BR": "Joelhos fechados, polegar para cima, quadril sobe contra o cotovelo.",
+        "de": "Knie eng zusammen, Daumen nach oben, Hüfte gegen den Ellbogen anheben."
       }
     }
-  ]
+  ],
+  "belt": "blue",
+  "giMode": [
+    "gi",
+    "nogi"
+  ],
+  "defensive": false,
+  "perspective": {
+    "top": {
+      "de": "Spinning Armbar aus Knee on Belly",
+      "en": "Spinning armbar from knee on belly",
+      "ar": "كسر الذراع من الركبة على البطن"
+    },
+    "bottom": {
+      "de": "Nicht mit gestrecktem Arm wegschieben!",
+      "en": "Never push straight-armed on the knee",
+      "ar": "لا تدفع الركبة بذراع ممدودة"
+    }
+  },
+  "prerequisites": [
+    {
+      "de": "Kontrolle über den drückenden Arm",
+      "en": "Control over the framing/pushing arm",
+      "ar": "السيطرة على الذراع الدافعة"
+    },
+    {
+      "de": "Brustdruck beim Schritt um den Kopf",
+      "en": "Chest pressure while stepping around the head",
+      "ar": "ضغط الصدر أثناء الالتفاف حول الرأس"
+    }
+  ],
+  "grip": {
+    "de": "Handgelenk nah am eigenen Brustbein fixieren; im Gi optional Far-Collar-Zug",
+    "en": "Pin wrist tight to sternum; optional far-collar pull in Gi",
+    "ar": "تثبيت الرسغ عند الصدر مع إمكانية سحب الياقة في البدلة"
+  },
+  "timing": {
+    "de": "Im Moment des Wegdrückens eng eindrehen, ohne Gewicht vom Brustkorb zu nehmen",
+    "en": "Spin the instant bottom frames and pushes; keep chest heavy",
+    "ar": "ادر فوراً عند دفع الخصم مع إبقاء الضغط على الصدر"
+  },
+  "pressure": {
+    "de": "Gewicht tief über der Schulter halten, erst im Sitzen dosiert die Hüfte anheben",
+    "en": "Keep weight low over the shoulder; bridge slowly only once seated tight",
+    "ar": "إبقاء الوزن منخفضاً فوق الكتف ثم رفع الورك تدريجياً"
+  },
+  "rules": {
+    "whiteBeltGi": true,
+    "whiteBeltNoGi": true,
+    "asOf": "IBJJF 2024 (Orientierung)",
+    "note": {
+      "de": "Erlaubt für White Belts im Gi & No-Gi (kontrolliert ausführen).",
+      "en": "Legal for white belts in Gi & No-Gi (finish with control).",
+      "ar": "مسموح للحزام الأبيض في البدلة وبدون بدلة."
+    }
+  },
+  "status": "entwurf"
 }

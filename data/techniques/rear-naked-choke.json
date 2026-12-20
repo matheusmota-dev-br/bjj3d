@@ -1,0 +1,111 @@
+{
+  "id": "rear-naked-choke",
+  "reviewed": false,
+  "names": {
+    "en": "Rear Naked Choke (arm trapped)",
+    "pt-BR": "Mata-leão (braço preso)",
+    "de": "Rear Naked Choke (Arm isoliert)",
+    "ar": "الخنق الخلفي العاري (مع حبس الذراع)"
+  },
+  "source": {
+    "grapplemap_line": 6231,
+    "from": "back w/ arm trapped",
+    "to": "rear naked choke w/ arm trapped"
+  },
+  "steps": [
+    {
+      "frame": 0,
+      "text": {
+        "en": "Back control with one defending arm trapped inside the leg hook.",
+        "pt-BR": "Pegada pelas costas com um braço do adversário preso.",
+        "de": "Back Control mit einem durch deinen Haken isolierten Verteidigungsarm.",
+        "ar": "السيطرة من الخلف مع حبس إحدى ذراعي الدفاع."
+      }
+    },
+    {
+      "frame": 2,
+      "text": {
+        "en": "Slide the choking forearm cleanly under the chin, aligning elbow with the sternum.",
+        "pt-BR": "Encaixe o antebraço sob o queixo alinhando o cotovelo ao peito.",
+        "de": "Würger-Unterarm sauber unter das Kinn führen, Ellbogen mittig vor dem Brustbein.",
+        "ar": "تمرير ساعد الخنق تحت الذقن مع محاذاة المرفق لوسط الصدر."
+      }
+    },
+    {
+      "frame": 4,
+      "text": {
+        "en": "Lock behind the head, retract shoulders, and squeeze steadily along both sides of the neck.",
+        "pt-BR": "Feche atrás da cabeça, contraia os ombros e aperte lateralmente.",
+        "de": "Hand hinter dem Kopf verankern, Schultern zurückziehen und beidseitig kontrolliert schließen.",
+        "ar": "تثبيت اليد خلف الرأس وسحب الكتفين للخلف والإغلاق المتوازن."
+      }
+    }
+  ],
+  "note": {
+    "en": "Biomechanics: rotational compression closes both carotid arteries symmetrically. Common mistake: pulling straight back on the throat.",
+    "pt-BR": "Biomecânica: compressão simétrica das carótidas.",
+    "de": "Biomechanik: symmetrische seitliche Kompression beider Halsschlagadern. Häufiger Fehler: nur frontal auf den Kehlkopf drücken.",
+    "ar": "الميكانيكا الحيوية: ضغط متناظر يغلق الشريانين السباتيين."
+  },
+  "belt": "white",
+  "giMode": [
+    "gi",
+    "nogi"
+  ],
+  "defensive": false,
+  "perspective": {
+    "top": {
+      "de": "Back-Finish mit isoliertem Arm",
+      "en": "Back control finish with arm trapped",
+      "ar": "إنهاء من الخلف مع حبس الذراع"
+    },
+    "bottom": {
+      "de": "Hand-Fighting & Schulter auf die Matte",
+      "en": "Hand-fighting and shoulders to mat",
+      "ar": "قتال الأيدي ومحاولة الهروب للظهر"
+    }
+  },
+  "prerequisites": [
+    {
+      "de": "Stabile Back Control (Brust an Rücken)",
+      "en": "Tight chest-to-back control",
+      "ar": "السيطرة القوية الصدر بالظهر"
+    },
+    {
+      "de": "Ein Verteidigungsarm durch Haken isoliert",
+      "en": "One defending arm trapped with hook",
+      "ar": "حبس ذراع الدفاع بالقدم"
+    },
+    {
+      "de": "Ellbogen mittig unter dem Kinn",
+      "en": "Elbow aligned directly under chin",
+      "ar": "محاذاة المرفق مباشرة تحت الذقن"
+    }
+  ],
+  "grip": {
+    "de": "Bizeps und Unterarm formen ein V um den Hals (Druck auf die Halsseiten, nicht auf die Luftröhre); Hand flach hinter den Hinterkopf",
+    "en": "Form a V around the neck with biceps and forearm (pressure on the sides of the neck, not the windpipe); palm flat behind the head",
+    "ar": "شكّل حرف V حول الرقبة بالعضلة والساعد (الضغط على جانبي الرقبة لا على القصبة الهوائية)؛ راحة اليد مسطحة خلف الرأس"
+  },
+  "timing": {
+    "de": "Erst den Verteidigungsarm mit dem Haken fangen, dann entspannt unter das Kinn arbeiten",
+    "en": "Trap defending arm first, then patiently thread under the chin",
+    "ar": "حبس ذراع الدفاع أولاً ثم التمرير الهادئ تحت الذقن"
+  },
+  "pressure": {
+    "de": "Tief ausatmen, Brust an Rücken, Schulterblätter nach hinten zusammenziehen",
+    "en": "Exhale deeply, chest to back, retract shoulder blades steadily",
+    "ar": "زفير عميق مع سحب لوحي الكتف للخلف"
+  },
+  "rules": {
+    "whiteBeltGi": true,
+    "whiteBeltNoGi": true,
+    "asOf": "IBJJF 2024 (Orientierung)",
+    "note": {
+      "de": "Erlaubt für White Belts im Gi & No-Gi. Kein Neck Crank ohne Würger-Position.",
+      "en": "Legal for white belts in Gi & No-Gi. Do not crank the neck without choke intent.",
+      "ar": "مسموح للحزام الأبيض في البدلة وبدون بدلة. تجنب لوي الرقبة بدون وضعية خنق."
+    }
+  },
+  "status": "entwurf"
+}

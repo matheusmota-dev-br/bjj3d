@@ -1,0 +1,45 @@
+{
+  "cog22": {
+    "samples": 41,
+    "jumps": [],
+    "hullCounts": [
+      7,
+      6,
+      5,
+      4,
+      3
+    ]
+  },
+  "cog94": {
+    "samples": 31,
+    "jumps": [],
+    "hullCounts": [
+      4,
+      6,
+      5,
+      7
+    ]
+  },
+  "cog458": {
+    "samples": 81,
+    "jumps": [],
+    "hullCounts": [
+      6,
+      4,
+      3,
+      5,
+      7,
+      8
+    ]
+  },
+  "cog115": {
+    "samples": 41,
+    "jumps": [],
+    "hullCounts": [
+      6,
+      3,
+      4,
+      5
+    ]
+  }
+}

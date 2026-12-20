@@ -1,0 +1,322 @@
+{
+  "10": {
+    "title": "truck → leg pushed down from truck",
+    "info": {
+      "last": 2,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "22": {
+    "title": "Upa Escape (Mount)",
+    "info": {
+      "last": 4,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "44": {
+    "title": "the county",
+    "info": {
+      "last": 6,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "74": {
+    "title": "Wechsel zum Triangle Choke",
+    "info": {
+      "last": 6,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "89": {
+    "title": "Pendulum / Flower Sweep",
+    "info": {
+      "last": 4,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "92": {
+    "title": "Armbar-Setup aus der Closed Guard",
+    "info": {
+      "last": 6,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "94": {
+    "title": "Hip Bump Sweep",
+    "info": {
+      "last": 3,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "101": {
+    "title": "Kimura (Konter gegen Stützhand)",
+    "info": {
+      "last": 3,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "102": {
+    "title": "full guard kimura threat: finish",
+    "info": {
+      "last": 2,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "110": {
+    "title": "escape start",
+    "info": {
+      "last": 4,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "111": {
+    "title": "honey hole escape route → standing up from footsies",
+    "info": {
+      "last": 1,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "115": {
+    "title": "Rear Naked Choke (Arm isoliert)",
+    "info": {
+      "last": 4,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "314": {
+    "title": "Back Escape (Seatbelt → Safe)",
+    "info": {
+      "last": 5,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "387": {
+    "title": "Side Control Shrimp Escape",
+    "info": {
+      "last": 3,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "389": {
+    "title": "Guard Recovery → Closed Guard",
+    "info": {
+      "last": 3,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "412": {
+    "title": "arm-in guillotine: finish",
+    "info": {
+      "last": 2,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "419": {
+    "title": "Knee Cut / Slice Pass",
+    "info": {
+      "last": 2,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "428": {
+    "title": "basic omoplata finish: tap",
+    "info": {
+      "last": 11,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "431": {
+    "title": "tap-through triangle",
+    "info": {
+      "last": 5,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "458": {
+    "title": "Armbar aus Knee on Belly",
+    "info": {
+      "last": 8,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "483": {
+    "title": "blocked by de la riva",
+    "info": {
+      "last": 2,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "484": {
+    "title": "stand up",
+    "info": {
+      "last": 2,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "866": {
+    "title": "reverse butter to single x",
+    "info": {
+      "last": 6,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "867": {
+    "title": "sweep",
+    "info": {
+      "last": 7,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1189": {
+    "title": "seated rnc w/ trapped arm: tap",
+    "info": {
+      "last": 11,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1190": {
+    "title": "rear naked choke w/ arm trapped: tap",
+    "info": {
+      "last": 10,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1191": {
+    "title": "side control darce: tap",
+    "info": {
+      "last": 9,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1192": {
+    "title": "perfect kimura: tap",
+    "info": {
+      "last": 9,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1197": {
+    "title": "side control arm triangle: tap",
+    "info": {
+      "last": 10,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1203": {
+    "title": "full guard kimura: tap",
+    "info": {
+      "last": 9,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1204": {
+    "title": "knee bar: tap",
+    "info": {
+      "last": 11,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1206": {
+    "title": "perpendicular triangle: tap",
+    "info": {
+      "last": 10,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1207": {
+    "title": "arm bar w/ single leg over: tap",
+    "info": {
+      "last": 12,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1211": {
+    "title": "spider web w/ near arm extended but far arm free: tap",
+    "info": {
+      "last": 11,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1216": {
+    "title": "honey hole heel hook: tap",
+    "info": {
+      "last": 12,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1244": {
+    "title": "rnc on side: tap",
+    "info": {
+      "last": 13,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1303": {
+    "title": "standing rnc: tap",
+    "info": {
+      "last": 11,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1316": {
+    "title": "monoplata w/ leg trapped: tap",
+    "info": {
+      "last": 14,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1324": {
+    "title": "prone rnc: tap",
+    "info": {
+      "last": 14,
+      "dpr": 1,
+      "cam": "side"
+    }
+  },
+  "1333": {
+    "title": "rnc with one hook and hip control: tap",
+    "info": {
+      "last": 14,
+      "dpr": 1,
+      "cam": "side"
+    }
+  }
+}

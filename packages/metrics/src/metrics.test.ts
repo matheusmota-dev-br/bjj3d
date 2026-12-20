@@ -119,3 +119,37 @@ test("a registry lists the kinds it holds, in the order they were given", () => 
 test("asking a registry for a kind it does not hold is an error", () => {
   assert.throws(() => createMetrics().get("flying armbar" as Kind), /no submission metric "flying armbar"/);
 });
+
+// A transition's kind (QA D-01/D-03): positions name the lock; only moves into it, or finishes from it, carry it.
+test("kindOfTransition: a sweep never inherits a submission kind from the positions it joins", () => {
+  const m = createMetrics();
+  assert.equal(m.kindOfTransition("the county", ["sweep"], ["full_guard"], ["armbar", "bottom_supine"]), null);
+  assert.equal(m.kindOfTransition("the county", ["sweep"], ["armbar"], ["spiderweb"]), null);
+});
+
+test("kindOfTransition: leaving a submission position (no finish) does not carry its kind", () => {
+  const m = createMetrics();
+  assert.equal(m.kindOfTransition("bottom gets to knees", [], ["darce", "side_control"], ["turtle", "sprawl"]), null);
+});
+
+test("kindOfTransition: moving into a submission position, own tags and finishes keep their kind", () => {
+  const m = createMetrics();
+  assert.equal(m.kindOfTransition("sit to mono", [], ["mount"], ["monoplata"]), "shoulder");
+  assert.equal(m.kindOfTransition("uncountered", ["toehold"], ["toehold", "roll"], []), "kneeTwist");
+  assert.equal(m.kindOfTransition("tap", [], ["armbar"], []), "elbow");
+});
+
+test("kindOfTransition: a finish from an untagged position takes the kind its name says", () => {
+  const m = createMetrics();
+  assert.equal(m.kindOfTransition("tap", [], ["north_south", "bottom_supine"], [], "north/south choke"), "choke");
+  assert.equal(m.kindOfTransition("tap", [], [], [], "toe hold"), "kneeTwist");
+  // no category yet for compression locks or spine cranks: stays unlabelled rather than mislabelled
+  assert.equal(m.kindOfTransition("tap", [], ["truck"], [], "calf crank from truck"), null);
+  assert.equal(m.kindOfTransition("tap", [], [], [], "twister"), null);
+});
+
+test("kindOfTransition: a move named after a lock is that lock, even into an unlinked position", () => {
+  const m = createMetrics();
+  assert.equal(m.kindOfTransition("kimura", [], ["reverse_triangle"], []), "shoulder");
+  assert.equal(m.kindOfTransition("triangle", [], ["full_guard"], ["kimura"]), "choke");
+});

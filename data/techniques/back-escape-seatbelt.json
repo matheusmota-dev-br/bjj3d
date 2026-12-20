@@ -1,0 +1,105 @@
+{
+  "id": "back-escape-seatbelt",
+  "reviewed": false,
+  "names": {
+    "en": "Back Escape (Seatbelt to Safe Position)",
+    "pt-BR": "Fuga das costas (seatbelt)",
+    "de": "Back Escape (Seatbelt → Safe)",
+    "ar": "الهروب من السيطرة الخلفية"
+  },
+  "source": {
+    "grapplemap_line": 10839,
+    "from": "straight back w/ seatbelt",
+    "to": "safe haven"
+  },
+  "steps": [
+    {
+      "frame": 0,
+      "text": {
+        "en": "Tuck your chin and immediately fight the choking arm two-on-one.",
+        "pt-BR": "Queixo baixo e defesa 2-contra-1 na mão do estrangulamento.",
+        "de": "Kinn tief ziehen und sofort den Würger-Arm 2-gegen-1 kontrollieren.",
+        "ar": "خفض الذقن ومقاتلة ذراع الخنق بيدين ضد واحدة."
+      }
+    },
+    {
+      "frame": 2,
+      "text": {
+        "en": "Drop to the underhook side and work your shoulders flat to the mat.",
+        "pt-BR": "Caia para o lado do underhook e coloque os ombros no chão.",
+        "de": "Auf die Underhook-Seite kippen und beide Schultern Richtung Matte bringen.",
+        "ar": "السقوط لجهة الذراع السفلية وتثبيت الكتفين على البساط."
+      }
+    },
+    {
+      "frame": 5,
+      "text": {
+        "en": "Clear the top hook and slide your hips free to escape.",
+        "pt-BR": "Limpe o gancho e deslize o quadril para escapar.",
+        "de": "Oberen Haken lösen und mit den Hüften in die sichere Position rutschen.",
+        "ar": "تحرير الخطاف والهروب بالورك."
+      }
+    }
+  ],
+  "note": {
+    "en": "Biomechanics: shoulders on the mat remove the opponent's choke leverage. Common mistake: escaping toward the choking-arm side.",
+    "de": "Biomechanik: Schultern auf der Matte zerstören den Würger-Winkel. Häufiger Fehler: zur gefährlichen Würger-Seite drehen.",
+    "ar": "الميكانيكا الحيوية: تثبيت الكتفين على البساط يُضعف زاوية الخنق."
+  },
+  "belt": "white",
+  "giMode": [
+    "gi",
+    "nogi"
+  ],
+  "defensive": true,
+  "perspective": {
+    "bottom": {
+      "de": "Hand-Fighting zuerst, dann Schultern zur Matte",
+      "en": "Hand-fight first, then shoulders to mat",
+      "ar": "قتال الأيدي أولاً ثم الكتفين على البساط"
+    },
+    "top": {
+      "de": "Kopfseite sichern & Arme aktiv halten",
+      "en": "Keep chest glued and defend the underhook side",
+      "ar": "تثبيت الصدر ومنع تحرير الكتف"
+    }
+  },
+  "prerequisites": [
+    {
+      "de": "2-gegen-1 Griff am Würger-Arm",
+      "en": "2-on-1 grip on choking arm",
+      "ar": "إمساك ذراع الخنق بيدين"
+    },
+    {
+      "de": "Kinn konstant tief auf der Brust",
+      "en": "Chin tucked down continuously",
+      "ar": "الذقن ملاصق للصدر"
+    }
+  ],
+  "grip": {
+    "de": "Beide Hände sichern zuerst den Würgearm (oberer Arm des Seatbelts), bevor die Hüfte zur Schulter gedreht wird",
+    "en": "Both hands control the choking arm (top arm of the seatbelt) first before shifting hips to the mat",
+    "ar": "كلتا اليدين تسيطران أولاً على الذراع الخانقة (العلوية في حزام الأمان) قبل تدوير الورك نحو البساط"
+  },
+  "timing": {
+    "de": "Erst den Hals sichern, dann den Haken lösen",
+    "en": "Protect the neck before clearing hooks",
+    "ar": "احمِ الرقبة قبل إزالة الخطافات"
+  },
+  "pressure": {
+    "de": "Ruhig durch die Nase atmen — Panik öffnet den Hals",
+    "en": "Breathe calmly; panic opens space under the chin",
+    "ar": "تنفس بهدوء لأن التوتر يفتح مساحة للخنق"
+  },
+  "rules": {
+    "whiteBeltGi": true,
+    "whiteBeltNoGi": true,
+    "asOf": "IBJJF 2024 (Orientierung)",
+    "note": {
+      "de": "Erlaubt für White Belts im Gi & No-Gi.",
+      "en": "Legal for white belts in Gi & No-Gi.",
+      "ar": "مسموح للحزام الأبيض في البدلة وبدون بدلة."
+    }
+  },
+  "status": "entwurf"
+}

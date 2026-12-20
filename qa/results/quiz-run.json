@@ -1,0 +1,113 @@
+{
+  "answered": 12,
+  "q": [
+    {
+      "situation": "Du liegst unter Mount. Der Gegner verlagert sein Gewicht nach vorn. Wie setzt du den Upa Escape sicher an?",
+      "options": [
+        "Gleichseitigen Arm und Fuß blockieren, dann diagonal über die Schulter brücken",
+        "Gerade nach oben über den Kopf brücken, ohne den Fuß zu blockieren",
+        "Beide Arme gerade hochstemmen und den Gegner wegdrücken"
+      ],
+      "feedback": "✓ Richtig!Blockierst du Arm und Fuß auf derselben Seite, verliert er seinen Stützpunkt. Die diagonale Brücke über die Schulter schützt deinen Nacken."
+    },
+    {
+      "situation": "Du liegst unter Side Control mit Crossface. Was ist dein erster sinnvoller Schritt?",
+      "options": [
+        "Frames an Hals und Hüfte bauen, dann mit dem Shrimp Raum für das Knie schaffen",
+        "Den Gegner mit gestreckten Armen von dir wegstoßen",
+        "Sofort flach auf dem Rücken bleiben und auf einen Fehler warten"
+      ],
+      "feedback": "✓ Richtig!Knöcherne Frames tragen Gewicht ohne Kraftverlust. Der Shrimp öffnet genau den Raum, den dein unteres Knie braucht."
+    },
+    {
+      "situation": "Du bist mitten in der Guard Recovery nach einem Shrimp. Wann schließt du die Closed Guard?",
+      "options": [
+        "Erst wenn du beide Hände loslässt und dich hinsetzt",
+        "Schon wenn erst ein Fuß am Boden schleift und der Gegner über dein Knie drückt",
+        "Sobald beide Knie wieder innen vor dem Gegner sind und die Hüfte unter ihm liegt"
+      ],
+      "feedback": "✕ Nicht ganz.Typischer Fehler: Ohne Kontrolle an Ärmel/Handgelenk oder Schulter distanziert oder überrennt dich der Gegner.Richtige Lösung: Beide Knie innen geben dir Rahmen und Winkel, sodass du die "
+    },
+    {
+      "situation": "Der Gegner hat deinen Rücken mit Seatbelt (straight back). Was hat absolute Priorität?",
+      "options": [
+        "Mit beiden Händen zuerst den Würgearm sichern, dann Schulter und Hüfte zur Matte drehen",
+        "Zuerst beide Füße gleichzeitig wegtreten, bevor du die Hände berührst",
+        "Den Kopf nach hinten in seine Brust pressen und abwarten"
+      ],
+      "feedback": "✓ Richtig!Hände sichern immer den Hals vor den Haken. Erst wenn der Würgearm kontrolliert ist, baust du die Ausrichtung zur Matte auf."
+    },
+    {
+      "situation": "Du bist in der Closed Guard und der Gegner lehnt sich aufrecht nach hinten. Was nutzt du?",
+      "options": [
+        "Flach liegen bleiben und passiv weiter an seinen Hüften ziehen",
+        "Die Guard weit öffnen, ohne seine Arme zu kontrollieren",
+        "Sofort nach oben aufsetzen und mit dem Hip Bump Sweep seine Schulter angreifen"
+      ],
+      "feedback": "✕ Nicht ganz.Typischer Fehler: So bleibt seine Haltung stark und du verschenkst das Zeitfenster, in dem sein Gewicht hinten ist.Richtige Lösung: Lehnt er sich zurück, ist sein Schwerpunkt hinter seine"
+    },
+    {
+      "situation": "Du bereitest den Pendulum/Flower Sweep aus der Closed Guard vor. Worauf kommt es beim Schwung an?",
+      "options": [
+        "Gerade liegen bleiben und nur mit dem Ärmel ziehen",
+        "Beide Beine gleichzeitig gestreckt auf die Matte absetzen",
+        "Winkel seitlich schneiden, Arm/Bein blockieren und mit dem hohen Bein pendeln"
+      ],
+      "feedback": "✕ Nicht ganz.Typischer Fehler: Ohne Hüftwinkel und Bein-Pendel blockiert er einfach mit dem Knie und bleibt stabil.Richtige Lösung: Seitlicher Winkel plus blockierte Stützseite plus das Pendelbein las"
+    },
+    {
+      "situation": "Du greifst ein Armbar-Setup aus der Closed Guard an. Welches Detail entscheidet über die Kontrolle?",
+      "options": [
+        "90°-Winkel zur Seite schneiden und beide Knie eng zusammenpressen",
+        "Kopf gerade nach hinten legen und nur am Handgelenk reißen",
+        "Die Knie weit öffnen, damit du mehr Schwung holen kannst"
+      ],
+      "feedback": "✓ Richtig!Der 90°-Winkel verhindert sein Aufstehen, und enge Knie fixieren Schulter und Ellbogen sicher an deiner Hüfte."
+    },
+    {
+      "situation": "Du greifst den Hip Bump Sweep an, aber der Gegner stützt seine Hand weit auf der Matte ab. Was machst du?",
+      "options": [
+        "Auf den Rücken zurückfallen und die Guard passiv wieder schließen",
+        "Die Stützhand ignorieren und mit Kraft weiter gegen seine Brust drücken",
+        "Den isolierten Stützarm sofort mit dem Figure-Four-Grip (Kimura) angreifen"
+      ],
+      "feedback": "✕ Nicht ganz.Typischer Fehler: Du verschenkst die beste Gelegenheit, die seine weit abgestützte Hand dir gerade anbietet.Richtige Lösung: Seine abgestützte Hand trennt seinen Ellbogen vom Körper – das"
+    },
+    {
+      "situation": "Du bist im Spiderweb (Armbar-Position), aber der Gegner verschränkt seine Arme eng mit Beinkontrolle. Was bietet sich an?",
+      "options": [
+        "So lange am Handgelenk reißen, bis der Griff irgendwann nachgibt",
+        "Beide Beine loslassen und zurück in die offene Guard fallen",
+        "Ein Arm drinnen, einer draußen nutzen und auf den senkrechten Triangle Choke wechseln"
+      ],
+      "feedback": "✕ Nicht ganz.Typischer Fehler: Reines Reißen verschwendet Kraft und gibt ihm Zeit, sich herauszudrehen oder zu stapeln.Richtige Lösung: Wenn der Armbar eng blockiert wird, öffnet oft genau die Verteid"
+    },
+    {
+      "situation": "Du startest den Knee Cut / Slice Pass aus Standing Quarter. Welches Detail schützt dich beim Durchgleiten?",
+      "options": [
+        "Das eigene Gewicht ganz nach hinten auf die Fersen verlagern",
+        "Knie-Linie kontrollieren, Underhook/Griff sichern und Kopf tief halten",
+        "Kopf hochnehmen und ohne Oberkörperkontrolle seitlich vorbeispringen"
+      ],
+      "feedback": "✕ Nicht ganz.Typischer Fehler: So kann er sein Knie-Schild leicht wieder aufbauen und dich zurück in die Guard drücken.Richtige Lösung: Ein sauberer Underhook plus tiefer Kopf nehmen ihm die Drehung u"
+    },
+    {
+      "situation": "Du bist in Knee on Belly und der Gegner schiebt mit einem Underhook bzw. Arm gegen dich. Wie gehst du in den Armbar?",
+      "options": [
+        "Arm nah am Brustbein fixieren, eng über den Kopf treten und Druck halten",
+        "Den Griff am Arm lösen und stattdessen flach auf den Bauch legen",
+        "Zuerst weit nach hinten springen und das Gewicht komplett abnehmen"
+      ],
+      "feedback": "✓ Richtig!Brustdruck hält seine Schulter unten, während dein Bein eng über den Kopf schwingt und den Armbar abschließt."
+    },
+    {
+      "situation": "Du hast die Back Control mit einem gefangenen Arm. Wie beendest du den Rear Naked Choke sauber?",
+      "options": [
+        "Bizeps und Unterarm als V um die Halsseiten legen, Hand flach hinter den Hinterkopf",
+        "So schnell wie möglich quer über sein Kinn oder die Luftröhre drücken",
+        "Zuerst den gefangenen Arm wieder loslassen und die Füße vor dem Bauch kreuzen"
+      ],
+      "feedback": "✓ Richtig!Der isolierte Arm nimmt ihm die halbe Verteidigung; das V um den Hals drückt kontrolliert und sicher auf die Halsseiten."
+    }
+  ]
+}

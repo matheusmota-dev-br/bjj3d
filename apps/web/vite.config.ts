@@ -9,7 +9,8 @@ const root = new URL("../../", import.meta.url);
 // a scratch copy, so they never touch the real data).
 export default defineConfig({
   base: "./",
-  build: { target: "es2022", chunkSizeWarningLimit: 800 },
+  // three.js is most of the code and changes far less often than the app: its own chunk stays cached across releases.
+  build: { target: "es2022", chunkSizeWarningLimit: 800, rollupOptions: { output: { manualChunks: { three: ["three"] } } } },
   plugins: [
     editorServer({
       additions: process.env.BJJ3D_ADDITIONS ?? fileURLToPath(new URL("data/grapplemap/bjj3d.txt", root)),

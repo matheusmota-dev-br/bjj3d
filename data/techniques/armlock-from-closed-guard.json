@@ -3,7 +3,8 @@
   "reviewed": false,
   "names": {
     "en": "Armbar setup from closed guard",
-    "pt-BR": "Montagem da chave de braço da guarda fechada"
+    "pt-BR": "Montagem da chave de braço da guarda fechada",
+    "de": "Armbar-Setup aus der Closed Guard"
   },
   "source": {
     "grapplemap_line": 5658,
@@ -15,33 +16,99 @@
       "frame": 0,
       "text": {
         "en": "Closed guard, opponent at a distance.",
-        "pt-BR": "Guarda fechada, adversário afastado."
+        "pt-BR": "Guarda fechada, adversário afastado.",
+        "de": "Closed Guard, Gegner auf Distanz."
       }
     },
     {
       "frame": 2,
       "text": {
         "en": "Control the arm and turn the hips to that side.",
-        "pt-BR": "Controle o braço e gire o quadril para o lado dele."
+        "pt-BR": "Controle o braço e gire o quadril para o lado dele.",
+        "de": "Arm kontrollieren und die Hüfte zu dieser Seite eindrehen."
       }
     },
     {
       "frame": 4,
       "text": {
         "en": "Leg over the head, knees together.",
-        "pt-BR": "Perna por cima da cabeça, joelhos fechados."
+        "pt-BR": "Perna por cima da cabeça, joelhos fechados.",
+        "de": "Bein über den Kopf legen, Knie eng schließen."
       }
     },
     {
       "frame": 6,
       "text": {
         "en": "Leg over, hips turned: the lock is set, not finished.",
-        "pt-BR": "Perna por cima, quadril girado: a chave está montada, não finalizada."
+        "pt-BR": "Perna por cima, quadril girado: a chave está montada, não finalizada.",
+        "de": "Bein über dem Kopf, Hüfte eingedreht: Der Hebel ist angesetzt, noch nicht beendet."
       }
     }
   ],
   "note": {
     "en": "GrappleMap's transition stops at the setup (elbow still bent about 50°); the finish is not in the data.",
-    "pt-BR": "A transição do GrappleMap para na montagem (cotovelo ainda dobrado, cerca de 50°); a finalização não está nos dados."
-  }
+    "pt-BR": "A transição do GrappleMap para na montagem (cotovelo ainda dobrado, cerca de 50°); a finalização não está nos dados.",
+    "de": "Dieser Übergang aus GrappleMap endet beim Setup (Ellbogen noch ca. 50° gebeugt); der Finish ist nicht in den Daten enthalten."
+  },
+  "belt": "white",
+  "giMode": [
+    "gi",
+    "nogi"
+  ],
+  "defensive": false,
+  "perspective": {
+    "bottom": {
+      "de": "Armbar-Setup aus Closed Guard (Angriff)",
+      "en": "Armbar setup from closed guard (offense)",
+      "ar": "إعداد كسر الذراع من الحرس المغلق (هجوم)"
+    },
+    "top": {
+      "de": "Stack- / Hitchhiker-Gefahr (Verteidigung)",
+      "en": "Armbar danger in guard (defense)",
+      "ar": "خطر كسر الذراع داخل الحرس (دفاع)"
+    }
+  },
+  "prerequisites": [
+    {
+      "de": "Gegnerhaltung gebrochen",
+      "en": "Opponent posture broken",
+      "ar": "كسر وضعية الخصم"
+    },
+    {
+      "de": "Ärmel-/Handgelenkkontrolle über die Mittellinie",
+      "en": "Wrist/arm controlled across centerline",
+      "ar": "السيطرة على الذراع عبر منتصف الجسم"
+    },
+    {
+      "de": "90°-Hüftwinkel & geschlossene Knie",
+      "en": "90° hip angle and tight knees",
+      "ar": "زاوية ورك 90° وضم الركبتين"
+    }
+  ],
+  "grip": {
+    "de": "Handgelenk oder Cross-Collar + Ärmel (Gi) / 2-on-1 Handgelenkkontrolle (No-Gi); Knie eng, Daumen nach oben beim Strecken (Partner-Sicherheit)",
+    "en": "Wrist or cross-collar + sleeve (Gi) / 2-on-1 wrist control (No-Gi); knees pinched, thumb pointing up when extending (safety)",
+    "ar": "المعصم أو الياقة المتقاطعة + الكم (Gi) / سيطرة 2 على 1 على المعصم (No-Gi)؛ الركبتان مضمومتان والإبهام للأعلى"
+  },
+  "timing": {
+    "de": "Sofort eindrehen, sobald Ukes Hand auf deiner Brust oder Matte abstützt",
+    "en": "Pivot the instant Uke posts a hand on your chest or mat",
+    "ar": "ادر فوراً لحظة استناد يد الخصم"
+  },
+  "pressure": {
+    "de": "Fersen aktiv nach unten, Knie eng pressen, ruhig ausatmen beim Anheben der Hüfte",
+    "en": "Curl heels down, pinch knees tightly, exhale smoothly while bridging hips",
+    "ar": "سحب الكعبين للأسفل وضم الركبتين مع زفير هادئ عند رفع الورك"
+  },
+  "rules": {
+    "whiteBeltGi": true,
+    "whiteBeltNoGi": true,
+    "asOf": "IBJJF 2024 (Orientierung)",
+    "note": {
+      "de": "Erlaubt für White Belts im Gi & No-Gi. Kein Slammen erlaubt.",
+      "en": "Legal for white belts in Gi & No-Gi. No slamming allowed.",
+      "ar": "مسموح للحزام الأبيض في البدلة وبدون بدلة. يُمنع الرمي العنيف (Slam)."
+    }
+  },
+  "status": "entwurf"
 }

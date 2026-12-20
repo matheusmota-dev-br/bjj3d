@@ -53,13 +53,29 @@ function matTexture(): THREE.CanvasTexture {
   return tex;
 }
 
-function mat(): THREE.Mesh {
+function loadLogo(url: string): THREE.Texture {
+  const tex = new THREE.TextureLoader().load(url);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.anisotropy = 8;
+  return tex;
+}
+
+function mat(): THREE.Group {
   const size = (AREA + 2 * BORDER) * TILE;
-  const m = new THREE.Mesh(new THREE.PlaneGeometry(size, size), new THREE.MeshStandardMaterial({ map: matTexture(), roughness: 0.92 }));
+  const g = new THREE.Group();
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(size, size), new THREE.MeshStandardMaterial({ map: matTexture(), roughness: 0.86, metalness: 0.04 }));
   m.rotation.x = -Math.PI / 2;
   m.position.y = 0.002;
   m.receiveShadow = true;
-  return m;
+  // Crisp subtle competition circle framing both athletes on the mat
+  const ring = new THREE.Mesh(
+    new THREE.RingGeometry(1.92, 1.97, 96),
+    new THREE.MeshBasicMaterial({ color: "#93c5fd", side: THREE.DoubleSide, transparent: true, opacity: 0.34, depthWrite: false })
+  );
+  ring.rotation.x = -Math.PI / 2;
+  ring.position.y = 0.004;
+  g.add(m, ring);
+  return g;
 }
 
 function floor(color: THREE.ColorRepresentation, size = 60): THREE.Mesh {
@@ -93,7 +109,7 @@ function wallTexture(paint: string, pad: string): THREE.CanvasTexture {
 
 function room(width: number, height: number): THREE.Group {
   const group = new THREE.Group();
-  const wall = new THREE.MeshStandardMaterial({ map: wallTexture("#d9d6cf", "#1f2c44"), roughness: 0.9 });
+  const wall = new THREE.MeshStandardMaterial({ map: wallTexture("#283040", "#131b2b"), roughness: 0.92 });
   for (let i = 0; i < 4; i++) {
     const w = new THREE.Mesh(new THREE.PlaneGeometry(width, height), wall);
     const a = (i * Math.PI) / 2;
@@ -102,7 +118,7 @@ function room(width: number, height: number): THREE.Group {
     w.receiveShadow = true;
     group.add(w);
   }
-  const ceiling = new THREE.Mesh(new THREE.PlaneGeometry(width, width), new THREE.MeshStandardMaterial({ color: "#c9ccd1", roughness: 1 }));
+  const ceiling = new THREE.Mesh(new THREE.PlaneGeometry(width, width), new THREE.MeshStandardMaterial({ color: "#1d2432", roughness: 1 }));
   ceiling.rotation.x = Math.PI / 2;
   ceiling.position.y = height;
   group.add(ceiling);
@@ -112,6 +128,19 @@ function room(width: number, height: number): THREE.Group {
     p.rotation.x = Math.PI / 2;
     p.position.set(x, height - 0.01, z);
     group.add(p);
+  }
+  // Axis JJ horizontal logo on all 4 gym walls (cleanly centered above the padded section, visible from every 360° angle).
+  const wallLogoTex = loadLogo("axis-logo-horiz.png");
+  const lw = 4.6;
+  const lh = lw * (312 / 1024);
+  const wallLogoMat = new THREE.MeshBasicMaterial({ map: wallLogoTex, transparent: true, opacity: 0.96, depthWrite: false });
+  for (let i = 0; i < 4; i++) {
+    const a = (i * Math.PI) / 2;
+    const logoMesh = new THREE.Mesh(new THREE.PlaneGeometry(lw, lh), wallLogoMat);
+    const dist = width / 2 - 0.03;
+    logoMesh.position.set(Math.sin(a) * -dist, 2.02, Math.cos(a) * -dist);
+    logoMesh.rotation.y = a;
+    group.add(logoMesh);
   }
   return group;
 }
@@ -152,8 +181,8 @@ export function buildEnvironment(place: BuiltinPlace, theme: Theme): Environment
       return { group, background: new THREE.Color(ground), fog: new THREE.Fog(ground, 9, 28), maxDistance: 12, light: !dark, hemi: 1.3 };
     }
     case "gym": {
-      group.add(floor("#5b5148", 12), mat(), room(12, 3.6));
-      return { group, background: new THREE.Color("#2a2a2a"), fog: null, maxDistance: 5.2, light: true, hemi: 1.5 };
+      group.add(floor("#22262f", 12), mat(), room(12, 3.6));
+      return { group, background: new THREE.Color("#141923"), fog: new THREE.Fog("#141923", 8.5, 16), maxDistance: 5.2, light: false, hemi: 1.35 };
     }
     case "studio": {
       // One color for floor, horizon and sky: an endless backdrop, only shadows show depth.

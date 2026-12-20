@@ -1,0 +1,105 @@
+{
+  "id": "guard-recovery-closed-guard",
+  "reviewed": false,
+  "names": {
+    "en": "Guard Recovery to Closed Guard",
+    "pt-BR": "Reposição para a Guarda Fechada",
+    "de": "Guard Recovery → Closed Guard",
+    "ar": "استعادة الحرس المغلق"
+  },
+  "source": {
+    "grapplemap_line": 12609,
+    "from": "recovering guard",
+    "to": "distance closed guard"
+  },
+  "steps": [
+    {
+      "frame": 0,
+      "text": {
+        "en": "Keep your knee frame connected between your chest and opponent.",
+        "pt-BR": "Mantenha o joelho entre você e o adversário.",
+        "de": "Knie-Frame aktiv zwischen Brust und Gegner halten.",
+        "ar": "إبقاء الركبة كحاجز بينك وبين الخصم."
+      }
+    },
+    {
+      "frame": 1,
+      "text": {
+        "en": "Square your hips back toward the opponent while clearing the top arm.",
+        "pt-BR": "Alinhe o quadril de volta para o adversário.",
+        "de": "Hüfte frontal ausrichten und den oberen Arm lösen.",
+        "ar": "إعادة توجيه الورك نحو الخصم."
+      }
+    },
+    {
+      "frame": 3,
+      "text": {
+        "en": "Bring the second leg around and lock your ankles cleanly in closed guard.",
+        "pt-BR": "Traga a segunda perna e feche a guarda.",
+        "de": "Zweites Bein um die Hüfte führen und Closed Guard schließen.",
+        "ar": "إغلاق الكاحلين حول خصر الخصم في الحرس المغلق."
+      }
+    }
+  ],
+  "note": {
+    "en": "Biomechanics: hips must face the opponent before closing the legs. Common mistake: crossing ankles loosely while sideways.",
+    "de": "Biomechanik: Erst die Hüfte frontal ausrichten, dann die Beine schließen. Häufiger Fehler: seitlich die Knöchel locker kreuzen.",
+    "ar": "الميكانيكا الحيوية: وجّه الورك أولاً قبل إغلاق الساقين."
+  },
+  "belt": "white",
+  "giMode": [
+    "gi",
+    "nogi"
+  ],
+  "defensive": true,
+  "perspective": {
+    "bottom": {
+      "de": "Zurück in deine sichere Angriffsposition",
+      "en": "Recover back into safe guard position",
+      "ar": "العودة لوضعية الحرس الآمنة"
+    },
+    "top": {
+      "de": "Knie-Linie kontrollieren & Hüfte pinnen",
+      "en": "Control knee line to prevent re-guarding",
+      "ar": "السيطرة على الركبتين لمنع الإغلاق"
+    }
+  },
+  "prerequisites": [
+    {
+      "de": "Mindestens ein Knie als Schild vor dem Gegner",
+      "en": "At least one knee frame inside",
+      "ar": "ركبة واحدة على الأقل كحاجز داخلي"
+    },
+    {
+      "de": "Hüfte beweglich und nicht flach angepinnt",
+      "en": "Hips mobile and not pinned flat",
+      "ar": "حركة الورك حرة وغير مثبتة"
+    }
+  ],
+  "grip": {
+    "de": "Ärmel-/Kragenkontrolle (Gi) oder Handgelenk-/Schulterkontrolle (No-Gi)",
+    "en": "Sleeve/collar (Gi) or wrist/shoulder frame (No-Gi)",
+    "ar": "كم/ياقة أو رسغ/كتف"
+  },
+  "timing": {
+    "de": "Sofort schließen, sobald beide Knie innen sind",
+    "en": "Close guard as soon as hips realign",
+    "ar": "أغلق الحرس فور استقامة الورك"
+  },
+  "pressure": {
+    "de": "Füße aktiv über Kreuz hinter dem Rücken, nicht nur locker halten",
+    "en": "Keep legs active around the waist to manage posture",
+    "ar": "إبقاء الساقين فعالتين للسيطرة على الوضعية"
+  },
+  "rules": {
+    "whiteBeltGi": true,
+    "whiteBeltNoGi": true,
+    "asOf": "IBJJF 2024 (Orientierung)",
+    "note": {
+      "de": "Erlaubt für White Belts im Gi & No-Gi.",
+      "en": "Legal for white belts in Gi & No-Gi.",
+      "ar": "مسموح للحزام الأبيض في البدلة وبدون بدلة."
+    }
+  },
+  "status": "entwurf"
+}

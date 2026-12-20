@@ -79,7 +79,8 @@ export function filmstrip(p: FilmstripProps): Filmstrip {
       if (!n) return;
       next.href = n.href;
       next.onclick = n.onClick;
-      next.replaceChildren(el("span", {}, `${n.label} →`), el("b", {}, n.title));
+      const arrow = document.documentElement.dir === "rtl" ? "←" : "→";
+      next.replaceChildren(el("span", {}, `${n.label} ${arrow}`), el("b", {}, n.title));
       if (n.more) {
         const more = el("span", { className: "muted", style: "cursor:pointer" }, n.more);
         more.onclick = (e) => { e.preventDefault(); e.stopPropagation(); n.onMore(); };
@@ -95,7 +96,9 @@ export function filmstrip(p: FilmstripProps): Filmstrip {
         fill.style.width = k === i && to > from ? `${Math.min(1, (time - from) / (to - from)) * 100}%` : k < i ? "100%" : "0";
       });
       play.textContent = playing ? "❚❚" : "▶";
-      play.title = playing ? labels.pause : labels.play;
+      const lbl = playing ? labels.pause : labels.play;
+      play.title = lbl;
+      play.setAttribute("aria-label", lbl);
     },
     setCaption(text) {
       if (caption.textContent === text) return false;

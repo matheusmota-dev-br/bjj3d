@@ -1,0 +1,210 @@
+{
+  "pt-BR": {
+    "lang": "pt-BR",
+    "dir": "ltr",
+    "menuX": 317,
+    "menuLabel": "☰ Navegar",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "Técnicas",
+      "Finalizações",
+      "Posições"
+    ],
+    "panelOpen": true
+  },
+  "en": {
+    "lang": "en",
+    "dir": "ltr",
+    "menuX": 392,
+    "menuLabel": "☰ Browse",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "Techniques",
+      "Finishes",
+      "Positions"
+    ],
+    "panelOpen": true
+  },
+  "es": {
+    "lang": "es",
+    "dir": "ltr",
+    "menuX": 317,
+    "menuLabel": "☰ Explorar",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "Técnicas",
+      "Finalizaciones",
+      "Posiciones"
+    ],
+    "panelOpen": true
+  },
+  "fr": {
+    "lang": "fr",
+    "dir": "ltr",
+    "menuX": 280,
+    "menuLabel": "☰ Parcourir",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "Techniques",
+      "Soumissions",
+      "Positions"
+    ],
+    "panelOpen": true
+  },
+  "de": {
+    "lang": "de",
+    "dir": "ltr",
+    "menuX": 392,
+    "menuLabel": "☰ Durchsuchen",
+    "fund": "★ Grundkurs",
+    "tabs": [
+      "Techniken",
+      "Aufgabegriffe",
+      "Positionen"
+    ],
+    "panelOpen": true
+  },
+  "it": {
+    "lang": "it",
+    "dir": "ltr",
+    "menuX": 392,
+    "menuLabel": "☰ Sfoglia",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "Tecniche",
+      "Finalizzazioni",
+      "Posizioni"
+    ],
+    "panelOpen": true
+  },
+  "ru": {
+    "lang": "ru",
+    "dir": "ltr",
+    "menuX": 317,
+    "menuLabel": "☰ Обзор",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "Техники",
+      "Болевые и удушающие",
+      "Позиции"
+    ],
+    "panelOpen": true
+  },
+  "zh": {
+    "lang": "zh",
+    "dir": "ltr",
+    "menuX": 280,
+    "menuLabel": "☰ 浏览",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "技术",
+      "降服",
+      "姿势"
+    ],
+    "panelOpen": true
+  },
+  "ja": {
+    "lang": "ja",
+    "dir": "ltr",
+    "menuX": 317,
+    "menuLabel": "☰ 一覧",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "テクニック",
+      "フィニッシュ",
+      "ポジション"
+    ],
+    "panelOpen": true
+  },
+  "ko": {
+    "lang": "ko",
+    "dir": "ltr",
+    "menuX": 317,
+    "menuLabel": "☰ 둘러보기",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "기술",
+      "서브미션",
+      "포지션"
+    ],
+    "panelOpen": true
+  },
+  "hi": {
+    "lang": "hi",
+    "dir": "ltr",
+    "menuX": 231,
+    "menuLabel": "☰ देखें",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "तकनीकें",
+      "सबमिशन",
+      "पोज़िशन"
+    ],
+    "panelOpen": true
+  },
+  "ar": {
+    "lang": "ar",
+    "dir": "rtl",
+    "menuX": 813,
+    "menuLabel": "☰ تصفح",
+    "fund": "★ الأساسيات",
+    "tabs": [
+      "التقنيات",
+      "الإخضاعات",
+      "الوضعيات"
+    ],
+    "panelOpen": true
+  },
+  "id": {
+    "lang": "id",
+    "dir": "ltr",
+    "menuX": 317,
+    "menuLabel": "☰ Jelajahi",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "Teknik",
+      "Kuncian",
+      "Posisi"
+    ],
+    "panelOpen": true
+  },
+  "tr": {
+    "lang": "tr",
+    "dir": "ltr",
+    "menuX": 317,
+    "menuLabel": "☰ Gözat",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "Teknikler",
+      "Bitirişler",
+      "Pozisyonlar"
+    ],
+    "panelOpen": true
+  },
+  "nl": {
+    "lang": "nl",
+    "dir": "ltr",
+    "menuX": 344,
+    "menuLabel": "☰ Bladeren",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "Technieken",
+      "Submissions",
+      "Posities"
+    ],
+    "panelOpen": true
+  },
+  "pl": {
+    "lang": "pl",
+    "dir": "ltr",
+    "menuX": 391,
+    "menuLabel": "☰ Przeglądaj",
+    "fund": "★ Fundamentals",
+    "tabs": [
+      "Techniki",
+      "Poddania",
+      "Pozycje"
+    ],
+    "panelOpen": true
+  }
+}

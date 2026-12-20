@@ -1,0 +1,662 @@
+[
+  {
+    "i": 0,
+    "ms": 608,
+    "title": "let head go",
+    "errors": 0
+  },
+  {
+    "i": 14,
+    "ms": 57,
+    "title": "retract underhook",
+    "errors": 0
+  },
+  {
+    "i": 27,
+    "ms": 59,
+    "title": "bottom straightens leg",
+    "errors": 0
+  },
+  {
+    "i": 41,
+    "ms": 68,
+    "title": "swim",
+    "errors": 0
+  },
+  {
+    "i": 54,
+    "ms": 59,
+    "title": "settle",
+    "errors": 0
+  },
+  {
+    "i": 68,
+    "ms": 34,
+    "title": "flank",
+    "errors": 0
+  },
+  {
+    "i": 82,
+    "ms": 49,
+    "title": "clasp hands together",
+    "errors": 0
+  },
+  {
+    "i": 95,
+    "ms": 48,
+    "title": "flip-and- shoot",
+    "errors": 0
+  },
+  {
+    "i": 109,
+    "ms": 37,
+    "title": "arm bar (wip)",
+    "errors": 0
+  },
+  {
+    "i": 123,
+    "ms": 69,
+    "title": "unidentified pass",
+    "errors": 0
+  },
+  {
+    "i": 136,
+    "ms": 48,
+    "title": "top bases bottom triangles",
+    "errors": 0
+  },
+  {
+    "i": 150,
+    "ms": 50,
+    "title": "back roll",
+    "errors": 0
+  },
+  {
+    "i": 163,
+    "ms": 87,
+    "title": "escape",
+    "errors": 0
+  },
+  {
+    "i": 177,
+    "ms": 74,
+    "title": "complete",
+    "errors": 0
+  },
+  {
+    "i": 191,
+    "ms": 90,
+    "title": "standing vs supine w/ legs extended → standing vs seated",
+    "errors": 0
+  },
+  {
+    "i": 204,
+    "ms": 52,
+    "title": "first hook",
+    "errors": 0
+  },
+  {
+    "i": 218,
+    "ms": 48,
+    "title": "bottom shoots for underhook",
+    "errors": 0
+  },
+  {
+    "i": 231,
+    "ms": 60,
+    "title": "top grabs under armpit",
+    "errors": 0
+  },
+  {
+    "i": 245,
+    "ms": 41,
+    "title": "enter regular side",
+    "errors": 0
+  },
+  {
+    "i": 259,
+    "ms": 42,
+    "title": "bottom turns away, top gets seatbelt",
+    "errors": 0
+  },
+  {
+    "i": 272,
+    "ms": 66,
+    "title": "grapevine",
+    "errors": 0
+  },
+  {
+    "i": 286,
+    "ms": 73,
+    "title": "breakdown",
+    "errors": 0
+  },
+  {
+    "i": 300,
+    "ms": 60,
+    "title": "to quarter",
+    "errors": 0
+  },
+  {
+    "i": 313,
+    "ms": 83,
+    "title": "godfather sweep",
+    "errors": 0
+  },
+  {
+    "i": 327,
+    "ms": 50,
+    "title": "sprawl",
+    "errors": 0
+  },
+  {
+    "i": 340,
+    "ms": 56,
+    "title": "clinch",
+    "errors": 0
+  },
+  {
+    "i": 354,
+    "ms": 37,
+    "title": "bottom angles out",
+    "errors": 0
+  },
+  {
+    "i": 368,
+    "ms": 66,
+    "title": "bottom reaches turtle",
+    "errors": 0
+  },
+  {
+    "i": 381,
+    "ms": 34,
+    "title": "sprawl",
+    "errors": 0
+  },
+  {
+    "i": 395,
+    "ms": 57,
+    "title": "recovering guard → half guard shell",
+    "errors": 0
+  },
+  {
+    "i": 408,
+    "ms": 36,
+    "title": "bottom thwarts pass",
+    "errors": 0
+  },
+  {
+    "i": 422,
+    "ms": 47,
+    "title": "clamp",
+    "errors": 0
+  },
+  {
+    "i": 436,
+    "ms": 52,
+    "title": "to back",
+    "errors": 0
+  },
+  {
+    "i": 449,
+    "ms": 42,
+    "title": "kneel",
+    "errors": 0
+  },
+  {
+    "i": 463,
+    "ms": 49,
+    "title": "to single",
+    "errors": 0
+  },
+  {
+    "i": 477,
+    "ms": 64,
+    "title": "top drops to over/under",
+    "errors": 0
+  },
+  {
+    "i": 490,
+    "ms": 67,
+    "title": "move leg back",
+    "errors": 0
+  },
+  {
+    "i": 504,
+    "ms": 33,
+    "title": "backtake",
+    "errors": 0
+  },
+  {
+    "i": 517,
+    "ms": 67,
+    "title": "trip",
+    "errors": 0
+  },
+  {
+    "i": 531,
+    "ms": 52,
+    "title": "top finishes slice",
+    "errors": 0
+  },
+  {
+    "i": 545,
+    "ms": 50,
+    "title": "top blocks",
+    "errors": 0
+  },
+  {
+    "i": 558,
+    "ms": 37,
+    "title": "near wrist control sweep",
+    "errors": 0
+  },
+  {
+    "i": 572,
+    "ms": 58,
+    "title": "to back roll",
+    "errors": 0
+  },
+  {
+    "i": 585,
+    "ms": 38,
+    "title": "bottom grabs arm",
+    "errors": 0
+  },
+  {
+    "i": 599,
+    "ms": 59,
+    "title": "land in judo",
+    "errors": 0
+  },
+  {
+    "i": 613,
+    "ms": 46,
+    "title": "bottom goes for single",
+    "errors": 0
+  },
+  {
+    "i": 626,
+    "ms": 60,
+    "title": "bottom closes guard",
+    "errors": 0
+  },
+  {
+    "i": 640,
+    "ms": 48,
+    "title": "top posts",
+    "errors": 0
+  },
+  {
+    "i": 654,
+    "ms": 53,
+    "title": "continue back step",
+    "errors": 0
+  },
+  {
+    "i": 667,
+    "ms": 52,
+    "title": "free outside leg",
+    "errors": 0
+  },
+  {
+    "i": 681,
+    "ms": 47,
+    "title": "sweep",
+    "errors": 0
+  },
+  {
+    "i": 694,
+    "ms": 33,
+    "title": "double unders w/ feet on hips → posture broken seated butterfly w/ double unders",
+    "errors": 0
+  },
+  {
+    "i": 708,
+    "ms": 55,
+    "title": "to mono",
+    "errors": 0
+  },
+  {
+    "i": 722,
+    "ms": 39,
+    "title": "pass",
+    "errors": 0
+  },
+  {
+    "i": 735,
+    "ms": 57,
+    "title": "crucify",
+    "errors": 0
+  },
+  {
+    "i": 749,
+    "ms": 74,
+    "title": "top steps around",
+    "errors": 0
+  },
+  {
+    "i": 762,
+    "ms": 52,
+    "title": "grab leg",
+    "errors": 0
+  },
+  {
+    "i": 776,
+    "ms": 58,
+    "title": "bottom turns in",
+    "errors": 0
+  },
+  {
+    "i": 790,
+    "ms": 47,
+    "title": "running escape",
+    "errors": 0
+  },
+  {
+    "i": 803,
+    "ms": 40,
+    "title": "top faces legs",
+    "errors": 0
+  },
+  {
+    "i": 817,
+    "ms": 46,
+    "title": "backtake",
+    "errors": 0
+  },
+  {
+    "i": 830,
+    "ms": 48,
+    "title": "bottom turns away",
+    "errors": 0
+  },
+  {
+    "i": 844,
+    "ms": 42,
+    "title": "ankle pick",
+    "errors": 0
+  },
+  {
+    "i": 858,
+    "ms": 53,
+    "title": "enter judo side",
+    "errors": 0
+  },
+  {
+    "i": 871,
+    "ms": 60,
+    "title": "reverse butterfly",
+    "errors": 0
+  },
+  {
+    "i": 885,
+    "ms": 57,
+    "title": "escape",
+    "errors": 0
+  },
+  {
+    "i": 899,
+    "ms": 73,
+    "title": "leg ride → parallel turtle",
+    "errors": 0
+  },
+  {
+    "i": 912,
+    "ms": 44,
+    "title": "imanari roll",
+    "errors": 0
+  },
+  {
+    "i": 926,
+    "ms": 70,
+    "title": "knee-pummel",
+    "errors": 0
+  },
+  {
+    "i": 939,
+    "ms": 24,
+    "title": "wrist control",
+    "errors": 0
+  },
+  {
+    "i": 953,
+    "ms": 51,
+    "title": "sit out",
+    "errors": 0
+  },
+  {
+    "i": 967,
+    "ms": 93,
+    "title": "escape to honey",
+    "errors": 0
+  },
+  {
+    "i": 980,
+    "ms": 48,
+    "title": "grab leg",
+    "errors": 0
+  },
+  {
+    "i": 994,
+    "ms": 70,
+    "title": "kneeling fireman's carry: finish",
+    "errors": 0
+  },
+  {
+    "i": 1007,
+    "ms": 54,
+    "title": "drop to knee",
+    "errors": 0
+  },
+  {
+    "i": 1021,
+    "ms": 45,
+    "title": "ankle pick",
+    "errors": 0
+  },
+  {
+    "i": 1035,
+    "ms": 35,
+    "title": "hip escape",
+    "errors": 0
+  },
+  {
+    "i": 1048,
+    "ms": 49,
+    "title": "knee slice",
+    "errors": 0
+  },
+  {
+    "i": 1062,
+    "ms": 52,
+    "title": "pull guard",
+    "errors": 0
+  },
+  {
+    "i": 1076,
+    "ms": 50,
+    "title": "to quarter",
+    "errors": 0
+  },
+  {
+    "i": 1089,
+    "ms": 46,
+    "title": "flying scissor",
+    "errors": 0
+  },
+  {
+    "i": 1103,
+    "ms": 75,
+    "title": "break dlr",
+    "errors": 0
+  },
+  {
+    "i": 1116,
+    "ms": 43,
+    "title": "control knee+hip",
+    "errors": 0
+  },
+  {
+    "i": 1130,
+    "ms": 41,
+    "title": "top climbs further",
+    "errors": 0
+  },
+  {
+    "i": 1144,
+    "ms": 43,
+    "title": "drop level slightly",
+    "errors": 0
+  },
+  {
+    "i": 1157,
+    "ms": 45,
+    "title": "bottom keeps neck frame",
+    "errors": 0
+  },
+  {
+    "i": 1171,
+    "ms": 111,
+    "title": "clear headlock",
+    "errors": 0
+  },
+  {
+    "i": 1184,
+    "ms": 33,
+    "title": "top blocks with elbow",
+    "errors": 0
+  },
+  {
+    "i": 1198,
+    "ms": 77,
+    "title": "calf crank from truck: tap",
+    "errors": 0
+  },
+  {
+    "i": 1212,
+    "ms": 76,
+    "title": "recover full guard",
+    "errors": 0
+  },
+  {
+    "i": 1225,
+    "ms": 86,
+    "title": "switch side",
+    "errors": 0
+  },
+  {
+    "i": 1239,
+    "ms": 50,
+    "title": "guillotine",
+    "errors": 0
+  },
+  {
+    "i": 1253,
+    "ms": 39,
+    "title": "top postures up",
+    "errors": 0
+  },
+  {
+    "i": 1266,
+    "ms": 38,
+    "title": "pin legs",
+    "errors": 0
+  },
+  {
+    "i": 1280,
+    "ms": 37,
+    "title": "standing underhook vs wrist ctrl",
+    "errors": 0
+  },
+  {
+    "i": 1293,
+    "ms": 46,
+    "title": "switch frame",
+    "errors": 0
+  },
+  {
+    "i": 1307,
+    "ms": 62,
+    "title": "get to elbow",
+    "errors": 0
+  },
+  {
+    "i": 1321,
+    "ms": 52,
+    "title": "standing inside w/ knee and hip pinned",
+    "errors": 0
+  },
+  {
+    "i": 1334,
+    "ms": 74,
+    "title": "slide",
+    "errors": 0
+  },
+  {
+    "i": 1348,
+    "ms": 36,
+    "title": "post foot",
+    "errors": 0
+  },
+  {
+    "i": 1361,
+    "ms": 58,
+    "title": "post other foot",
+    "errors": 0
+  },
+  {
+    "i": 1375,
+    "ms": 33,
+    "title": "pummel elbows",
+    "errors": 0
+  },
+  {
+    "i": 1389,
+    "ms": 63,
+    "title": "ouchi gari",
+    "errors": 0
+  },
+  {
+    "i": 1402,
+    "ms": 48,
+    "title": "pull hips in",
+    "errors": 0
+  },
+  {
+    "i": 1416,
+    "ms": 55,
+    "title": "flank",
+    "errors": 0
+  },
+  {
+    "i": 1430,
+    "ms": 33,
+    "title": "duck under → combat base w/ single",
+    "errors": 0
+  },
+  {
+    "i": 1443,
+    "ms": 51,
+    "title": "honey hole",
+    "errors": 0
+  },
+  {
+    "i": 1457,
+    "ms": 71,
+    "title": "invert",
+    "errors": 0
+  },
+  {
+    "i": 1470,
+    "ms": 53,
+    "title": "sweep",
+    "errors": 0
+  },
+  {
+    "i": 1484,
+    "ms": 63,
+    "title": "bottom pushes leg, top traps lat",
+    "errors": 0
+  }
+]

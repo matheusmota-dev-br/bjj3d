@@ -1,0 +1,32 @@
+{
+  "main": {
+    "violations": []
+  },
+  "sidebar": {
+    "violations": []
+  },
+  "grundkurs": {
+    "violations": []
+  },
+  "quiz": {
+    "violations": []
+  },
+  "pfad": {
+    "violations": []
+  },
+  "studio": {
+    "violations": []
+  },
+  "settings": {
+    "violations": []
+  },
+  "about": {
+    "violations": []
+  },
+  "help": {
+    "violations": []
+  },
+  "invalid": {
+    "violations": []
+  }
+}

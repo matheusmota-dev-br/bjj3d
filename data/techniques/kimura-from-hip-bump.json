@@ -1,0 +1,111 @@
+{
+  "id": "kimura-from-hip-bump",
+  "reviewed": false,
+  "names": {
+    "en": "Kimura (counter to hand post)",
+    "pt-BR": "Kimura (contra-ataque ao apoio de mão)",
+    "de": "Kimura (Konter gegen Stützhand)",
+    "ar": "كيمورا (مضاد لاستناد اليد)"
+  },
+  "source": {
+    "grapplemap_line": 5906,
+    "from": "hip bump sweep w/ hand post",
+    "to": "full guard kimura threat"
+  },
+  "steps": [
+    {
+      "frame": 0,
+      "text": {
+        "en": "Opponent posts their hand wide on the mat to stop the hip bump sweep.",
+        "pt-BR": "O adversário apoia a mão no chão para impedir a raspagem.",
+        "de": "Gegner stützt seine Hand weit auf der Matte ab, um den Hip-Bump-Sweep zu stoppen.",
+        "ar": "يسند الخصم يده بعيداً على البساط لمنع إسقاط دفع الورك."
+      }
+    },
+    {
+      "frame": 2,
+      "text": {
+        "en": "Control the posted wrist, thread your arm over their elbow, and lock the figure-four grip.",
+        "pt-BR": "Controle o pulso apoiado, passe o braço sobre o cotovelo e feche a pegada.",
+        "de": "Handgelenk fassen, Arm über den Ellbogen legen und den Figure-Four-Griff schließen.",
+        "ar": "الإمساك بالرسغ وتمرير الذراع فوق المرفق وإغلاق قبضة الرقم أربعة."
+      }
+    },
+    {
+      "frame": 3,
+      "text": {
+        "en": "Fall back to guard while pinning the shoulder; turn your chest to rotate the upper arm.",
+        "pt-BR": "Volte para a guarda travando o ombro e gire o tronco.",
+        "de": "Zurück in die Guard fallen, Schulter fixieren und durch Körperdrehung den Oberarm nach innen rotieren.",
+        "ar": "العودة للحرس مع تثبيت الكتف وتدوير الصدر لتدوير الذراع."
+      }
+    }
+  ],
+  "note": {
+    "en": "Biomechanics: internal rotation of the upper arm with a bent 90° elbow. Common mistake: flaring the opponent's elbow straight.",
+    "pt-BR": "Biomecânica: rotação interna do ombro com cotovelo a 90°.",
+    "de": "Biomechanik: Innenrotation des Oberarms bei 90°-Ellbogenwinkel. Häufiger Fehler: den Gegnerarm zu weit strecken.",
+    "ar": "الميكانيكا الحيوية: تدوير داخلي للعضد مع ثني المرفق بزاوية 90°."
+  },
+  "belt": "white",
+  "giMode": [
+    "gi",
+    "nogi"
+  ],
+  "defensive": false,
+  "perspective": {
+    "bottom": {
+      "de": "Kimura-Falle gegen Stützhand",
+      "en": "Kimura trap against posted hand",
+      "ar": "مصيدة الكيمورا ضد اليد المستندة"
+    },
+    "top": {
+      "de": "Gefährdete Stützhand (Elbow tucked halten)",
+      "en": "Exposed posting arm (tuck elbow)",
+      "ar": "الذراع المستندة مكشوفة (دفاع)"
+    }
+  },
+  "prerequisites": [
+    {
+      "de": "Handgelenk sicher gegriffen, bevor Hüfte fällt",
+      "en": "Secure wrist grip before dropping hips",
+      "ar": "تثبيت قبضة الرسغ قبل إسقاط الورك"
+    },
+    {
+      "de": "Gegnerarm im 90°-Winkel halten",
+      "en": "Keep opponent elbow bent at 90°",
+      "ar": "إبقاء مرفق الخصم مثنياً بزاوية 90°"
+    }
+  ],
+  "grip": {
+    "de": "Thumbless Figure-Four-Grip (Monkey Grip) am eigenen Handgelenk",
+    "en": "Thumbless figure-four (monkey) grip around own wrist",
+    "ar": "قبضة الرقم أربعة بدون إبهام حول رسغك"
+  },
+  "timing": {
+    "de": "Auslösen, sobald Uke im Hip Bump weit auf die Matte abstützt",
+    "en": "Snap immediately as Uke posts wide defending the hip bump",
+    "ar": "ابدأ لحظة استناد الخصم بعيداً دفاعاً عن إسقاط الورك"
+  },
+  "pressure": {
+    "de": "Ellbogen des Gegners eng an der Hüfte kleben; Drehung kommt aus dem Brustkorb, nicht nur aus den Armen",
+    "en": "Glue elbow to rib line; rotate from the torso rather than muscling with arms",
+    "ar": "تثبيت المرفق وتوليد الدوران من الجذع لا من الذراعين فقط"
+  },
+  "rules": {
+    "whiteBeltGi": true,
+    "whiteBeltNoGi": true,
+    "asOf": "IBJJF 2024 (Orientierung)",
+    "note": {
+      "de": "Erlaubt für White Belts im Gi & No-Gi (kein Springen/Reißen).",
+      "en": "Legal for white belts in Gi & No-Gi (control smoothly).",
+      "ar": "مسموح للحزام الأبيض في البدلة وبدون بدلة."
+    }
+  },
+  "status": "entwurf",
+  "variantNote": {
+    "de": "Animation endet in der Drohposition („full guard kimura threat“). Der Abschluss folgt in #102.",
+    "en": "Animation ends in the threat position (“full guard kimura threat”). The finish continues in #102.",
+    "ar": "تنتهي الحركة في وضعية التهديد. يكتمل الإنهاء في #102."
+  }
+}

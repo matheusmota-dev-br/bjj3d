@@ -1,0 +1,161 @@
+
+Running 32 tests using 1 worker
+
+  ✓   1 [desktop] › e2e/01-deeplinks.spec.ts:8:1 › all transitions via hash: real title, scene, no errors (1.2m)
+  ✓   2 [desktop] › e2e/01-deeplinks.spec.ts:28:1 › full page loads: >=100 deep links spread over all ids (7.1s)
+  ✓   3 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/999999 shows the invalid-link card (704ms)
+  ✓   4 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/abc shows the invalid-link card (712ms)
+  ✓   5 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/-1 shows the invalid-link card (689ms)
+  ✓   6 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #p/99999 shows the invalid-link card (692ms)
+  ✓   7 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #x/1 shows the invalid-link card (690ms)
+  ✓   8 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/1485 shows the invalid-link card (710ms)
+  ✓   9 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/1.5 shows the invalid-link card (712ms)
+  ✓  10 [desktop] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/%3Cscript%3E shows the invalid-link card (721ms)
+  ✓  11 [desktop] › e2e/01-deeplinks.spec.ts:60:1 › reversed deep link #t/<i>r of a bidirectional transition loads (715ms)
+  ✘  12 [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (de) (14.1s)
+  ✘  13 [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (ar) (14.5s)
+  ✘  14 [desktop] › e2e/08-a11y.spec.ts:38:1 › keyboard only: tab order, visible focus, unnamed buttons (1.3s)
+  ✓  15 [desktop] › e2e/09-screenshots.spec.ts:26:3 › screenshots de (29.5s)
+  ✓  16 [desktop] › e2e/09-screenshots.spec.ts:26:3 › screenshots ar (29.4s)
+  -  17 [mobile] › e2e/01-deeplinks.spec.ts:8:1 › all transitions via hash: real title, scene, no errors
+  -  18 [mobile] › e2e/01-deeplinks.spec.ts:28:1 › full page loads: >=100 deep links spread over all ids
+  -  19 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/999999 shows the invalid-link card
+  -  20 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/abc shows the invalid-link card
+  -  21 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/-1 shows the invalid-link card
+  -  22 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #p/99999 shows the invalid-link card
+  -  23 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #x/1 shows the invalid-link card
+  -  24 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/1485 shows the invalid-link card
+  -  25 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/1.5 shows the invalid-link card
+  -  26 [mobile] › e2e/01-deeplinks.spec.ts:47:3 › invalid deep link #t/%3Cscript%3E shows the invalid-link card
+  -  27 [mobile] › e2e/01-deeplinks.spec.ts:60:1 › reversed deep link #t/<i>r of a bidirectional transition loads
+  -  28 [mobile] › e2e/08-a11y.spec.ts:21:3 › axe: all states (de)
+  -  29 [mobile] › e2e/08-a11y.spec.ts:21:3 › axe: all states (ar)
+  -  30 [mobile] › e2e/08-a11y.spec.ts:38:1 › keyboard only: tab order, visible focus, unnamed buttons
+  ✓  31 [mobile] › e2e/09-screenshots.spec.ts:26:3 › screenshots de (30.4s)
+  ✓  32 [mobile] › e2e/09-screenshots.spec.ts:26:3 › screenshots ar (30.5s)
+
+
+  1) [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (de) ───────────────────────────────────
+
+    Error: axe violations (nodes)
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 0
+    Received: 16
+
+      32 |     writeFileSync(`results/axe-${lang}.json`, JSON.stringify(out, null, 2));
+      33 |     const total = Object.values(out).reduce((a, s) => a + s.violations.reduce((b, v) => b + v.nodes, 0), 0);
+    > 34 |     expect.soft(total, "axe violations (nodes)").toBe(0);
+         |                                                  ^
+      35 |   });
+      36 | }
+      37 |
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/08-a11y.spec.ts:34:50
+
+    Error Context: results/test-output/08-a11y-axe-all-states-de--desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/08-a11y-axe-all-states-de--desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/08-a11y-axe-all-states-de--desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (ar) ───────────────────────────────────
+
+    Error: axe violations (nodes)
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 0
+    Received: 5
+
+      32 |     writeFileSync(`results/axe-${lang}.json`, JSON.stringify(out, null, 2));
+      33 |     const total = Object.values(out).reduce((a, s) => a + s.violations.reduce((b, v) => b + v.nodes, 0), 0);
+    > 34 |     expect.soft(total, "axe violations (nodes)").toBe(0);
+         |                                                  ^
+      35 |   });
+      36 | }
+      37 |
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/08-a11y.spec.ts:34:50
+
+    Error Context: results/test-output/08-a11y-axe-all-states-ar--desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/08-a11y-axe-all-states-ar--desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/08-a11y-axe-all-states-ar--desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [desktop] › e2e/08-a11y.spec.ts:38:1 › keyboard only: tab order, visible focus, unnamed buttons 
+
+    Error: focus without outline
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "body#",
+    + ]
+
+      54 |   writeFileSync("results/keyboard.json", JSON.stringify({ seq, unnamed }, null, 2));
+      55 |   expect.soft(seq.filter((s) => !s.visible).map((s) => s.el), "focus on invisible elements").toEqual([]);
+    > 56 |   expect.soft(seq.filter((s) => s.outline.startsWith("none")).map((s) => s.el), "focus without outline").toEqual([]);
+         |                                                                                                          ^
+      57 |   expect.soft(unnamed, "symbol-only buttons without aria-label").toEqual([]);
+      58 | });
+      59 |
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/08-a11y.spec.ts:56:106
+
+    Error: symbol-only buttons without aria-label
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 12
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "id": "",
+    +     "text": "×",
+    +     "title": "",
+    +   },
+    +   Object {
+    +     "id": "",
+    +     "text": "",
+    +     "title": "",
+    +   },
+    + ]
+
+      55 |   expect.soft(seq.filter((s) => !s.visible).map((s) => s.el), "focus on invisible elements").toEqual([]);
+      56 |   expect.soft(seq.filter((s) => s.outline.startsWith("none")).map((s) => s.el), "focus without outline").toEqual([]);
+    > 57 |   expect.soft(unnamed, "symbol-only buttons without aria-label").toEqual([]);
+         |                                                                  ^
+      58 | });
+      59 |
+        at /Users/kamalalyouzbashi/.gemini/antigravity/scratch/bjj3d/qa/e2e/08-a11y.spec.ts:57:66
+
+    Error Context: results/test-output/08-a11y-keyboard-only-tab--0f76a-sible-focus-unnamed-buttons-desktop/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    results/test-output/08-a11y-keyboard-only-tab--0f76a-sible-focus-unnamed-buttons-desktop/trace.zip
+    Usage:
+
+        npx playwright show-trace results/test-output/08-a11y-keyboard-only-tab--0f76a-sible-focus-unnamed-buttons-desktop/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (de) ────────────────────────────────────
+    [desktop] › e2e/08-a11y.spec.ts:21:3 › axe: all states (ar) ────────────────────────────────────
+    [desktop] › e2e/08-a11y.spec.ts:38:1 › keyboard only: tab order, visible focus, unnamed buttons 
+  14 skipped
+  15 passed (4.1m)
